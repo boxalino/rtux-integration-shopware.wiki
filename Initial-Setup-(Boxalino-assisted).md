@@ -1,4 +1,5 @@
-Upon agreement, our team can _assist_ a quick deploy setup for your integration process kick-off.
+### Upon agreement, our team can _assist_ a quick deploy setup for your integration process kick-off.
+
 When your own integration repository has been created, please share the **namespace** in order to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever you`re ready.
 
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
