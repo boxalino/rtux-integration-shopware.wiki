@@ -3,7 +3,7 @@
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
 https://github.com/boxalino/rtux-integration-shopware
 
-**2. Change the namespace by:**
+2. Change the namespace by:
 * update your project`s the composer.json dependencies, psr-4 & extra declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-shopware/blob/master/composer.json)
 * update/replace the [shopware-plugin-class](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/BoxalinoRealTimeUserExperienceIntegration.php) based on what is defined in your integration shopware-repository composer.json
 * replacing the **Boxalino\RealTimeUserExperienceIntegration** with your own project namespace
