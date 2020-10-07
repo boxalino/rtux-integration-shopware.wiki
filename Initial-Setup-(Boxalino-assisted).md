@@ -2,7 +2,6 @@ Upon agreement, our team can _assist_ a quick deploy setup for your integration 
 When your own integration repository has been created, please share the **namespace** in order to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever you`re ready.
 
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
-https://github.com/boxalino/rtux-integration-shopware
 
 2. Change the namespace by:
     * update your project`s the composer.json dependencies, psr-4 & extra declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-shopware/blob/master/composer.json)
@@ -12,23 +11,23 @@ https://github.com/boxalino/rtux-integration-shopware
 3. **Communicate your project namespace** back to Boxalino. We will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-shopware/wiki/JSON-Guidelines-(Complete)) and load the default narrative layouts in your account (step 8 in the Integration Setup)
 
 4. Activate the plugins (Shopware 6 way)
-* `./bin/console plugin:install --activate --clearCache BoxalinoRealTimeUserExperience `
-* `./bin/console plugin:install --activate --clearCache BoxalinoExporter`
-* your plugin activation
+    * `./bin/console plugin:install --activate --clearCache BoxalinoRealTimeUserExperience `
+    * `./bin/console plugin:install --activate --clearCache BoxalinoExporter`
+    * your plugin activation
 
 5. Re-compile the theme (administration and frontend)
- * `./bin/build-administration.sh`
- *` ./bin/build-storefront.sh`
+    * `./bin/build-administration.sh`
+    *` ./bin/build-storefront.sh`
 
 6. Set plugin configurations (for framework and exporter)
- * set the exporter configuration per Sales Channel and disable the plugin where it is not in use. 
- * the Headless channel must have the plugin disabled
+    * set the exporter configuration per Sales Channel and disable the plugin where it is not in use. 
+    * the Headless channel must have the plugin disabled
 
 7. Run the exporter to kick-off the data index 
- * `./bin/console boxalino:exporter:run full`
- * each repository has it`s own individual logger handler; the logs are saved in boxalino-*.log files
+    * `./bin/console boxalino:exporter:run full`
+    * each repository has it`s own individual logger handler; the logs are saved in boxalino-*.log files
 
 8. Per Shopware6 layout-strategy, the category uses the Shopping Experiences layouts. _In order to enable navigation and edit the home page - new layouts with the narrative CMS block needs to be created._ 
- * The block is found in the block category "Commerce" , with the name Boxalino Narrative. 
- * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
+    * The block is found in the block category "Commerce" , with the name Boxalino Narrative. 
+    * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
 
