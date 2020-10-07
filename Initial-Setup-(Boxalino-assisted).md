@@ -17,7 +17,7 @@ When your own integration repository has been created, please share the **namesp
 
 5. Re-compile the theme (administration and frontend)
     * `./bin/build-administration.sh`
-    *` ./bin/build-storefront.sh`
+    * `./bin/build-storefront.sh`
 
 6. Set plugin configurations (for framework and exporter)
     * set the exporter configuration per Sales Channel and disable the plugin where it is not in use. 
