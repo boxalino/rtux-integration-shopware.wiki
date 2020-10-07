@@ -1,3 +1,5 @@
+**Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-shopware/wiki#before-you-start) have been completed.**
+
 If this is your first experience with the Boxalino features & services, your integration can start with the easiest elements first.
 Please check the list bellow.
 
