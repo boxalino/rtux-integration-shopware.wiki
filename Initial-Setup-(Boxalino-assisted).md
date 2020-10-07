@@ -5,9 +5,9 @@ When your own integration repository has been created, please share the **namesp
 https://github.com/boxalino/rtux-integration-shopware
 
 2. Change the namespace by:
-> * update your project`s the composer.json dependencies, psr-4 & extra declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-shopware/blob/master/composer.json)
-> * update/replace the [shopware-plugin-class](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/BoxalinoRealTimeUserExperienceIntegration.php) based on what is defined in your integration shopware-repository composer.json
-> * replacing the **Boxalino\RealTimeUserExperienceIntegration** with your own project namespace
+    * update your project`s the composer.json dependencies, psr-4 & extra declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-shopware/blob/master/composer.json)
+    * update/replace the [shopware-plugin-class](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/BoxalinoRealTimeUserExperienceIntegration.php) based on what is defined in your integration shopware-repository composer.json
+    * replacing the **Boxalino\RealTimeUserExperienceIntegration** with your own project namespace
 
 3. **Communicate your project namespace** back to Boxalino. We will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-shopware/wiki/JSON-Guidelines-(Complete)) and load the default narrative layouts in your account (step 8 in the Integration Setup)
 
