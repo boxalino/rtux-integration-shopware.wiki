@@ -8,7 +8,7 @@ JSON samples of both elements are provided with these guidelines and must be imp
 Boxalino recommends to have a [JS integration of the autocomplete](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(JS)). The JSON elements can be imported from there directly. The server fallback strategy described before is only used if/when the JS requests fail.
 
 ## Steps
- ###### 1. Declare a service for the autocomplete definition request 
+### 1. Declare a service for the autocomplete definition request 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml 
 (widget name, context, etc)
 
@@ -25,14 +25,14 @@ and adding extra filters per context:
 https://github.com/boxalino/rtux-shopware/tree/master/src/Framework/Request/ContextAbstract.php#L98
 </i>
 
-###### 2. Declare a service for the ApiPageLoader
+### 2. Declare a service for the ApiPageLoader
 
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php
 
 This content loader is **generic** and it [has to be declared as a service.](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L8) On it`s declaration, it is configured the [ApiContextInterface](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L11) which is context-specific (autocomplete, navigation, etc). The [Autocomplete API Context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml#L8)  and has been created&declared at the prior step.
 
-###### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
+### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
 
 [Decorate the controller service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L44) by making use of the Autocomplete ApiPageLoader from step#2
 
@@ -43,13 +43,13 @@ This content loader is **generic** and it [has to be declared as a service.](htt
 
 (more about decorating the SearchController in the [Search Context guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context))
 
-###### 4. Create the SearchController
+### 4. Create the SearchController
 
 It will be used in order to rewrite the actual suggest action.
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/SearchController.php#L98
 
 
-###### 5. Adjust the templates
+### 5. Adjust the templates
 
 For the autocomplete, you can either use the response as it comes from Boxalino (without loading a collection of products)
 or define a model on the product list component and load each product as ProductEntity objects
