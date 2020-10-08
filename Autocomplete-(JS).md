@@ -53,7 +53,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 ``./psh.phar storefront:build``
 
 ## Layout Blocks JSON
-> `[
+> [
     {
         "id": 774,
         "uniqueKey": "autocomplete_text_list",
@@ -289,10 +289,10 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
         "isSelected": true
     }
 ]
-`
+
 
 ## Narrative Layout JSON
-`[
+> [
     {
         "id": 729,
         "status": null,
@@ -569,10 +569,10 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
         "restangularCollection": false,
         "isSelected": true
     }
-]`
+]
 
 ## Optimization strategy (add return fields)
-`[
+> [
     {
         "id": 0,
         "useCaseModelSource": "library",
@@ -662,4 +662,3 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
         "isSelected": true
     }
 ]
-`
