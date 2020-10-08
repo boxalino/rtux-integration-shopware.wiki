@@ -29,25 +29,24 @@ https://github.com/boxalino/rtux-shopware/tree/master/src/Framework/Request/Cont
 
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php
-this content loader is generic and it has to be declared as a service on which it is declared the ApiContextInterface which is context-specific (autocomplete, navigation, etc): 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L8 and has been created&declared at the prior step https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml#L13
+
+This content loader is **generic** and it [has to be declared as a service.](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L8) On it`s declaration, it is configured the [ApiContextInterface](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L11) which is context-specific (autocomplete, navigation, etc). The [Autocomplete API Context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml#L8)  and has been created&declared at the prior step.
 
 ###### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
 
-Decorate the controller service by making use of the Autocomplete ApiPageLoader from step#2
-https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/config/services/api/page.xml#L27
+[Decorate the controller service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L44) by making use of the Autocomplete ApiPageLoader from step#2
 
 > The context ApiPageContentLoader is being used in the controller/cms pages/etc  
   The ApiPageLoader has access to Autocomplete[Context] request definition and to the ApiCallService
 > The ApiPageLoader makes the call to the Boxalino API
 > https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php#L70
 
-(more about decorating the SearchController: https://github.com/boxalino/rtux-integration-shopware/blob/master/doc/search/INTEGRATION.md)
+(more about decorating the SearchController in the [Search Context guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context))
 
 ###### 4. Create the SearchController
 
 It will be used in order to rewrite the actual suggest action.
-https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Storefront/Controller/SearchController.php#L74
+https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/SearchController.php#L98
 
 
 ###### 5. Adjust the templates
