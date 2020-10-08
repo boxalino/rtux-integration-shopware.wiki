@@ -1,24 +1,23 @@
-# AUTOCOMPLETE INTEGRATION
+# AUTOCOMPLETE (Server fallback) INTEGRATION
 
-Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin
-and that there has to exist a narrative attached to the widget <b>autocomplete</b>
+**Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
+**and that there has to exist a narrative attached to the widget <b>autocomplete</b>**
 
-JSON samples of both elements are being provided and can be imported in your Boxalino Intelligence Admin panel.
+JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
+
+Boxalino recommends to have a [JS integration of the autocomplete](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(JS)). The JSON elements can be imported from there directly. The server fallback strategy described before is only used if/when the JS requests fail.
 
 ## Steps
  ###### 1. Declare a service for the autocomplete definition request 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml 
 (widget name, context, etc)
 
-* the autocomplete request definition is available via an interface 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/AutocompleteRequestDefinitionInterface.php
-and has been declared as a service in BoxalinoRealTimeUserExperience
+     * the [autocomplete request definition\(https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/AutocompleteRequestDefinitionInterface.php) is available via an interface and has been declared as a service in BoxalinoRealTimeUserExperience
 
-* the autocomplete request context is done by extending the context abstract provided in the Framework 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ContextAbstract.php
-(autocomplete context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Autocomplete.php)
+     * the [autocomplete request context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Autocomplete.php) is done by extending the [context abstract](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ContextAbstract.php) provided in the Framework 
 
-> as an integrator, you can either build your own (following it`s sample) 
+> as an integrator, you can either build your own (following the sample) 
 > or extend it (it provides generic filters) for each use-case in order to set more filters if desired or other parameters (return fields, etc) 
 
 <i>the Autocomplete[Context] will be the one to make the request by using an entity called RequestTransformer 
