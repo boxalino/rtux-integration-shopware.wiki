@@ -45,55 +45,23 @@ https://github.com/boxalino/rtux-integration-shopware/src/Resources/config/servi
 > The context ApiPageContentLoader is being used in the controller/cms pages/etc  
   The ApiPageLoader has access to Search[Context] request definition and to the ApiCallService
 > The ApiPageLoader makes the call to the Boxalino API
-> https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php#L60
+> The response is an [ApiResponsePage](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php#L60)
 
-### 4. Create the SearchController
-
-It will be used in order to rewrite the actual search action.
-https://github.com/boxalino/rtux-integration-shopware/src/Storefront/Controller/SearchController.php#L51
+### 4. Create the [SearchController](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/SearchController.php)
 
 2 functions have to be extended:
-1. search (does the initial search)
-2. pagelet (does the ajax filtering)
+1. [search](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/SearchController.php#L66) (does the initial search)
+2. [pagelet/ajax](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/SearchController.php#L127) (does the ajax filtering)
 
 ### 5. Updating the sorting (optional)
 
-To comply with Shopware6 way for adding sorting, we have designed a sorting handling class.
-If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php
-
-The model requires for a mapping to be provided between the Shopware6 declared sorting keys and Boxalino fields.
-This is being added with the use of setter injection:
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L24
-(the presented are the default Shopware6 sorting fields)
-
-In case your setup handles more/other sorting options:
-1. Follow the Shopware6 documentation on how to declare new sorting fields
-2. Declare new fields to the collection by updating the XML
+Details available on the [Sorting wiki page](https://github.com/boxalino/rtux-integration-shopware/wiki/Sorting)
 
 ### 6. Facets
 
-- Shopware6 facets are ajax-based. The controller action that handles the facets is the *pagelet* function.
-- By _default_, Shopware6 does not update facets&search page title on pagelet, only the content within *cmsProductListingSelector*
-(as seen in the vendor/shopware/platform/src/Storefront/Resources/app/storefront/src/plugin/listing/listing.plugin.js, renderResponse action)
-
-In the template samples within this repository, the integrator is presented with a strategy to also re-render the facets with each ajax call.
-This will provide the user with the facet options available based on prior selected filters.
-
-### 6.1 Update facets based on user selected options
-In order to integrate this functionality:
-1. use the narrative-ajax.json for the narrative structure: it is composed of a single block wrapping the title, facets, products
-2. add the JavaScript class 
-https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/app/storefront/src/rtux-listing-filter/rtux-listing-filter.plugin.js
-> the JS contains more information on what it represents; it is to be updated and maintained within your own repository
-3. check out the filter-panel template for more insight/differences: 
-https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig
-
-### 6.2 Shopware6 default
-In order to integrate this strategy:
-1. use the narrative.json for the narrative structure: the page title, facets & listing are 3 individual blocks;
-2. update the filter-panel template by removing the block *boxalino_filter_panel_container_active* and removing the inline style from the default block
-
+Details available on the [Sorting wiki page](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets)
+To update the facet-options on filter select - use the **narratives (ajax) JSON** content;
+To integrate the default Shopware6 strategy - use the **narratives JSON** content;
 
 ### 7. Create templates
 
@@ -107,14 +75,13 @@ It is a mock for the Shopware6 SearchEntityResult response type, with all the ag
 _In this repository are integrated sample templates based on the default Shopware6 templates.
 These are to be styled and adapted per your project requirements. Boxalino is not providing front-end/template maintenance._
 
-1. minimum adjustments for the cms-element-product-listing element by adding bits of header/wrapper from the search
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/element/cms-element-product-listing.html.twig
-2. the listing itself has been minimized and the toolbar (pagination + sorting) have been removed (as they`re loaded as individual blocks within the loop)
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing.html.twig
-3. the product item template itself has few adjustments (an extra div), otherwise - due to the load of the item from a collection - no other adjustment needed
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig
-4. the filter-panel items have been updated to use the response facetValue; check out the filter-panel.hmtl.twig for the logic on what template is rendered for the items;
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter
+1. minimum adjustments for the [cms-element-product-listing element](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/element/cms-element-product-listing.html.twig) by adding bits of header/wrapper from the search
+
+2. the [listing template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing.html.twig) has been minimized and the toolbar (pagination + sorting) have been removed (as they`re loaded as individual blocks within the loop)
+
+3. the [product item template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig) has few adjustments (an extra div), otherwise - due to the load of the item from a collection - no other adjustment needed
+
+4. the [filter-panel items](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter) have been updated to use the response facetValue; check out the [filter-panel.hmtl.twig](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) for the logic on what template is rendered for the items;
 
 More templates for this use-case (sorting, toolbar, pagination, filters, etc):
 https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component
