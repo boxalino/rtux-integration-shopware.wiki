@@ -12,9 +12,9 @@ Boxalino recommends to have a [JS integration of the autocomplete](https://githu
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml 
 (widget name, context, etc)
 
-     * the [autocomplete request definition](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/AutocompleteRequestDefinitionInterface.php) is available via an interface and has been declared as a service in BoxalinoRealTimeUserExperience
+ * the [autocomplete request definition](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/AutocompleteRequestDefinitionInterface.php) is available via an interface and has been declared as a service in BoxalinoRealTimeUserExperience
 
-     * the [autocomplete request context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Autocomplete.php) is done by extending the [context abstract](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ContextAbstract.php) provided in the Framework 
+ * the [autocomplete request context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Autocomplete.php) is done by extending the [context abstract](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ContextAbstract.php) provided in the Framework 
 
 > as an integrator, you can either build your own (following the sample) 
 > or extend it (it provides generic filters) for each use-case in order to set more filters if desired or other parameters (return fields, etc) 
