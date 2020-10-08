@@ -1,6 +1,9 @@
+JSON samples of all elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
+
 ## Advanced >> Template Resources
 The below samples will add the logic for the 3-strategies search:
-`[
+> [
     {
         "id": 357,
         "uniqueKey": "some_results",
@@ -42,11 +45,11 @@ The below samples will add the logic for the 3-strategies search:
         "parameters": []
     }
 ]
-`
+
 
 ## Marketing >> Layout Block
 These are the layout blocks for a default setup:
-`[
+> [
     {
         "id": 774,
         "uniqueKey": "autocomplete_text_list",
@@ -621,10 +624,10 @@ These are the layout blocks for a default setup:
         ]
     }
 ]
-`
+
 
 ## Marketing >> Narratives
-`[
+> [
     {
         "id": 728,
         "status": null,
@@ -3598,4 +3601,3 @@ These are the layout blocks for a default setup:
         "isSelected": true
     }
 ]
-`
