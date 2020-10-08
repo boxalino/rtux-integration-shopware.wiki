@@ -9,8 +9,8 @@ In order to integrate this functionality:
 1. use the narrative-ajax.json for the narrative structure: it is composed of a single block wrapping the title, facets, products
 2. add the [JavaScript files](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/app/storefront/src/rtux-listing-filter)
 > the JS contains more information on what it represents; it is to be updated and maintained within your own repository
-3. check out the filter-panel template for more insight/differences: 
-https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig
+3. check out [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) for more insight/differences
+
 
 ### 2. Shopware6 default
 In order to integrate this strategy:
