@@ -7,7 +7,7 @@ JSON samples of both elements are provided with these guidelines and must be imp
 The guidelines follow a default Shopware6 autocomplete view/response.
 
 ## Steps
-###### 1. Extend the base.html.twig and add the configuration for the JS (when custom autocomplete parameters required)
+### 1. Extend the base.html.twig and add the configuration for the JS (when custom autocomplete parameters required)
 
 If no other (custom) configurations are needed, the data set on Storefront for the TrackerSubscriber can be used.
 https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/views/storefront/component/analytics.html.twig#L7
@@ -20,7 +20,7 @@ the following parameters are defined:
 
 Depending on your autocomplete design, other configurations can be set which then you can use in the Vue JS plugin.
 
-###### 2. Set the return fields for autocomplete (if missing)
+### 2. Set the return fields for autocomplete (if missing)
 Autocomplete acts as a "search" sub-request so it does not have a widget of it`s own in Boxalino Intelligence Admin.
 By default, only the product ID will be part of the response. 
 In order to change that, you have to add an optimization strategy to the *search* widget.
@@ -31,13 +31,13 @@ In order to change that, you have to add an optimization strategy to the *search
     4. Save & test, save and then publish
 Optionally, you can just import the provided JSON for _optimization strategy_ in the search widget.
 
-###### 3. Extend the Shopware "SearchWidget" JS by rewriting the _suggest(value)_ function
+### 3. Extend the Shopware "SearchWidget" JS by rewriting the _suggest(value)_ function
 The sample JS plugin can be found here:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-autocomplete/rtux-autocomplete.plugin.js
 
 It makes use of the [rtux-shopware plugin RtuxApiHelper](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/app/storefront/src/rtux-api/rtux-api.helper.js) to create the API request JSON
 
-###### 4. Create the render helper for the visual elements segments
+### 4. Create the render helper for the visual elements segments
 Because it is a JS integration, the visual element "template" will be rendered via JS (functions or elements, per your choice)
 
 A JS render helper can be as simple as the sample provided
@@ -46,13 +46,13 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 To keep the order of the autocomplete response elements (products list, suggestion list, see all) detached from the technical integration,
 a property [*callback*](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-autocomplete/rtux-autocomplete.helper.js#L55) has been set on the **visual elements** which dictates to the wrapper what template to render.
 
-###### 5. Register the API autocomplete plugin
+### 5. Register the API autocomplete plugin
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/main.js#L7
 
-###### 6. Build the theme
+### 6. Build the theme
 ``./psh.phar storefront:build``
 
-###### 7. (Optional) Create a server-fallback (via Boxalino)
+### 7. (Optional) Create a server-fallback (via Boxalino)
 Please check the guidelines for the [Autocomplete (Server Fallback)](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(Server-Fallback))
 
 ## Layout Blocks JSON
