@@ -7,7 +7,7 @@ JSON samples of both elements are provided with these guidelines and must be imp
 The guidelines follow a default Shopware6 autocomplete view/response.
 
 ## Steps
-###### 1. Extend the base.html.twig and add the configuration for the JS
+###### 1. Extend the base.html.twig and add the configuration for the JS (when custom autocomplete parameters required)
 
 If no other (custom) configurations are needed, the data set on Storefront for the TrackerSubscriber can be used.
 https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/views/storefront/component/analytics.html.twig#L7
@@ -49,9 +49,11 @@ a property [*callback*](https://github.com/boxalino/rtux-integration-shopware/bl
 ###### 5. Register the API autocomplete plugin
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/main.js#L7
 
-
 ###### 6. Build the theme
 ``./psh.phar storefront:build``
+
+###### 7. (Optional) Create a server-fallback (via Boxalino)
+Please check the guidelines for the [Autocomplete (Server Fallback)](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(Server-Fallback))
 
 ## Layout Blocks JSON
 > [
