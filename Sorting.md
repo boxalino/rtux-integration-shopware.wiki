@@ -1,0 +1,27 @@
+In order for the API request to happen, the [ApiSortingModelInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingModelInterface.php) dependency that has to be declared.
+
+## About 
+The ApiSortingModelInterface is used:
+
+1.  in the [API RequestTransformer](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/RequestTransformerAbstract.php#L275) in order to set/validate the sorting rule for the request.
+2. for the [Sorting model](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php), that manages the sorting options available on the store frontend.
+
+In the framework repository is provided the structure which is used:
+1. [ApiSorting model](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php)
+
+  * it is used as a **"model"** property on the **sorting** Boxalino Layout Block.
+  * it covers the accessor for bx-sort, which has access to active sort and the sorting options
+
+## Integration
+
+1. Declare the [ApiSortingModelInterface preference](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L23) 
+2. Identify the desired frontend sorting options ((the presented are the default Shopware6 sorting fields)
+3. Identify the Boxalino fields required for as data-source
+4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L30) to the model.
+
+> If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
+
+
+In case your setup handles more/other sorting options:
+1. Follow the Shopware6 documentation on how to declare new sorting fields
+2. Declare new fields to the collection by updating the XML
