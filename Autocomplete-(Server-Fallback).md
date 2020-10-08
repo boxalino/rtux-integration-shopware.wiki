@@ -1,4 +1,3 @@
-# AUTOCOMPLETE (Server fallback) INTEGRATION
 
 **Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
 **and that there has to exist a narrative attached to the widget <b>autocomplete</b>**
