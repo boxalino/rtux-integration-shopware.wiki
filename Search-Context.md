@@ -7,7 +7,7 @@ JSON samples of both elements are provided with these guidelines and must be imp
 
 ## Steps
 
-## 1. Create and declare a service for the search definition request 
+### 1. Create and declare a service for the search definition request 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml 
 (widget name, context, etc)
 
@@ -30,14 +30,14 @@ these parameters can be declared when you configure the service in the search.xm
 and adding extra filters per context
 </i>
 
-## 2. Declare a service for the **ApiPageLoader**
+### 2. Declare a service for the **ApiPageLoader**
 
 Shopware6 works with the concept of PageContentLoader, so there is [one provided for the framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php) 
 
 * this content loader is _generic_ and it [has to be declared as a service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L16). 
 * during definition it is declared the ApiContextInterface which is context-specific (search, navigation, etc) and has been [created&declared](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) at the prior step 
 
-###### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
+### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
 
 Extend the controller service by making use of the Search ApiPageLoader from step#2
 https://github.com/boxalino/rtux-integration-shopware/src/Resources/config/services/api/page.xml#L40
@@ -47,7 +47,7 @@ https://github.com/boxalino/rtux-integration-shopware/src/Resources/config/servi
 > The ApiPageLoader makes the call to the Boxalino API
 > https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php#L60
 
-###### 4. Create the SearchController
+### 4. Create the SearchController
 
 It will be used in order to rewrite the actual search action.
 https://github.com/boxalino/rtux-integration-shopware/src/Storefront/Controller/SearchController.php#L51
@@ -56,7 +56,7 @@ https://github.com/boxalino/rtux-integration-shopware/src/Storefront/Controller/
 1. search (does the initial search)
 2. pagelet (does the ajax filtering)
 
-###### 5. Updating the sorting (optional)
+### 5. Updating the sorting (optional)
 
 To comply with Shopware6 way for adding sorting, we have designed a sorting handling class.
 If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
@@ -71,7 +71,7 @@ In case your setup handles more/other sorting options:
 1. Follow the Shopware6 documentation on how to declare new sorting fields
 2. Declare new fields to the collection by updating the XML
 
-###### 6. Facets
+### 6. Facets
 
 - Shopware6 facets are ajax-based. The controller action that handles the facets is the *pagelet* function.
 - By _default_, Shopware6 does not update facets&search page title on pagelet, only the content within *cmsProductListingSelector*
@@ -80,7 +80,7 @@ In case your setup handles more/other sorting options:
 In the template samples within this repository, the integrator is presented with a strategy to also re-render the facets with each ajax call.
 This will provide the user with the facet options available based on prior selected filters.
 
-####### 6.1 Update facets based on user selected options
+### 6.1 Update facets based on user selected options
 In order to integrate this functionality:
 1. use the narrative-ajax.json for the narrative structure: it is composed of a single block wrapping the title, facets, products
 2. add the JavaScript class 
@@ -89,13 +89,13 @@ https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/
 3. check out the filter-panel template for more insight/differences: 
 https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig
 
-####### 6.2 Shopware6 default
+### 6.2 Shopware6 default
 In order to integrate this strategy:
 1. use the narrative.json for the narrative structure: the page title, facets & listing are 3 individual blocks;
 2. update the filter-panel template by removing the block *boxalino_filter_panel_container_active* and removing the inline style from the default block
 
 
-###### 7. Create templates
+### 7. Create templates
 
 For the search response we recommend to use a model load (as defined in your product list component).
 One is provided within the framework https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiEntityCollectionModel.php
