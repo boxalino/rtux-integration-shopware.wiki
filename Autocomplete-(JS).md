@@ -2,6 +2,7 @@
 **and that there has to exist a narrative attached to the widget <b>autocomplete</b>**
 
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
 
 The guidelines follow a default Shopware6 autocomplete view/response.
 
