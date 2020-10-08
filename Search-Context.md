@@ -1,43 +1,41 @@
-Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin
-and that there has to exist a narrative attached to the widget <b>search</b>
+**Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
+**and that there has to exist a narrative attached to the widget <b>search</b>**
 
-JSON samples of both elements are being provided and can be imported in your Boxalino Intelligence Admin panel.
+JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
+
 
 ## Steps
- ###### 1. Create and declare a service for the search definition request 
+
+## 1. Create and declare a service for the search definition request 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml 
 (widget name, context, etc)
 
-* the search request definition is available via an interface 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/SearchRequestDefinition.php
+* the [search request definition](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/SearchRequestDefinition.php) is available via an interface 
 and has been declared as a service in BoxalinoRealTimeUserExperience
 
-* the search request context is done by extending the search context abstract provided in the Framework and declaring the abstract functions
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/SearchContextAbstract.php
+* the [search request context](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/SearchContextAbstract.php) is done by extending the search context abstract provided in the Framework and declaring the abstract functions
 (search context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Search.php)
 
 The SearchContextAbstract class is implementing 2 API-specific interfaces: 
-1. The _SearchContextInterface_ : allows to manage the sub-phrases scenario with parameters https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Context/SearchContextInterface.php 
+1. The [_SearchContextInterface_](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Context/SearchContextInterface.php) : allows to manage the sub-phrases scenario with parameters 
 these parameters can be declared when you configure the service in the search.xml
 2. The _ListingContextInterface_ : allows the integrator to *addFacets* based on the request. 
 
 > as an integrator, you can either build your own (following it`s sample) 
 > or extend it (it provides generic filters) for each use-case in order to set more filters if desired or other parameters (return fields, etc) 
 
-<i>the Search[Context] will be the one to make the request by using an entity called RequestTransformer 
-[https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/RequestTransformer.php] 
-and adding extra filters per context: 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ContextAbstract.php#L88
+<i>the Search[Context] will be the one to make the request by using an entity called [RequestTransformer] 
+(https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/RequestTransformer.php) 
+and adding extra filters per context
 </i>
 
-###### 2. Declare a service for the ApiPageLoader
+## 2. Declare a service for the **ApiPageLoader**
 
-Shopware6 works with the concept of PageContentLoader, so there is one provided for the framework: 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php
-this content loader is _generic_ and it has to be declared as a service on which it is declared the ApiContextInterface which is context-specific (search, navigation, etc): 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L16 
-and has been created&declared at the prior step 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L13
+Shopware6 works with the concept of PageContentLoader, so there is [one provided for the framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php) 
+
+* this content loader is _generic_ and it [has to be declared as a service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L16). 
+* during definition it is declared the ApiContextInterface which is context-specific (search, navigation, etc) and has been [created&declared](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) at the prior step 
 
 ###### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
 
