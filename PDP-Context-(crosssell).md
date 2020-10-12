@@ -1,10 +1,10 @@
 **Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
-**and that there has to exist a narrative attached to the widget "<b>navigation</b>"**
+**and that there has to exist a narrative attached to a PDP widget of your choice**
 
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
 
-The default cross-selling integration is done by rewriting the cross-selling structures present in Shopware.
+The default cross-selling integration is done by rewriting the cross-selling structures present in Shopware6.
 You can configure the service to set all your existing cross-selling rules as context parameters via the use of the [_setConfiguredProductsAsContextParameters_ method](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L17)
 
 **No template requires adjustments for this integration**
@@ -14,44 +14,43 @@ You can configure the service to set all your existing cross-selling rules as co
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml 
 (widget name, context, etc)
 
-* the cross-selling request definition is available via an interface 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/ItemRequestDefinitionInterface.php
-and has been declared as a service in BoxalinoRealTimeUserExperience
+* the cross-selling context uses the [ItemRequestDefintionInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Request/Definition/ItemRequestDefinitionInterface.php) as a base; this is declared as a service in BoxalinoRealTimeUserExperienceApi
 
-* the cross-selling request context is done by extending the context abstract provided in the Framework 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/ItemContextAbstract.php
-(cross-selling context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/CrossSelling.php)
+* the **default** [cross-selling request context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/CrossSelling.php) is done by extending [the context abstract](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api/context.xml#L13) provided in the Framework 
 
-> as an integrator, you can either build your own (following the sample and interfaces requirements)  
+> as an integrator, you can either build your own cross-selling request context (following the sample and interfaces requirements)  
 > or extend it (it provides generic filters) for each use-case in order to set more filters if desired or other parameters (return fields, group by field, etc) 
 
-<i>the CrossSelling[Context] will be the one to make the request by using an entity called RequestTransformer 
-[https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/RequestTransformer.php] 
-and adding extra filters per context: 
-https://github.com/boxalino/rtux-shopware/blob/e284694d5e8356d9e0ab4c0ca4d58e135f67cd83/src/Framework/Request/ContextAbstract.php#L98
+<i>the CrossSelling[Context] makes the request with the use of the [RequestTransformer](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/RequestTransformer.php). 
+Within the [Cross-selling Context](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ItemContextAbstract.php) are set the parameters and filters required for your setup
 </i>
 
-### 2. Set the ApiContextInterface created at step1 as a parameter for the ApiCrossSellingLoader class
+### 2. Declare a service for the ApiCrossSellingLoader
 
 Following the sample of CrossSellingPageLoader from Shopware6, a similar construct has been design to retrieve the data from the API.
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCrossSellingLoader.php
-this content loader requires the DI to the declared ApiContextInterface above: 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L24 
-and has been created&declared at the prior step https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L8
 
-### 3. Add the pre-built subscriber
+The [**cross-selling request context**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L8) is added to the **generic cross-selling loader** via the [settter injection "setApiContext"](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L24 )
+
+
+### 3. Activate the [Cross-selling subscriber (part of BoxalinoRealTimeUserExperience plugin)](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCrossSellingLoaderSubscriber.php)
 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/crossselling.xml#L30
 
 
-> The context ApiCrossSellingLoader is being used to make the request to Boxalino API, creates a collection of products
+> The context ApiCrossSellingLoader is used to make the request to Boxalino API, creates a collection of products
 >and follows the Shopware6 strategy to create CrossSellingElements
 
-*when the tracker will be available for installation, certain classes and data-segments will be added in order to track user movement 
-and what content has been displayed.
+### 4. Template Updates
 
+**In order for the Narrative JS tracker to efficiently track user activities (scroll, impressions, clicks), certain [HTML markups](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Narrative-HTML-markup-requirements) must be added to the Shopware6 templates.**
+
+samples:
+* https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig#L11
+* https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing-collection.html.twig#L12
 
 ### Layout
+For the cross-selling context on a product detail page - the default Shopware6 template is used.
 
 ### Layout Blocks JSON
 > [
