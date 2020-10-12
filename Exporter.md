@@ -1,5 +1,5 @@
 **The Shopware6 exporter is available as a stand-alone repository & plugin https://github.com/boxalino/exporter-shopware6**
-**More information available on the [exporter-shopware6 wiki page](https://github.com/boxalino/exporter-shopware6/wiki)**
+**The complete documentation is available on the [exporter-shopware6 wiki page](https://github.com/boxalino/exporter-shopware6/wiki)**
 
 A command line request is also available:
 https://github.com/boxalino/exporter-shopware6/blob/master/src/Service/ExporterCommand.php
