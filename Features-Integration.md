@@ -8,4 +8,4 @@ Please check the list bellow.
 3. Autocomplete (the [Javascript approach](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(JS)))
 4. Navigation (via [Shopping Experience Layout](https://github.com/boxalino/rtux-integration-shopware/wiki/Navigation-Context))
 6. [Search](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context) 
-7. Dynamic pages (ex: [brand pages]())
+7. Dynamic pages (ex: [brand pages](https://github.com/boxalino/rtux-integration-shopware/wiki/Dynamic-Context))
