@@ -28,4 +28,6 @@ _In order to integrate this functionality, the AJAX Narrative layout structure h
 ### 2. Shopware6 default
 In order to integrate this strategy:
 1. design the narrative layout so that the page title, facets & listing are 3 individual (root) blocks;
-2. update [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) by removing the block *boxalino_filter_panel_container_active* and removing the inline style from the default block
+2. follow steps 2-4 from above
+3. same templates can be used
+4. update [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) by removing the block *boxalino_filter_panel_container_active* and removing the inline style from the default block
