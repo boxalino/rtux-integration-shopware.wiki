@@ -7,7 +7,9 @@
 **In the template samples within this repository, the integrator is presented with a strategy to also render the facets on each API response. This will provide the user with the facet options available based on prior selected filters.**
 
 ## Templates
-The proposed template is [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) 
+
+The facets are a listing element. The Layout Block template is configured in the Boxalino Intelligence admin.
+The proposed template is [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig)
    *  you can define different filter-view templates based on the [**configured facet visualisation**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L50)
    * same goes for the [active filters](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L111)
 
