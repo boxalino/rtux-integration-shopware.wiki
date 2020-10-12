@@ -63,7 +63,7 @@ To have the facet-options updated based on selected fac - import the [**Narrativ
 
 To integrate the default Shopware6 strategy - use the [**Narratives Layout JSON (Shopware6 default)**](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context#narrative-layout-json-ajax) content;
 
-### 7. Create templates
+### 7. Create the templates
 
 We recommend to load a product collection with the use of [the model (declared on the bx-hits Layout Block)](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiEntityCollectionModel.php)
 One is provided within the framework and it has been [declared as a service](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api/page.xml#L28)
@@ -86,7 +86,7 @@ More templates for this use-case (sorting, toolbar, pagination, filters, etc):
 https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component
 
 
-8. Layout
+### 8. Layout
 
 During a search request, there are 3 available scenarios for a response:
 1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
