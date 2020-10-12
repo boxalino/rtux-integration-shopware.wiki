@@ -1,5 +1,5 @@
 **Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
-**and that there has to exist a narrative attached to the widget <b>search</b>**
+**and that there has to exist a narrative attached to the widget "<b>navigation</b>"**
 
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
