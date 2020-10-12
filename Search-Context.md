@@ -4,7 +4,7 @@
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
 
-_The default Shopware6 search layout is a single-column layout. Coming up soon: search layout with facets on the sidebar_
+_The default Shopware6 search layout is a one-column layout. Coming up soon: search layout with facets on the sidebar_
 
 ## Steps
 
