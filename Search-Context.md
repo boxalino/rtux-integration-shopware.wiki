@@ -13,10 +13,10 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 (widget name, context, etc)
 
 * the [search request definition](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/SearchRequestDefinition.php) is available via an interface 
-and has been declared as a service in BoxalinoRealTimeUserExperience
+and has been [declared as a service in BoxalinoRealTimeUserExperienceApi](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/definition.xml#L17)
 
 * the [search request context](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/SearchContextAbstract.php) is done by extending the search context abstract provided in the Framework and declaring the abstract functions
-(search context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Search.php)
+([the search context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Search.php) for the integration layer is integrated at this step)
 
 The SearchContextAbstract class is implementing 2 API-specific interfaces: 
 1. The [_SearchContextInterface_](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Context/SearchContextInterface.php) : allows to manage the sub-phrases scenario with parameters 
@@ -89,6 +89,16 @@ These are to be styled and adapted per your project requirements. Boxalino is no
 More templates for this use-case (sorting, toolbar, pagination, filters, etc):
 https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component
 
+
+8. Layout
+
+During a search request, there are 3 available scenarios for a response:
+1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
+2. there are sub-phrases matches - multiple lists of products to be displayed (per each sub-query match)
+3. there are no matches - a list of "noresults" recommendations is returned
+
+Based on the described branches, the **search layout is a conditional layout.**
+In the integration guidelines all 3 scenarios are part of the narrative layout.
 
 
 ## Layout Blocks JSON
