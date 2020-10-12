@@ -1,15 +1,28 @@
-- Shopware6 facets are ajax-based. The controller action that handles the facets is the *pagelet* function.
+
+## Shopware6 facets
+- Shopware6 facets are ajax-based. The controller action that handles the facets is the *pagelet (or ajax)* function.
 - By _default_, Shopware6 does not update facets&search page title on pagelet, only the content within *cmsProductListingSelector*
-(as seen in the vendor/shopware/platform/src/Storefront/Resources/app/storefront/src/plugin/listing/listing.plugin.js, renderResponse action)
+(as seen in the [Shopware6 listing.plugin.js](https://github.com/shopware/platform/blob/master/src/Storefront/Resources/app/storefront/src/plugin/listing/listing.plugin.js#L431))
 
-In the template samples within this repository, the integrator is presented with a strategy to also re-render the facets with each ajax call. This will provide the user with the facet options available based on prior selected filters.
+**In the template samples within this repository, the integrator is presented with a strategy to also render the facets on each API response. This will provide the user with the facet options available based on prior selected filters.**
 
+## Templates
+The proposed template is [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) 
+   *  you can define different filter-view templates based on the [**configured facet visualisation**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L50)
+   * same goes for the [active filters](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L111)
+
+The facet list is accessed via the [ApiFacetModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiFacetModel.php) which is configured as "model" for the **bx-facets** Layout Block element.
+
+## Strategies
 ### 1. Update facets based on user selected options
-In order to integrate this functionality:
-1. use the narrative-ajax.json for the narrative structure: it is composed of a single block wrapping the title, facets, products
+_In order to integrate this functionality, the AJAX Narrative layout structure has to be imported in the Boxalino Intelligence Admin._
+1. use the Narrative AJAX layout: it is composed of a single root block which wraps the title, facets, products
 2. add the [JavaScript files](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/app/storefront/src/rtux-listing-filter)
-> the JS contains more information on what it represents; it is to be updated and maintained within your own repository
-3. check out [the filter-panel template](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig) for more insight/differences
+> **the JS contains more information on what it represents; it is to be updated and maintained within your own repository**
+3. update the [main.js](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/main.js)
+4. compile the theme 
+   *  `php bin/console theme:compile`
+   *  `./psh.phar storefront:build`
 
 
 ### 2. Shopware6 default
