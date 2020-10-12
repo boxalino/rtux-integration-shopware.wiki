@@ -56,3 +56,294 @@ The templates used are the ones configured in the sample layout block _product_s
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/element/cms-element-product-slider.html.twig
 
 There has been applied minimum updates which can be checked by mapping it with the default Shopware6 template.
+
+## Layout Blocks JSON
+> 
+[
+    {
+        "id": 783,
+        "uniqueKey": "product_slider",
+        "parametersJsonScheme": "{\n  \"title\": \"Slider Parameters (per Shopware configurations)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"verticalAlign\": {\n      \"title\": \"Vertical Align\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"flext-start\",\n        \"center\",\n        \"flex-end\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"navigation\": {\n      \"title\": \"Navigation\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"rotate\": {\n      \"title\": \"Automatic sliding\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"border\": {\n      \"title\": \"Border\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"elMinWidth\": {\n      \"title\": \"Element Minimal Width\",\n      \"type\": \"string\",\n      \"description\": \"ex: 150px\"\n    },\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-slider.html.twig"
+                ]
+            },
+            {
+                "name": "bx-hits",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "model",
+                "values": [
+                    "boxalino.shopware.content.collection"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 786,
+        "uniqueKey": "product",
+        "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n         \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box.html.twig"
+                ]
+            },
+            {
+                "name": "bx-hit",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    }
+]
+
+
+## Narratives Layout JSON
+> [
+    {
+        "id": 728,
+        "status": null,
+        "uniqueKey": "home",
+        "aliases": null,
+        "widgets": [
+            "home"
+        ],
+        "allWidgets": null,
+        "parametersJsonScheme": null,
+        "seoContent": {
+            "title": [
+                {
+                    "language": "de",
+                    "value": ""
+                },
+                {
+                    "language": "fr",
+                    "value": ""
+                }
+            ],
+            "metaTags": [],
+            "h1": [
+                {
+                    "language": "de",
+                    "value": ""
+                },
+                {
+                    "language": "fr",
+                    "value": ""
+                }
+            ],
+            "others": [
+                {
+                    "name": "breadcrumbs",
+                    "value": [
+                        {
+                            "language": "de",
+                            "value": ""
+                        },
+                        {
+                            "language": "fr",
+                            "value": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "contexts": [],
+        "layoutModels": null,
+        "acts": [
+            {
+                "parameters": [
+                    null
+                ],
+                "chapter": {
+                    "format": "CPOActChapter",
+                    "contexts": [],
+                    "subActs": [],
+                    "journeyStepUniqueKeys": null,
+                    "callToActions": null,
+                    "renderings": [
+                        {
+                            "parameters": [
+                                null
+                            ],
+                            "rendering": {
+                                "contexts": [],
+                                "layoutModels": [],
+                                "visualElements": [
+                                    {
+                                        "visualElementModelUniqueKey": "product_slider",
+                                        "label": "Dynamic Product Slider",
+                                        "parameters": [
+                                            {
+                                                "name": "title",
+                                                "values": [
+                                                    "{\"de\":\"Ihre persöhnliche Empfehlungen\",\"en\":\"Our recommendations for you\"}"
+                                                ]
+                                            },
+                                            {
+                                                "name": "accessor",
+                                                "values": [
+                                                    ""
+                                                ]
+                                            },
+                                            {
+                                                "name": "displayMode",
+                                                "values": [
+                                                    "standard"
+                                                ]
+                                            },
+                                            {
+                                                "name": "verticalAlign",
+                                                "values": [
+                                                    ""
+                                                ]
+                                            },
+                                            {
+                                                "name": "navigation",
+                                                "values": [
+                                                    "true"
+                                                ]
+                                            },
+                                            {
+                                                "name": "rotate",
+                                                "values": [
+                                                    "true"
+                                                ]
+                                            },
+                                            {
+                                                "name": "border",
+                                                "values": [
+                                                    "true"
+                                                ]
+                                            },
+                                            {
+                                                "name": "elMinWidth",
+                                                "values": [
+                                                    "150px"
+                                                ]
+                                            },
+                                            {
+                                                "name": "boxLayout",
+                                                "values": [
+                                                    "standard"
+                                                ]
+                                            }
+                                        ],
+                                        "visualElement": null,
+                                        "subRenderings": [
+                                            {
+                                                "parameters": [
+                                                    null
+                                                ],
+                                                "rendering": {
+                                                    "contexts": [],
+                                                    "layoutModels": [],
+                                                    "visualElements": [
+                                                        {
+                                                            "visualElementModelUniqueKey": "product",
+                                                            "label": "Dynamic product",
+                                                            "parameters": [
+                                                                {
+                                                                    "name": "accessor",
+                                                                    "values": [
+                                                                        ""
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "name": "layout",
+                                                                    "values": [
+                                                                        ""
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "name": "displayMode",
+                                                                    "values": [
+                                                                        ""
+                                                                    ]
+                                                                },
+                                                                {
+                                                                    "name": "boxLayout",
+                                                                    "values": [
+                                                                        ""
+                                                                    ]
+                                                                }
+                                                            ],
+                                                            "visualElement": null,
+                                                            "subRenderings": [
+                                                                {
+                                                                    "parameters": [
+                                                                        null
+                                                                    ],
+                                                                    "rendering": {
+                                                                        "contexts": [],
+                                                                        "layoutModels": [],
+                                                                        "visualElements": [],
+                                                                        "parameters": null
+                                                                    }
+                                                                }
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "parameters": null
+                                                }
+                                            }
+                                        ]
+                                    }
+                                ],
+                                "parameters": null
+                            }
+                        }
+                    ],
+                    "parameters": null
+                }
+            }
+        ],
+        "parameters": [],
+        "route": "narratives",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    }
+]
+
