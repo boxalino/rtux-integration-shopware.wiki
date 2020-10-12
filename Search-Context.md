@@ -60,8 +60,10 @@ Details available on the [Sorting wiki page](https://github.com/boxalino/rtux-in
 
 ### 6. Facets
 
-Details available on the [Facets wiki page](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets)
+Details available on the [Facets wiki page.](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets)
+
 To have the facet-options updated based on user selections - import the **narratives (ajax) JSON** content;
+
 To integrate the default Shopware6 strategy - use the **narratives JSON** content;
 
 ### 7. Create templates
