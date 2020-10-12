@@ -13,6 +13,43 @@ The proposed template is [the filter-panel template](https://github.com/boxalino
 
 The facet list is accessed via the [ApiFacetModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiFacetModel.php) which is configured as "model" for the **bx-facets** Layout Block element.
 
+> [
+  {
+    "id": 848,
+    "uniqueKey": "facets",
+    "parametersJsonScheme": {},
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "**bx-facets**",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "**@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/listing/filter-panel.html.twig**"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "**Boxalino\\RealTimeUserExperience\\Framework\\Content\\Listing\\ApiFacetModel**"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]
+
 ## Strategies
 ### 1. Update facets based on user selected options
 _In order to integrate this functionality, the AJAX Narrative layout structure has to be imported in the Boxalino Intelligence Admin._
