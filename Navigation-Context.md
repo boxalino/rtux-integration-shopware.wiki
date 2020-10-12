@@ -24,19 +24,15 @@ Optionally, in the sidebar, you can add the "category navigation" element as tha
 If you have already followed up the guidelines for the integration of the [CMS Context](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), please skip steps 1-3.
 
 ## Steps
-### 1. Declare a service for the CMS definition request 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml 
+### 1. Create the CMS request context service and declare it as a service
+https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L8
 
-* the CMS request definition is available via an interface 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/ListingRequestDefinitionInterface.php
-and has been declared as a service in BoxalinoRealTimeUserExperience
+* the CMS request definition is available via [an interface](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/ListingRequestDefinitionInterface.php) and has been declared as a service in [BoxalinoRealTimeUserExperienceApi](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/definition.xml#L22) repository
 
-* the CMS request context is done by extending the context abstract provided in the Framework 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php
-(CMS context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Cms.php)
+* the **default** CMS request context is done by extending the [context abstract provided in the Framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php)
+(check [integration CMS context definition class](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Cms.php))
 
-> the CmsContextAbstract, unlike other context bases, it adds some new parameters to the request - navigation id & sidebar. 
-> https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php#L25
+> the [CmsContextAbstract](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php#L26), unlike other context bases, adds some new parameters to the request - navigation id & sidebar parameters to the request
 > it also adds the filters&facets as configured in the CMS block in your layout
 > this is used in the narrative structure in order to adapt the response structure to your own Shopware6 configuration
 
@@ -44,39 +40,38 @@ https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsC
 
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php
-this content loader has to be declared as a service:
+
+This content loader has to be declared as a service:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L18
 
-the CMS definition request from step#1 must be declared via a setter injection with "setApiContext"
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L22
+The CMS definition request from step#1 must be declared via a setter injection with "setApiContext"
+https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L21
 
 The ApiCmsLoader will return a _page_ per Shopware6 CMS elements standard.
-It uses the ApiCmsModel https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L38
+In the BoxalinoRealTimeUserExperience plugin, the [ApiCmsModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L30) has been [declared as a preference for the requested API interface](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api.xml#L22)
 
-### 3. Add the pre-built subscriber
-
-In the Framework is available a subscriber which can be used as is:
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php
-
-In order to integrate it, you have to declare it:
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L27
 
 > The context ApiCmsLoader is being used to read the configuration of the CMS block, make the request to Boxalino API and structure the response
 > the ApiCmsLoader has a list of additional functions meant to support the integrator in extending the functionalities of the subscriber
-> for ex: https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L117
-> the *getBlocksByPropertyValue* can be used to isolate the root blocks with certain properties (ex: sectionOrder, sectionPosition, etc)
+> for ex: the [*createSectionFrom*](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L66) can be used to isolate the root blocks with certain properties;
 > these are custom integrations which are not provided by Boxalino, but can be developed by the integrator
 
-> The subscriber ApiCmsLoaderSubscriber is being used to go through the layout`s sections&blocks and identify the narrative element
-> if the Boxalino Narrative CMS Block is configured to add elements to the sidebar, it will update the sidebar section
-> https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php#L88
+### 3. Activate the CMS subscriber (part of BoxalinoRealTimeUserExperience plugin)
+
+In the Framework has been created a [CMS subscriber](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php).
+The subscriber adds CMS content to the Shopware Experience pages  and can be extended in order to alter the provided logic/behavior.
+
+In order to enable it, it has to be declared in your integration repository:
+https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L26
+
+> ApiCmsLoaderSubscriber](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php) is used to loop through the layout`s sections&blocks and identify the narrative element
+> if the Boxalino Narrative CMS Block is configured to add elements to the sidebar, it will [update the sidebar section](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php#L99)
 > A series of helper functions (createCmsSlotEntity, createCmsSlotCollection, createCmsBlockEntity) are provided.
 > These functions can be used to further extend the layout with new sections (top, bottom) or new blocks in existing sections
 
 ### 4. Templating
 
-The templates used are the ones configured in the same required for the search use-case 
-https://github.com/boxalino/rtux-integration-shopware/blob/master/doc/search/INTEGRATION.md#L102
+The templates used are the ones configured in the Layout Blocks definitions. Same layout blocks used for search are used for navigation as well.
 
 
 ## Layout Blocks JSON
