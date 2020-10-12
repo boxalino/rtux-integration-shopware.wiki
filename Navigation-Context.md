@@ -73,6 +73,12 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 
 The templates used are the ones configured in the Layout Blocks definitions. Same layout blocks used for search are used for navigation as well.
 
+### 5. Layout
+
+The **navigation layout** can either have a sidebar or not. Due to that, the narrative layout is **a conditional layout** which depends on the presence of the **request parameter position=sidebar** which is set as it has been defined in the CMS block configuration from your Shopping Experience Layout.
+
+Depending if it`s a sidebar layout or not, **different facets Layout Blocks are being used**. 
+
 
 ## Layout Blocks JSON
 > [
