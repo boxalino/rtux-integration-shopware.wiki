@@ -49,8 +49,9 @@ samples:
 * https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/card/box.html.twig#L11
 * https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/product/listing-collection.html.twig#L12
 
-### Layout
+### 5. Layout
 For the cross-selling context on a product detail page - the default Shopware6 template is used.
+The API returns list of product IDs for every widget declared in the narrative layout (ex: related, similar, accessories, complementary).
 
 ### Layout Blocks JSON
 > [
