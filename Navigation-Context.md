@@ -23,7 +23,7 @@ Optionally, in the sidebar, you can add the "category navigation" element as tha
 If you have already followed up the guidelines for the integration of the cms-slider, please skip steps 1-3.
 
 ## Steps
-###### 1. Declare a service for the CMS definition request 
+### 1. Declare a service for the CMS definition request 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml 
 
 * the CMS request definition is available via an interface 
@@ -39,7 +39,7 @@ https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsC
 > it also adds the filters&facets as configured in the CMS block in your layout
 > this is used in the narrative structure in order to adapt the response structure to your own Shopware6 configuration
 
-###### 2. Declare a service for the ApiCmsLoader
+### 2. Declare a service for the ApiCmsLoader
 
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php
@@ -52,7 +52,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 The ApiCmsLoader will return a _page_ per Shopware6 CMS elements standard.
 It uses the ApiCmsModel https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L38
 
-###### 3. Add the pre-built subscriber
+### 3. Add the pre-built subscriber
 
 In the Framework is available a subscriber which can be used as is:
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php
@@ -72,7 +72,919 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 > A series of helper functions (createCmsSlotEntity, createCmsSlotCollection, createCmsBlockEntity) are provided.
 > These functions can be used to further extend the layout with new sections (top, bottom) or new blocks in existing sections
 
-###### 4. Templating
+### 4. Templating
 
 The templates used are the ones configured in the same required for the search use-case 
 https://github.com/boxalino/rtux-integration-shopware/blob/master/doc/search/INTEGRATION.md#L102
+
+
+## Layout Blocks JSON
+> [
+    {
+        "id": 776,
+        "uniqueKey": "product_list",
+        "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in English\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/listing.html.twig"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            },
+            {
+                "name": "bx-hits",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "model",
+                "values": [
+                    "boxalino.shopware.content.collection"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 786,
+        "uniqueKey": "product",
+        "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n         \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box.html.twig"
+                ]
+            },
+            {
+                "name": "bx-hit",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 787,
+        "uniqueKey": "pagination",
+        "parametersJsonScheme": "{\n  \"title\": \"Pagination\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/pagination.html.twig"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            },
+            {
+                "name": "bx-pagination",
+                "values": [
+                    "accessor"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 795,
+        "uniqueKey": "sorting",
+        "parametersJsonScheme": "{\n  \"title\": \"Sorting\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/sorting.html.twig"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            },
+            {
+                "name": "bx-sort",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "model",
+                "values": [
+                    "Boxalino\\RealTimeUserExperienceApi\\Framework\\Content\\Listing\\ApiSortingModelInterface"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 798,
+        "uniqueKey": "toolbar",
+        "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            },
+            {
+                "name": "bx-hitCounts",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/toolbar.html.twig"
+                ]
+            }
+        ],
+        "subRenderings": [
+            {
+                "parameters": [],
+                "rendering": {
+                    "contexts": [],
+                    "layoutModels": [],
+                    "visualElements": [
+                        {
+                            "visualElementModelUniqueKey": "pagination",
+                            "label": null,
+                            "parameters": [
+                                {
+                                    "name": "accessor",
+                                    "values": [
+                                        ""
+                                    ]
+                                }
+                            ],
+                            "visualElement": null,
+                            "subRenderings": []
+                        },
+                        {
+                            "visualElementModelUniqueKey": "sorting",
+                            "label": null,
+                            "parameters": [
+                                {
+                                    "name": "accessor",
+                                    "values": [
+                                        ""
+                                    ]
+                                }
+                            ],
+                            "visualElement": null,
+                            "subRenderings": []
+                        }
+                    ],
+                    "parameters": null
+                }
+            }
+        ],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 799,
+        "uniqueKey": "listing_wrapper",
+        "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor (empty by default)\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-listing.html.twig"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=f"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 848,
+        "uniqueKey": "facets",
+        "parametersJsonScheme": "",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "bx-facets",
+                "values": [
+                    "accessor"
+                ]
+            },
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/listing/filter-panel.html.twig"
+                ]
+            },
+            {
+                "name": "model",
+                "values": [
+                    "Boxalino\\RealTimeUserExperience\\Framework\\Content\\Listing\\ApiFacetModel"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=f"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+    {
+        "id": 849,
+        "uniqueKey": "facets_sidebar",
+        "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor\"\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-listing.html.twig"
+                ]
+            },
+            {
+                "name": "position",
+                "values": [
+                    "left"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [{
+        "id": 778,
+        "uniqueKey": "title",
+        "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        }\n      }\n    }\n  }\n}",
+        "format": null,
+        "widgets": [],
+        "parameters": [
+            {
+                "name": "template",
+                "values": [
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/page/search/title.html.twig"
+                ]
+            },
+            {
+                "name": "content-resource",
+                "values": [
+                    "c-r=t"
+                ]
+            }
+        ],
+        "subRenderings": [],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    },
+                    "c-r=f"
+                ]
+            },
+            {
+                "name": "section",
+                "values": [
+                    "sidebar"
+                ]
+            }
+        ],
+        "subRenderings": [
+            {
+                "parameters": [],
+                "rendering": {
+                    "contexts": [],
+                    "layoutModels": [],
+                    "visualElements": [
+                        {
+                            "visualElementModelUniqueKey": "facets",
+                            "label": null,
+                            "parameters": [],
+                            "visualElement": null,
+                            "subRenderings": []
+                        }
+                    ],
+                    "parameters": null
+                }
+            }
+        ],
+        "route": "visual-elements",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    }
+]
+
+## Narratives Layout JSON
+> [
+    {
+        "id": 787,
+        "status": null,
+        "uniqueKey": "navigation",
+        "aliases": null,
+        "widgets": [
+            "navigation"
+        ],
+        "allWidgets": null,
+        "parametersJsonScheme": null,
+        "seoContent": {
+            "title": [
+                {
+                    "language": "de",
+                    "value": ""
+                },
+                {
+                    "language": "en",
+                    "value": ""
+                }
+            ],
+            "metaTags": [],
+            "h1": [
+                {
+                    "language": "de",
+                    "value": ""
+                },
+                {
+                    "language": "en",
+                    "value": ""
+                }
+            ],
+            "others": [
+                {
+                    "name": "breadcrumbs",
+                    "value": [
+                        {
+                            "language": "de",
+                            "value": ""
+                        },
+                        {
+                            "language": "en",
+                            "value": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        "contexts": [],
+        "layoutModels": null,
+        "acts": [
+            {
+                "parameters": [
+                    null
+                ],
+                "chapter": {
+                    "format": "CPOActBranching",
+                    "contexts": [
+                        {
+                            "choiceIds": [],
+                            "journeySteps": [],
+                            "variantIds": [],
+                            "excludedUseCaseIds": [],
+                            "languages": [],
+                            "queryTexts": [],
+                            "emptyQuery": null,
+                            "fromIndex": null,
+                            "toIndex": null,
+                            "contextItems": [],
+                            "contextParameters": [
+                                {
+                                    "name": "position",
+                                    "values": [
+                                        "sidebar"
+                                    ]
+                                }
+                            ],
+                            "orContextParameters": null,
+                            "checkOtherContextParametersNotSetExclusive": null,
+                            "checkOtherContextParametersNotSetList": [],
+                            "filters": [],
+                            "orFilters": null,
+                            "checkOtherFiltersNotSetExclusive": null,
+                            "checkOtherFiltersNotSetList": [],
+                            "segmentationUniqueKeys": [],
+                            "scriptConditions": [],
+                            "orScriptConditions": null
+                        }
+                    ],
+                    "subActs": [
+                        {
+                            "parameters": [
+                                null
+                            ],
+                            "act": {
+                                "format": "CPOActChapter",
+                                "contexts": [],
+                                "subActs": [],
+                                "journeyStepUniqueKeys": null,
+                                "callToActions": null,
+                                "renderings": [
+                                    {
+                                        "parameters": [
+                                            null
+                                        ],
+                                        "rendering": {
+                                            "contexts": [],
+                                            "layoutModels": [],
+                                            "visualElements": [
+                                                {
+                                                    "visualElementModelUniqueKey": "listing_wrapper",
+                                                    "label": "Product Listing",
+                                                    "parameters": [
+                                                        {
+                                                            "name": "accessor",
+                                                            "values": [
+                                                                ""
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "visualElement": null,
+                                                    "subRenderings": [
+                                                        {
+                                                            "parameters": [
+                                                                null
+                                                            ],
+                                                            "rendering": {
+                                                                "contexts": [],
+                                                                "layoutModels": [],
+                                                                "visualElements": [
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "toolbar",
+                                                                        "label": "Toolbar with pagination&sorting",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "product_list",
+                                                                        "label": "Product Collection",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "title",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "see_all_label",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "see_all_link",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [
+                                                                                        {
+                                                                                            "visualElementModelUniqueKey": "product",
+                                                                                            "label": "Dynamic Product",
+                                                                                            "parameters": [
+                                                                                                {
+                                                                                                    "name": "displayMode",
+                                                                                                    "values": [
+                                                                                                        "standard"
+                                                                                                    ]
+                                                                                                },
+                                                                                                {
+                                                                                                    "name": "boxLayout",
+                                                                                                    "values": [
+                                                                                                        "standard"
+                                                                                                    ]
+                                                                                                },
+                                                                                                {
+                                                                                                    "name": "accessor",
+                                                                                                    "values": [
+                                                                                                        ""
+                                                                                                    ]
+                                                                                                }
+                                                                                            ],
+                                                                                            "visualElement": null,
+                                                                                            "subRenderings": [
+                                                                                                {
+                                                                                                    "parameters": [
+                                                                                                        null
+                                                                                                    ],
+                                                                                                    "rendering": {
+                                                                                                        "contexts": [],
+                                                                                                        "layoutModels": [],
+                                                                                                        "visualElements": [],
+                                                                                                        "parameters": null
+                                                                                                    }
+                                                                                                }
+                                                                                            ]
+                                                                                        }
+                                                                                    ],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "pagination",
+                                                                        "label": "Pagination",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ],
+                                                                "parameters": null
+                                                            }
+                                                        }
+                                                    ]
+                                                },
+                                                {
+                                                    "visualElementModelUniqueKey": "facets_sidebar",
+                                                    "label": "Sidebar facets",
+                                                    "parameters": [
+                                                        {
+                                                            "name": "accessor",
+                                                            "values": [
+                                                                ""
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "visualElement": null,
+                                                    "subRenderings": [
+                                                        {
+                                                            "parameters": [
+                                                                null
+                                                            ],
+                                                            "rendering": {
+                                                                "contexts": [],
+                                                                "layoutModels": [],
+                                                                "visualElements": [],
+                                                                "parameters": null
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "parameters": null
+                                        }
+                                    }
+                                ],
+                                "parameters": null
+                            }
+                        },
+                        {
+                            "parameters": null,
+                            "act": {
+                                "format": "CPOActChapter",
+                                "contexts": [],
+                                "subActs": [],
+                                "journeyStepUniqueKeys": null,
+                                "callToActions": null,
+                                "renderings": [
+                                    {
+                                        "parameters": [
+                                            null
+                                        ],
+                                        "rendering": {
+                                            "contexts": [],
+                                            "layoutModels": [],
+                                            "visualElements": [
+                                                {
+                                                    "visualElementModelUniqueKey": "listing_wrapper",
+                                                    "label": "Product Listing Wrapper",
+                                                    "parameters": [
+                                                        {
+                                                            "name": "accessor",
+                                                            "values": [
+                                                                ""
+                                                            ]
+                                                        }
+                                                    ],
+                                                    "visualElement": null,
+                                                    "subRenderings": [
+                                                        {
+                                                            "parameters": [
+                                                                null
+                                                            ],
+                                                            "rendering": {
+                                                                "contexts": [],
+                                                                "layoutModels": [],
+                                                                "visualElements": [
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "facets",
+                                                                        "label": "Facets - get updated",
+                                                                        "parameters": [],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "toolbar",
+                                                                        "label": "Toolbar with pagination&sorting",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "product_list",
+                                                                        "label": "Product Collection",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "title",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "see_all_label",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "see_all_link",
+                                                                                "values": [
+                                                                                    "{\"de\":\"\",\"en\":\"\"}"
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [
+                                                                                        {
+                                                                                            "visualElementModelUniqueKey": "product",
+                                                                                            "label": "Dynamic Product",
+                                                                                            "parameters": [
+                                                                                                {
+                                                                                                    "name": "displayMode",
+                                                                                                    "values": [
+                                                                                                        "standard"
+                                                                                                    ]
+                                                                                                },
+                                                                                                {
+                                                                                                    "name": "boxLayout",
+                                                                                                    "values": [
+                                                                                                        "standard"
+                                                                                                    ]
+                                                                                                },
+                                                                                                {
+                                                                                                    "name": "accessor",
+                                                                                                    "values": [
+                                                                                                        ""
+                                                                                                    ]
+                                                                                                }
+                                                                                            ],
+                                                                                            "visualElement": null,
+                                                                                            "subRenderings": [
+                                                                                                {
+                                                                                                    "parameters": [
+                                                                                                        null
+                                                                                                    ],
+                                                                                                    "rendering": {
+                                                                                                        "contexts": [],
+                                                                                                        "layoutModels": [],
+                                                                                                        "visualElements": [],
+                                                                                                        "parameters": null
+                                                                                                    }
+                                                                                                }
+                                                                                            ]
+                                                                                        }
+                                                                                    ],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "visualElementModelUniqueKey": "pagination",
+                                                                        "label": "Pagination",
+                                                                        "parameters": [
+                                                                            {
+                                                                                "name": "accessor",
+                                                                                "values": [
+                                                                                    ""
+                                                                                ]
+                                                                            }
+                                                                        ],
+                                                                        "visualElement": null,
+                                                                        "subRenderings": [
+                                                                            {
+                                                                                "parameters": [
+                                                                                    null
+                                                                                ],
+                                                                                "rendering": {
+                                                                                    "contexts": [],
+                                                                                    "layoutModels": [],
+                                                                                    "visualElements": [],
+                                                                                    "parameters": null
+                                                                                }
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ],
+                                                                "parameters": null
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            ],
+                                            "parameters": null
+                                        }
+                                    }
+                                ],
+                                "parameters": null
+                            }
+                        }
+                    ],
+                    "indexesTrue": [
+                        0
+                    ],
+                    "indexesFalse": [
+                        1
+                    ]
+                }
+            }
+        ],
+        "parameters": [],
+        "route": "narratives",
+        "reqParams": null,
+        "$fromServer": true,
+        "parentResource": null,
+        "restangularCollection": false,
+        "isSelected": true
+    }
+]
