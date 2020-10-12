@@ -5,7 +5,8 @@ JSON samples of both elements are provided with these guidelines and must be imp
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
 
 ## About
-Similar to the _cms-slider_ integration, the CMS block slot content is being updated with the use of the same observer.
+Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), the CMS block slot content is being updated with the use of the same observer.
+
 A CMS element is similar to a _listing_ request/context: it can be used with facets as well.
 
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
@@ -15,12 +16,12 @@ The required properties are marked with a * (star).
 In the case of navigation, the layout is presented with a list of facets.
 There are 2 ways to integrate the CMS block:
 1. with a sidebar (by enabling the _Sidebar Layout_ switch)
-2. full-width (or without a sidebar)
+2. full-width (without a sidebar)
 
-In both cases, the Boxalino Narrative CMS block must be added in the *main content section*, not in the "sidebar".
+**In both cases, the Boxalino Narrative CMS block must be added in the *main content section*, not in the "sidebar".**
 Optionally, in the sidebar, you can add the "category navigation" element as that one is not part of the Boxalino response.
 
-If you have already followed up the guidelines for the integration of the cms-slider, please skip steps 1-3.
+If you have already followed up the guidelines for the integration of the [CMS Context](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), please skip steps 1-3.
 
 ## Steps
 ### 1. Declare a service for the CMS definition request 
