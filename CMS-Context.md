@@ -13,49 +13,54 @@ All properties are declared in the CMS block configuration from your Shopping Ex
 The required properties are marked with a * (star).
 
 ## Steps
- ### 1. Declare a service for the CMS definition request 
+ ### 1.  Create the CMS request context service and declare it as a service
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml 
 
-* the CMS request definition is available via an interface 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/ListingRequestDefinitionInterface.php
-and has been declared as a service in BoxalinoRealTimeUserExperience
+* the CMS request definition is available via [an interface](https://github.com/boxalino/rtux-shopware/blob/master/src/Service/Api/Request/Definition/ListingRequestDefinitionInterface.php) and has been declared as a service in [BoxalinoRealTimeUserExperienceApi](https://github.com/boxalino/rtux-api-php/blob/master/src/Resources/config/definition.xml#L22) repository
 
-* the CMS request context is done by extending the context abstract provided in the Framework 
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php
-(CMS context sample https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Cms.php)
+* the **default** CMS request context is done by extending the [context abstract provided in the Framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/CmsContextAbstract.php)
+(check [integration CMS context definition class](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Cms.php))
 
 ### 2. Declare a service for the ApiCmsLoader
 
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php
-this content loader has to be declared as a service:
+
+This content loader has to be declared as a service:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L18
 
-the CMS definition request from step#1 must be declared via a setter injection with "setApiContext"
+The CMS definition request from step#1 must be declared via a setter injection with "setApiContext"
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L22
 
 The ApiCmsLoader will return a _page_ per Shopware6 CMS elements standard.
-It uses the ApiCmsModel https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiCmsModel.php
+In the BoxalinoRealTimeUserExperience plugin, the [ApiCmsModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L30) has been [declared as a preference for the requested API interface](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/config/services/api.xml#L22)
 
-### 3. Add the pre-built subscriber
+### 3.Activate the CMS subscriber (part of BoxalinoRealTimeUserExperience plugin)
 
-In the Framework is available a subscriber which can be used as is:
-https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php
+IIn the Framework has been created a [CMS subscriber](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php).
+The subscriber adds CMS content to the Shopware Experience pages  and can be extended in order to alter the provided logic/behavior.
 
-In order to integrate it, you have to declare it:
+In order to enable it, it has to be declared in your integration repository:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L27
 
 > The context ApiCmsLoader is being used to read the configuration of the CMS block, make the request to Boxalino API and structure the response
 
-> The subscriber ApiCmsLoaderSubscriber is being used to go through the layout`s sections&blocks and identify the narrative element, 
+> The subscriber ApiCmsLoaderSubscriber is being used to go through the layout`s sections & blocks and identify the narrative element, 
 > https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php#L81
+> A series of helper functions (createCmsSlotEntity, createCmsSlotCollection, createCmsBlockEntity) are provided.
+> These functions can be used to further extend the layout with new sections (top, bottom) or new blocks in existing sections
 
 ### 4. Templating
 
-The templates used are the ones configured in the sample layout block _product_slider_ and _product_
+The templates are configured in the JSON for the layout blocks _product_slider_ and _product_
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/element/cms-element-product-slider.html.twig
 
-There has been applied minimum updates which can be checked by mapping it with the default Shopware6 template.
+There are minimum updates from the default Shopware6 templates.
+
+### 5. Layout
+The layout returned for the widget request is part of your [Boxalino Intelligence Narratives](https://intelligence.bx-cloud.com/#/app/narratives) configuration.
+
+For this sample, a product slider will be returned.
 
 ## Layout Blocks JSON
 > 
