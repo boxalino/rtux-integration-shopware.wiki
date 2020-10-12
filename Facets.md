@@ -60,6 +60,14 @@ The [facet options templates](https://github.com/boxalino/rtux-integration-shopw
 
 The facet option properties can be accessed with the use of the [FacetValue accessor](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/FacetValue.php)
 
+## Facets (request & response)
+The facets can be part of the API request (in the integration for specific views OR by user selection).
+
+The facets can also be configured directly in [Boxalino Intelligence Admin (Facets view)](https://intelligence.bx-cloud.com/#/app/facets).
+**The preferred and transparent recommended way is to configure the facets in Boxalino Intelligence.**
+
+**The range facets required for your project must declared in an element such as the [IntegrationContextTrait](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/IntegrationContextTrait.php)**
+
 ## Strategies
 ### 1. Update facets based on user selected options
 _In order to integrate this functionality, the AJAX Narrative layout structure has to be imported in the Boxalino Intelligence Admin._
