@@ -71,7 +71,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 
 ### 4. Templating
 
-The templates used are the ones configured in the Layout Blocks definitions. Same layout blocks used for search are used for navigation as well.
+The templates are configured in the Layout Blocks definitions. Same layout blocks used for search are used for navigation as well.
 
 ### 5. Layout
 
