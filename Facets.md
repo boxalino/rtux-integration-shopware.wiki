@@ -11,6 +11,8 @@ The proposed template is [the filter-panel template](https://github.com/boxalino
    *  you can define different filter-view templates based on the [**configured facet visualisation**](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L50)
    * same goes for the [active filters](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/listing/filter-panel.html.twig#L111)
 
+The Javascript [SearchWidget has been extended](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-listing-filter/rtux-listing-filter.plugin.js) and other Shopware6 widgets can be replaced as well.
+
 ## Facet & Facet Options
 The facet list is accessed via the [ApiFacetModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiFacetModel.php) which is configured as "model" for the **bx-facets** Layout Block element. The facet properties can be accessed with the use of the [Facet accessor](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/Facet.php)
 
