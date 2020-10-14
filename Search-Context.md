@@ -6,6 +6,17 @@ JSON samples of both elements are provided with these guidelines and must be imp
 
 _The default Shopware6 search layout is a one-column layout. Coming up soon: search layout with facets on the sidebar_
 
+### The Search Strategy
+
+During a search request, there are 3 available scenarios for a response:
+1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
+2. there are sub-phrases matches - multiple lists of products to be displayed (per each sub-query match)
+3. there are no matches - a list of "noresults" recommendations is returned
+
+Based on the described branches, the **search layout is a conditional layout.**
+In the integration guidelines all 3 scenarios are part of the narrative layout.
+
+
 ## Steps
 
 ### 1. Create the search request context and declare it as a service
@@ -85,16 +96,6 @@ These are to be styled and adapted per your project requirements. Boxalino is no
 More templates for this use-case (sorting, toolbar, pagination, filters, etc):
 https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component
 
-
-### 8. Layout
-
-During a search request, there are 3 available scenarios for a response:
-1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
-2. there are sub-phrases matches - multiple lists of products to be displayed (per each sub-query match)
-3. there are no matches - a list of "noresults" recommendations is returned
-
-Based on the described branches, the **search layout is a conditional layout.**
-In the integration guidelines all 3 scenarios are part of the narrative layout.
 
 
 ## Layout Blocks JSON
