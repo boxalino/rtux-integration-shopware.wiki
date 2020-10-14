@@ -6,7 +6,7 @@ JSON samples of both elements are provided with these guidelines and must be imp
 
 _The default Shopware6 search layout is a one-column layout. Coming up soon: search layout with facets on the sidebar_
 
-### The Search Strategy
+## The Search Strategy
 
 During a search request, there are 3 available scenarios for a response:
 1. there are matches for the search query (or a corrected search query) - a list of products & facets to be displayed
