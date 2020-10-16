@@ -2,6 +2,9 @@
 
 When your own integration repository has been created, please share the **namespace** in order to load the Layout Blocks and set the default narrative layouts in the account. Reach out on Slack whenever you`re ready.
 
+**The full integration repository must be replicated ONLY if a full-feature test is desired. Otherwise, create a simple Shopware6 repository and follow the integration per your project features requirement.**
+
+
 1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
 
 2. Change the namespace by:
@@ -32,3 +35,5 @@ When your own integration repository has been created, please share the **namesp
     * The block is found in the block category "Commerce" , with the name Boxalino Narrative. 
     * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
 
+
+**Please be aware that the Narrative layout, Facets and Layout Blocks are found in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
