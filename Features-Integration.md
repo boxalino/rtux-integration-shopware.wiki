@@ -9,3 +9,5 @@ Please check the list bellow.
 4. Navigation (via [Shopping Experience Layout](https://github.com/boxalino/rtux-integration-shopware/wiki/Navigation-Context))
 6. [Search](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context) 
 7. Dynamic pages (ex: [brand pages](https://github.com/boxalino/rtux-integration-shopware/wiki/Dynamic-Context))
+
+**Please be aware that the Layout Blocks, Facets & Narratives must be configured in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
