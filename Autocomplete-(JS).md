@@ -6,6 +6,8 @@ JSON samples of both elements are provided with these guidelines and must be imp
 
 The guidelines follow a default Shopware6 autocomplete view/response.
 
+**The provided JSON samples for the Narrative layout and the Layout blocks must be imported in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
+
 ## Steps
 ### 1. Extend the base.html.twig and add the configuration for the JS (when custom autocomplete parameters required)
 
