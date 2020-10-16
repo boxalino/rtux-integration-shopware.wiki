@@ -1,5 +1,6 @@
-**Please be aware that there have to be designed Layout Blocks in Boxalino Intelligence Admin**
-**and that there has to exist a narrative attached to the widget "<b>home</b>" (for this example)**
+**Please be aware that there have to be designed Layout Blocks in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
+
+**Make sure there is a narrative linked to the widget "home" (this example)**
 
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
