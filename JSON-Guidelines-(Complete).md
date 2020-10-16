@@ -1,4 +1,4 @@
-JSON samples of all elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+JSON samples of all elements are provided with these guidelines and must be imported in your [Boxalino Intelligence Admin panel](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin).
 
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
 
