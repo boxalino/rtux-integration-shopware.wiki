@@ -628,7 +628,7 @@ These are the layout blocks for a default setup:
 
 
 ## Marketing >> Narratives
-> [
+`[
     {
         "id": 728,
         "status": null,
@@ -3601,4 +3601,4 @@ These are the layout blocks for a default setup:
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
