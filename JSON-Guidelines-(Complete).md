@@ -584,7 +584,7 @@ These are the layout blocks for a default setup:
             {
                 "name": "template",
                 "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-listing.html.twig"
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-sidebar-filter.html.twig"
                 ]
             },
             {
