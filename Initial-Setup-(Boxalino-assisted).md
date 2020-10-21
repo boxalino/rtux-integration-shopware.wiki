@@ -22,8 +22,6 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
 3. **Communicate your project namespace** back to Boxalino. We will load the [_elements JSON_](https://github.com/boxalino/rtux-integration-shopware/wiki/JSON-Guidelines-(Complete)) and load the default narrative layouts in your account (step 8 in the Integration Setup)
 
 4. Activate the plugins (Shopware 6 way)
-    * `./bin/console plugin:install --activate --clearCache BoxalinoRealTimeUserExperience `
-    * `./bin/console plugin:install --activate --clearCache BoxalinoExporter`
     * your plugin activation
 
 5. Re-compile the theme (administration and frontend)
