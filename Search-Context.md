@@ -1222,10 +1222,10 @@ https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 ## Narrative Layout JSON (Shopware6 default)
-> [
+`[
     {
         "id": 783,
         "status": null,
