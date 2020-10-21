@@ -36,5 +36,6 @@ When your own integration repository has been created, please share the **namesp
     * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
     * For "_navigation_" - create 2 new different **Landing Pages** layouts - with sidebar and without.
 
+**Please be aware that the API request will not be possible until there is an active data index for the account (step #7).**
 
 **Please be aware that the Narrative layout, Facets and Layout Blocks are found in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
