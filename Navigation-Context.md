@@ -82,7 +82,7 @@ Depending if it`s a sidebar layout or not, **different facets Layout Blocks are 
 
 
 ## Layout Blocks JSON
-> [
+`[
     {
         "id": 776,
         "uniqueKey": "product_list",
@@ -457,10 +457,10 @@ Depending if it`s a sidebar layout or not, **different facets Layout Blocks are 
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 ## Narratives Layout JSON
-> [
+`[
     {
         "id": 787,
         "status": null,
@@ -990,4 +990,4 @@ Depending if it`s a sidebar layout or not, **different facets Layout Blocks are 
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
