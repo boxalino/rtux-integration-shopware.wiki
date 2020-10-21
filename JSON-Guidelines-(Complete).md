@@ -237,7 +237,7 @@ These are the layout blocks for a default setup:
             {
                 "name": "template",
                 "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-item.html.twig"
+                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-text.html.twig"
                 ]
             },
             {
