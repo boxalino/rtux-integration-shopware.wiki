@@ -1,0 +1,14 @@
+### Purpose
+This page will keep track of relevant integration layer updates for the Boxalino Features.
+
+## Search
+- **tag 2.1.2** - facets sidebar strategy [commit](https://github.com/boxalino/rtux-integration-shopware/commit/87027615300445c641dade7a1c459f3daf4c9605)
+
+## Navigation
+- **tag 2.1.2** - facets sidebar strategy [commit](https://github.com/boxalino/rtux-integration-shopware/commit/87027615300445c641dade7a1c459f3daf4c9605)
+
+## Autocomplete (JS)
+- **tag 2.1.1** - migration of properties to JS file; extra properties added to request [commit](https://github.com/boxalino/rtux-integration-shopware/commit/16aabb85e721d7b0e6e9951b438c49ec13bd06e6)
+
+## Exporter
+- **tag 2.1.0** - boxalino/exporter-shopware6 dependency version set to 1.1.2 / handler parent update [commit](https://github.com/boxalino/rtux-integration-shopware/commit/03a031c9fedd5e4c39d34528659b690ff0c0f916)
