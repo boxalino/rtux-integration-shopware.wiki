@@ -4,7 +4,14 @@ When your own integration repository has been created, please share the **namesp
 
 **The full integration repository must be replicated ONLY if a full-feature test is desired. Otherwise, create a simple Shopware6 repository and follow the integration per your project features requirement.**
 
+## Prerequisites
+Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#setup) steps, from a project level, please run:
+   * `composer require boxalino/rtux-shopware`
+   * `composer require boxalino/exporter-shopware6`
+   * `./bin/console plugin:refresh`
+   * `./bin/console plugin:install --activate --clearCache BoxalinoExporter BoxalinoRealTimeUserExperience`
 
+## Setup
 1. Copy (not clone!) the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
 
 2. Change the namespace by:
