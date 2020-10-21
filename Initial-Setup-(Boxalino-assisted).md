@@ -34,6 +34,7 @@ When your own integration repository has been created, please share the **namesp
 8. Per Shopware6 layout-strategy, the category uses the Shopping Experiences layouts. _In order to enable navigation and edit the home page - new layouts with the narrative CMS block needs to be created._ 
     * The block is found in the block category "Commerce" , with the name Boxalino Narrative. 
     * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
+    * For "_navigation_" - create 2 new different **Landing Pages** layouts - with sidebar and without.
 
 
 **Please be aware that the Narrative layout, Facets and Layout Blocks are found in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
