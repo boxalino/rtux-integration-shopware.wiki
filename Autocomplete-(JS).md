@@ -13,11 +13,7 @@ The guidelines follow a default Shopware6 autocomplete view/response.
 If no other (custom) configurations are needed, the data set on Storefront for the TrackerSubscriber can be used.
 https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/views/storefront/component/analytics.html.twig#L7
 
-As seen in [the extended template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/layout/header/search.html.twig),
-the following parameters are defined:
-   1. number of returned products _apiProductsCount_
-   2. number returned textual suggestion _apiSuggestionsCount_
-   3. your system group by field _apiProductsGroupBy_
+Copy the [the extended header/search template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/layout/header/search.html.twig)
 
 Depending on your autocomplete design, other configurations can be set which then you can use in the Vue JS plugin.
 
@@ -36,6 +32,15 @@ Optionally, you can just import the provided JSON for _optimization strategy_ in
 The sample JS plugin can be found here:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-autocomplete/rtux-autocomplete.plugin.js
 
+As seen in [js plugin](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-autocomplete/rtux-autocomplete.plugin.js#L64),
+the following parameters are custom for your integration:
+   1. number of textual suggestions  
+   2. flag to highlight matching search term in the textual suggestion 
+   3. html markup for textual suggestion highlight start 
+   4. html markup for textual suggestion highlight end
+   5. the products group-by field
+   6. number of products
+
 It makes use of the [rtux-shopware plugin RtuxApiHelper](https://github.com/boxalino/rtux-shopware/blob/master/src/Resources/app/storefront/src/rtux-api/rtux-api.helper.js) to create the API request JSON
 
 ### 4. Create the render helper for the visual elements segments
@@ -46,6 +51,8 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 
 To keep the order of the autocomplete response elements (products list, suggestion list, see all) detached from the technical integration,
 a property [*callback*](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/rtux-autocomplete/rtux-autocomplete.helper.js#L55) has been set on the **visual elements** which dictates to the wrapper what template to render.
+
+_Like any other part of the integration repository - it is subject to integrator`s choice of strategy. The JS render helper and plugin can be extended to support the display of additional content (blog posts, links to categories, etc)_
 
 ### 5. Register the API autocomplete plugin
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/app/storefront/src/main.js#L7
