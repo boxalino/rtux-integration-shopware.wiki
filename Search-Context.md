@@ -100,7 +100,7 @@ https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/
 
 
 ## Layout Blocks JSON
-> [
+`[
     {
         "id": 776,
         "uniqueKey": "product_list",
@@ -452,10 +452,10 @@ https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 ## Narrative Layout JSON (AJAX)
-> [
+`[
     {
         "id": 782,
         "status": null,
@@ -1978,5 +1978,4 @@ https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/
         "restangularCollection": false,
         "isSelected": true
     }
-]
-
+]`
