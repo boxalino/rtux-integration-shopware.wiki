@@ -5,7 +5,7 @@ When your own integration repository has been created, please share the **namesp
 **The full integration repository must be replicated ONLY if a full-feature test is desired. Otherwise, create a simple Shopware6 repository and follow the integration per your project features requirement.**
 
 
-1. Copy the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
+1. Copy (not clone!) the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
 
 2. Change the namespace by:
     * update your project`s the composer.json dependencies, psr-4 & extra declaration as seen on [composer.json](https://github.com/boxalino/rtux-integration-shopware/blob/master/composer.json)
