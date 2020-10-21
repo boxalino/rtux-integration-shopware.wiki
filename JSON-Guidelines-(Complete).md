@@ -4,6 +4,7 @@ JSON samples of all elements are provided with these guidelines and must be impo
 
 ## Advanced >> Template Resources
 The below samples will add the logic for the 3-strategies search:
+
 `[
     {
         "id": 357,
@@ -50,6 +51,7 @@ The below samples will add the logic for the 3-strategies search:
 
 ## Marketing >> Layout Block
 These are the layout blocks for a default setup:
+
 `[
     {
         "id": 774,
