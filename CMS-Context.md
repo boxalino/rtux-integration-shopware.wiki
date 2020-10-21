@@ -64,8 +64,7 @@ The layout returned for the widget request is part of your [Boxalino Intelligenc
 For this sample, a product slider will be returned.
 
 ## Layout Blocks JSON
-> 
-[
+`[
     {
         "id": 783,
         "uniqueKey": "product_slider",
@@ -140,11 +139,11 @@ For this sample, a product slider will be returned.
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 
 ## Narratives Layout JSON
-> [
+`[
     {
         "id": 728,
         "status": null,
@@ -351,5 +350,5 @@ For this sample, a product slider will be returned.
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
