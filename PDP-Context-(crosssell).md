@@ -55,7 +55,7 @@ For the cross-selling context on a product detail page - the default Shopware6 t
 The API returns list of product IDs for every widget declared in the narrative layout (ex: related, similar, accessories, complementary).
 
 ### Layout Blocks JSON
-> [
+`[
     {
         "id": 786,
         "uniqueKey": "product",
@@ -124,11 +124,11 @@ The API returns list of product IDs for every widget declared in the narrative l
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 
 ### Narratives JSON
-> [
+`[
     {
         "id": 763,
         "status": null,
@@ -548,5 +548,5 @@ The API returns list of product IDs for every widget declared in the narrative l
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
