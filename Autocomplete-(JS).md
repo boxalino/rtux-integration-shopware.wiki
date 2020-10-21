@@ -57,7 +57,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 Please check the guidelines for the [Autocomplete (Server Fallback)](https://github.com/boxalino/rtux-integration-shopware/wiki/Autocomplete-(Server-Fallback))
 
 ## Layout Blocks JSON
-> [
+`[
     {
         "id": 774,
         "uniqueKey": "autocomplete_text_list",
@@ -292,11 +292,11 @@ Please check the guidelines for the [Autocomplete (Server Fallback)](https://git
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 
 ## Narrative Layout JSON
-> [
+`[
     {
         "id": 729,
         "status": null,
@@ -665,4 +665,4 @@ Please check the guidelines for the [Autocomplete (Server Fallback)](https://git
         "status": true,
         "isSelected": true
     }
-]
+]`
