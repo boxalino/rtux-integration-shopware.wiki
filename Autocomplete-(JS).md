@@ -580,7 +580,7 @@ Please check the guidelines for the [Autocomplete (Server Fallback)](https://git
         "restangularCollection": false,
         "isSelected": true
     }
-]
+]`
 
 ## Optimization strategy (add return fields)
 `[
