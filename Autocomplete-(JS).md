@@ -583,7 +583,7 @@ Please check the guidelines for the [Autocomplete (Server Fallback)](https://git
 ]
 
 ## Optimization strategy (add return fields)
-> [
+`[
     {
         "id": 0,
         "useCaseModelSource": "library",
