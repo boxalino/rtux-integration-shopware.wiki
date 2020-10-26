@@ -11,6 +11,8 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
    * `./bin/console plugin:refresh`
    * `./bin/console plugin:install --activate --clearCache BoxalinoExporter BoxalinoRealTimeUserExperience`
 
+**If there is no requirement of a full-feature integration, please use the [tag 1.0.0](https://github.com/boxalino/rtux-integration-shopware/tree/1.0.0) as a source for the integration layer base.**
+
 ## Setup
 1. Copy (not clone!) the integration repository [src](https://github.com/boxalino/rtux-integration-shopware/tree/master/src) in **your own private repository/project codebase**
 
