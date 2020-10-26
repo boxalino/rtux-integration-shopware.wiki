@@ -17,6 +17,8 @@ Before any API call can be done, the following dependencies have to be declared:
 3. Declare the [Sorting model](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L23)
 4. Get acquainted with the [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin) 
 
+Optionally, you can use the [tag version 1.0.0](https://github.com/boxalino/rtux-integration-shopware/tree/1.0.0) as an idea on what is the base of the integration layer.
+
 ## Integration order
 For an organic migration to the Boxalino eco-system, we recommend the integration order as described on [the Features Integration wiki](https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration)
 
