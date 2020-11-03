@@ -9,7 +9,8 @@ JSON samples of both elements are provided with these guidelines and must be imp
 Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), the CMS block slot content is being updated with the use of the same observer.
 
 A CMS element is similar to a _listing_ request/context: it can be used with facets as well.
-**Create a new Landing Page for the navigation integration.**
+
+**Create a new Landing Page for the navigation integration layout.**
 
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
