@@ -56,579 +56,793 @@ The below samples will add the logic for the 3-strategies search:
 These are the layout blocks for a default setup:
 
 `[
-    {
-        "id": 774,
-        "uniqueKey": "autocomplete_text_list",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Text List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "bx-acQueries",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-list.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 775,
-        "uniqueKey": "autocomplete_product_list",
-        "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in English\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-list.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-hits",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 776,
-        "uniqueKey": "product_list",
-        "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link label in English\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"See all link in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/listing.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-hits",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "model",
-                "values": [
-                    "boxalino.shopware.content.collection"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 778,
-        "uniqueKey": "title",
-        "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        }\n      }\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/page/search/title.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 782,
-        "uniqueKey": "search_title",
-        "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Normal Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in English\"\n        }\n      }\n    },\n    \"corrected_title\": {\n      \"type\": \"object\",\n      \"title\": \"Corrected Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search titlein English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"facet accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/page/search/title.html.twig"
-                ]
-            },
-            {
-                "name": "bx-search-title",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 783,
-        "uniqueKey": "product_slider",
-        "parametersJsonScheme": "{\n  \"title\": \"Slider Parameters (per Shopware configurations)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"verticalAlign\": {\n      \"title\": \"Vertical Align\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"flext-start\",\n        \"center\",\n        \"flex-end\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"navigation\": {\n      \"title\": \"Navigation\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"rotate\": {\n      \"title\": \"Automatic sliding\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"border\": {\n      \"title\": \"Border\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"elMinWidth\": {\n      \"title\": \"Element Minimal Width\",\n      \"type\": \"string\",\n      \"description\": \"ex: 150px\"\n    },\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-slider.html.twig"
-                ]
-            },
-            {
-                "name": "bx-hits",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "model",
-                "values": [
-                    "boxalino.shopware.content.collection"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 784,
-        "uniqueKey": "autocomplete_text",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete text\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-text.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-acQuery",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 785,
-        "uniqueKey": "autocomplete_product",
-        "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-item.html.twig"
-                ]
-            },
-            {
-                "name": "bx-hit",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 786,
-        "uniqueKey": "product",
-        "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n         \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box.html.twig"
-                ]
-            },
-            {
-                "name": "bx-hit",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 787,
-        "uniqueKey": "pagination",
-        "parametersJsonScheme": "{\n  \"title\": \"Pagination\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/pagination.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-pagination",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 795,
-        "uniqueKey": "sorting",
-        "parametersJsonScheme": "{\n  \"title\": \"Sorting\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/sorting.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-sort",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "model",
-                "values": [
-                    "Boxalino\\RealTimeUserExperienceApi\\Framework\\Content\\Listing\\ApiSortingModelInterface"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 798,
-        "uniqueKey": "toolbar",
-        "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-hitCounts",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/toolbar.html.twig"
-                ]
-            }
-        ],
-        "subRenderings": [
-            {
-                "parameters": [],
-                "rendering": {
-                    "contexts": [],
-                    "layoutModels": [],
-                    "visualElements": [
-                        {
-                            "visualElementModelUniqueKey": "pagination",
-                            "label": null,
-                            "parameters": [
-                                {
-                                    "name": "accessor",
-                                    "values": [
-                                        ""
-                                    ]
-                                }
-                            ],
-                            "visualElement": null,
-                            "subRenderings": []
-                        },
-                        {
-                            "visualElementModelUniqueKey": "sorting",
-                            "label": null,
-                            "parameters": [
-                                {
-                                    "name": "accessor",
-                                    "values": [
-                                        ""
-                                    ]
-                                }
-                            ],
-                            "visualElement": null,
-                            "subRenderings": []
-                        }
-                    ],
-                    "parameters": null
-                }
-            }
+  {
+    "id": 1031,
+    "uniqueKey": "text_url_grid",
+    "parametersJsonScheme": "{\n  \"title\": \"Text with Redirect\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"text\": {\n      \"type\": \"object\",\n      \"title\": \"Text\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Set text on German store\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Set text on French store\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Set text on English store\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Set text on Italian store\"\n        }\n      }\n    },\n    \"href\": {\n      \"type\": \"object\",\n      \"title\": \"Redirect\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Set redirect on German store\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Set redirect on French store\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Set redirect on English store\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Set redirect on Italian store\"\n        }\n      }\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
         ]
-    },
-    {
-        "id": 799,
-        "uniqueKey": "listing_wrapper",
-        "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor (empty by default)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-listing.html.twig"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 806,
-        "uniqueKey": "autocomplete_see_all",
-        "parametersJsonScheme": "{\n  \"title\": \"Text with Link\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        }\n      }\n    },\n    \"term\": {\n      \"type\": \"string\",\n      \"title\": \"Search Term\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/see-all.html.twig"
-                ]
-            },
-            {
-                "name": "bx-hitCounts",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 807,
-        "uniqueKey": "autocomplete_wrapper",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/search-suggest.html.twig"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 820,
-        "uniqueKey": "cross-selling",
-        "parametersJsonScheme": "{\n  \"title\": \"Cross-selling\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"name\": {\n      \"type\": \"object\",\n      \"title\": \"Name\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Name in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Name in English\"\n        }\n      }\n    },\n    \"type\": {\n      \"type\": \"string\",\n      \"title\": \"Cross-selling Type\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty except for main type)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "bx-hits",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "model",
-                "values": [
-                    "boxalino.shopware.content.collection"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 848,
-        "uniqueKey": "facets",
-        "parametersJsonScheme": "",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "bx-facets",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/listing/filter-panel.html.twig"
-                ]
-            },
-            {
-                "name": "model",
-                "values": [
-                    "Boxalino\\RealTimeUserExperience\\Framework\\Content\\Listing\\ApiFacetModel"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            }
-        ],
-        "subRenderings": []
-    },
-    {
-        "id": 849,
-        "uniqueKey": "facets_sidebar",
-        "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-sidebar-filter.html.twig"
-                ]
-            },
-            {
-                "name": "position",
-                "values": [
-                    "left"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            },
-            {
-                "name": "section",
-                "values": [
-                    "sidebar"
-                ]
-            }
-        ],
-        "subRenderings": [
-            {
-                "parameters": [],
-                "rendering": {
-                    "contexts": [],
-                    "layoutModels": [],
-                    "visualElements": [
-                        {
-                            "visualElementModelUniqueKey": "facets",
-                            "label": null,
-                            "parameters": [],
-                            "visualElement": null,
-                            "subRenderings": []
-                        }
-                    ],
-                    "parameters": null
-                }
-            }
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/api/text-with-redirect.html.twig"
         ]
-    }
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 1032,
+    "uniqueKey": "wrapper",
+    "parametersJsonScheme": null,
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/api/wrapper.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 774,
+    "uniqueKey": "autocomplete_text_list",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Text List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-acQueries",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-list.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 775,
+    "uniqueKey": "autocomplete_product_list",
+    "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"label in Italian\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in Italian\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in Italian\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-list.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 776,
+    "uniqueKey": "product_list",
+    "parametersJsonScheme": "{\n  \"title\": \"Product List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"label in Italian\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See All Results Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in Italian\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See All Results Link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in Italian\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/listing.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "boxalino.shopware.content.collection"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 778,
+    "uniqueKey": "title",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Title in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Title in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Title in Italian\"\n        }\n      }\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/page/search/title.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 782,
+    "uniqueKey": "search_title",
+    "parametersJsonScheme": "{\n  \"title\": \"Title (H1)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Normal Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Normal search title in Italian\"\n        }\n      }\n    },\n    \"corrected_title\": {\n      \"type\": \"object\",\n      \"title\": \"Corrected Search Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search title in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search title in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Corrected search title in Italian\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"facet accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/page/search/title.html.twig"
+        ]
+      },
+      {
+        "name": "bx-search-title",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 783,
+    "uniqueKey": "product_slider",
+    "parametersJsonScheme": "{\n  \"title\": \"Slider Parameters (per Shopware configurations)\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"verticalAlign\": {\n      \"title\": \"Vertical Align\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"flext-start\",\n        \"center\",\n        \"flex-end\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"navigation\": {\n      \"title\": \"Navigation\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"rotate\": {\n      \"title\": \"Automatic sliding\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"border\": {\n      \"title\": \"Border\",\n      \"type\": \"boolean\",\n      \"format\": \"checkbox\"\n    },\n    \"elMinWidth\": {\n      \"title\": \"Element Minimal Width\",\n      \"type\": \"string\",\n      \"description\": \"ex: 150px\"\n    },\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Title\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Slider Title in Italian\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-slider.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "boxalino.shopware.content.collection"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 784,
+    "uniqueKey": "autocomplete_text",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete text\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-acQuery",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-text.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 785,
+    "uniqueKey": "autocomplete_product",
+    "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-item.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hit",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 786,
+    "uniqueKey": "product",
+    "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"displayMode\": {\n      \"title\": \"Display Mode\",\n      \"type\": \"string\",\n      \"enum\": [\n        \"\",\n        \"standard\",\n        \"cover\",\n        \"contain\"\n      ]\n    },\n    \"boxLayout\": {\n      \"title\": \"Layout Type\",\n      \"type\": \"string\",\n      \"enum\": [\n         \"\",\n        \"standard\",\n        \"image\",\n        \"minimal\"\n      ]\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hit",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": true,
+    "isSelected": true
+  },
+  {
+    "id": 787,
+    "uniqueKey": "pagination",
+    "parametersJsonScheme": {
+      "title": "Pagination",
+      "type": "object",
+      "properties": {
+        "accessor": {
+          "type": "string",
+          "description": "hits accessor (typically leave empty)"
+        }
+      }
+    },
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/pagination.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-pagination",
+        "values": [
+          "accessor"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 795,
+    "uniqueKey": "sorting",
+    "parametersJsonScheme": {
+      "title": "Sorting",
+      "type": "object",
+      "properties": {
+        "accessor": {
+          "type": "string",
+          "description": "hits accessor (typically leave empty)"
+        }
+      }
+    },
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/sorting.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-sort",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperienceApi\\Framework\\Content\\Listing\\ApiSortingModelInterface"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 798,
+    "uniqueKey": "toolbar",
+    "parametersJsonScheme": "{\n  \"title\": \"Accessor\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/toolbar.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "pagination",
+              "label": null,
+              "parameters": [
+                {
+                  "name": "accessor",
+                  "values": [
+                    ""
+                  ],
+                  "value": ""
+                }
+              ],
+              "visualElement": null,
+              "subRenderings": [],
+              "startVal": {
+                "accessor": ""
+              },
+              "hiddenParams": {}
+            },
+            {
+              "visualElementModelUniqueKey": "sorting",
+              "label": null,
+              "parameters": [
+                {
+                  "name": "accessor",
+                  "values": [
+                    ""
+                  ],
+                  "value": ""
+                }
+              ],
+              "visualElement": null,
+              "subRenderings": [],
+              "startVal": {
+                "accessor": ""
+              },
+              "hiddenParams": {}
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 799,
+    "uniqueKey": "listing_wrapper",
+    "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor (empty by default)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-product-listing.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 806,
+    "uniqueKey": "autocomplete_see_all",
+    "parametersJsonScheme": "{\n  \"title\": \"Text with Link\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        },\n         \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"label in Italian\"\n        }\n      }\n    },\n    \"term\": {\n      \"type\": \"string\",\n      \"title\": \"Search Term\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/see-all.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 807,
+    "uniqueKey": "autocomplete_wrapper",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/search-suggest.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 820,
+    "uniqueKey": "cross-selling",
+    "parametersJsonScheme": "{\n  \"title\": \"Cross-selling\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"name\": {\n      \"type\": \"object\",\n      \"title\": \"Name\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"Name in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"Name in English\"\n        },\n         \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"Name in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"Name in Italian\"\n        }\n      }\n    },\n    \"type\": {\n      \"type\": \"string\",\n      \"title\": \"Cross-selling Type\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty except for main type)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "boxalino.shopware.content.collection"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 848,
+    "uniqueKey": "facets",
+    "parametersJsonScheme": {},
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-facets",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/listing/filter-panel.html.twig"
+        ]
+      },
+      {
+        "name": "model",
+        "values": [
+          "Boxalino\\RealTimeUserExperience\\Framework\\Content\\Listing\\ApiFacetModel"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  },
+  {
+    "id": 849,
+    "uniqueKey": "facets_sidebar",
+    "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "position",
+        "values": [
+          "left"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      },
+      {
+        "name": "section",
+        "values": [
+          "sidebar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-sidebar-filter.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "facets",
+              "label": null,
+              "parameters": [],
+              "visualElement": null,
+              "subRenderings": [],
+              "startVal": {},
+              "hiddenParams": {}
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "contentResource": false,
+    "isSelected": true
+  }
 ]`
 
 
