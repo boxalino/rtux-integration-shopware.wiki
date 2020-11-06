@@ -1,21 +1,20 @@
-**Please be aware that there have to be designed Layout Blocks in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
+**The Layout Blocks and the Narrative layout must be created in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
 
 **Make sure there is a narrative linked to the widget "navigation"**
 
-JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
-**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
+JSON samples of both Narrative & Layout Blocks are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
+**Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s. This is used for templates and other elements (where applicable).**
 
 ## About
-Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), the CMS block slot content is being updated with the use of the same observer.
+Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), the CMS block slot content is being updated with the use of the observer.
 
-A CMS element is similar to a _listing_ request/context: it can be used with facets as well.
-
-**Create a new Landing Page for the navigation integration layout.**
+**Create a new _Landing Page_ for the navigation integration layout. The "category" content is available in the Page. It can be accessed via ` {% set category = element.data.category %}` . Create templates and access the content per Shopware6 standards.**
 
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
 The required properties are marked with a * (star).
 
+### Integration strategy
 In the case of navigation, the layout is presented with a list of facets.
 There are 2 ways to integrate the CMS block:
 1. with a sidebar (by enabling the _Sidebar Layout_ switch)
