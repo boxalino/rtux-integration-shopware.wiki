@@ -65,521 +65,598 @@ Please check the guidelines for the [Autocomplete (Server Fallback)](https://git
 
 ## Layout Blocks JSON
 `[
-    {
-        "id": 774,
-        "uniqueKey": "autocomplete_text_list",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Text List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "bx-acQueries",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-list.html.twig"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getSuggestionListHtml"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=f"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    },
-    {
-        "id": 775,
-        "uniqueKey": "autocomplete_product_list",
-        "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in English\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in English\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-list.html.twig"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getProductListHtml"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-hits",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    },
-    {
-        "id": 784,
-        "uniqueKey": "autocomplete_text",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete text\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-text.html.twig"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getSuggestionItemHtml"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "bx-acQuery",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    },
-    {
-        "id": 785,
-        "uniqueKey": "autocomplete_product",
-        "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-item.html.twig"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getProductItemHtml"
-                ]
-            },
-            {
-                "name": "bx-hit",
-                "values": [
-                    "accessor"
-                ]
-            },
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    },
-    {
-        "id": 806,
-        "uniqueKey": "autocomplete_see_all",
-        "parametersJsonScheme": "{\n  \"title\": \"Text with Link\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        }\n      }\n    },\n    \"term\": {\n      \"type\": \"string\",\n      \"title\": \"Search Term\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getSeeAllHtml"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/see-all.html.twig"
-                ]
-            },
-            {
-                "name": "bx-hitCounts",
-                "values": [
-                    "accessor"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    },
-    {
-        "id": 807,
-        "uniqueKey": "autocomplete_wrapper",
-        "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
-        "format": null,
-        "widgets": [],
-        "parameters": [
-            {
-                "name": "content-resource",
-                "values": [
-                    "c-r=t"
-                ]
-            },
-            {
-                "name": "callback",
-                "values": [
-                    "getWrapperHtml"
-                ]
-            },
-            {
-                "name": "template",
-                "values": [
-                    "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/search-suggest.html.twig"
-                ]
-            }
-        ],
-        "subRenderings": [],
-        "route": "visual-elements",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    }
+  {
+    "id": 774,
+    "uniqueKey": "autocomplete_text_list",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Text List\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "bx-acQueries",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-list.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 775,
+    "uniqueKey": "autocomplete_product_list",
+    "parametersJsonScheme": "{\n  \"title\": \"Label\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"label in Italian\"\n        }\n      }\n    },\n    \"see_all_label\": {\n      \"type\": \"object\",\n      \"title\": \"See all link label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link label in Italian\"\n        }\n      }\n    },\n    \"see_all_link\": {\n      \"type\": \"object\",\n      \"title\": \"See all link\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in English\"\n        },\n        \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"see all link in Italian\"\n        }\n      }\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-list.html.twig"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-hits",
+        "values": [
+          "accessor"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 784,
+    "uniqueKey": "autocomplete_text",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete text\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "bx-acQuery",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/suggestion-text.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 785,
+    "uniqueKey": "autocomplete_product",
+    "parametersJsonScheme": "{\n  \"title\": \"Product\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/product-item.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hit",
+        "values": [
+          "accessor"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 806,
+    "uniqueKey": "autocomplete_see_all",
+    "parametersJsonScheme": "{\n  \"title\": \"Text with Link\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"title\": {\n      \"type\": \"object\",\n      \"title\": \"Label\",\n      \"properties\": {\n        \"de\": {\n          \"type\": \"string\",\n          \"description\": \"label in German\"\n        },\n        \"en\": {\n          \"type\": \"string\",\n          \"description\": \"label in English\"\n        },\n         \"fr\": {\n          \"type\": \"string\",\n          \"description\": \"label in French\"\n        },\n        \"it\": {\n          \"type\": \"string\",\n          \"description\": \"label in Italian\"\n        }\n      }\n    },\n    \"term\": {\n      \"type\": \"string\",\n      \"title\": \"Search Term\"\n    },\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"hits accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/suggest/see-all.html.twig"
+        ]
+      },
+      {
+        "name": "bx-hitCounts",
+        "values": [
+          "accessor"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  },
+  {
+    "id": 807,
+    "uniqueKey": "autocomplete_wrapper",
+    "parametersJsonScheme": "{\n  \"title\": \"Autocomplete Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"description\": \"ac-queries accessor (typically leave empty)\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=t"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/layout/header/search-suggest.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
 ]`
 
 
 ## Narrative Layout JSON
 `[
-    {
-        "id": 729,
-        "status": null,
-        "uniqueKey": "autocomplete",
-        "aliases": null,
-        "widgets": [
-            "autocomplete"
-        ],
-        "allWidgets": null,
-        "parametersJsonScheme": null,
-        "seoContent": {
-            "title": [
-                {
-                    "language": "de",
-                    "value": ""
-                },
-                {
-                    "language": "fr",
-                    "value": ""
-                }
-            ],
-            "metaTags": [],
-            "h1": [
-                {
-                    "language": "de",
-                    "value": ""
-                },
-                {
-                    "language": "fr",
-                    "value": ""
-                }
-            ],
-            "others": [
-                {
-                    "name": "breadcrumbs",
-                    "value": [
-                        {
-                            "language": "de",
-                            "value": ""
-                        },
-                        {
-                            "language": "fr",
-                            "value": ""
-                        }
-                    ]
-                }
-            ]
+  {
+    "id": 729,
+    "status": null,
+    "uniqueKey": "autocomplete",
+    "aliases": null,
+    "widgets": [
+      "autocomplete"
+    ],
+    "allWidgets": null,
+    "parametersJsonScheme": null,
+    "seoContent": {
+      "title": [
+        {
+          "language": "de",
+          "value": ""
         },
-        "contexts": [],
-        "layoutModels": null,
-        "acts": [
+        {
+          "language": "fr",
+          "value": ""
+        },
+        {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
+        }
+      ],
+      "metaTags": [],
+      "h1": [
+        {
+          "language": "de",
+          "value": ""
+        },
+        {
+          "language": "fr",
+          "value": ""
+        },
+        {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
+        }
+      ],
+      "others": [
+        {
+          "name": "breadcrumbs",
+          "value": [
             {
-                "parameters": [
-                    null
-                ],
-                "chapter": {
-                    "format": "CPOActChapter",
-                    "contexts": [],
-                    "subActs": [],
-                    "journeyStepUniqueKeys": null,
-                    "callToActions": null,
-                    "renderings": [
-                        {
-                            "parameters": [
-                                null
-                            ],
-                            "rendering": {
-                                "contexts": [],
-                                "layoutModels": [],
-                                "visualElements": [
-                                    {
-                                        "visualElementModelUniqueKey": "autocomplete_wrapper",
-                                        "label": "Autocomplete",
+              "language": "de",
+              "value": ""
+            },
+            {
+              "language": "fr",
+              "value": ""
+            },
+            {
+              "language": "it",
+              "value": ""
+            },
+            {
+              "language": "en",
+              "value": ""
+            }
+          ]
+        }
+      ]
+    },
+    "contexts": [],
+    "layoutModels": null,
+    "acts": [
+      {
+        "parameters": [
+          null
+        ],
+        "chapter": {
+          "format": "CPOActChapter",
+          "contexts": [],
+          "subActs": [],
+          "journeyStepUniqueKeys": null,
+          "callToActions": null,
+          "renderings": [
+            {
+              "parameters": [
+                null
+              ],
+              "rendering": {
+                "contexts": [],
+                "layoutModels": [],
+                "visualElements": [
+                  {
+                    "visualElementModelUniqueKey": "autocomplete_wrapper",
+                    "label": "Autocomplete",
+                    "parameters": [
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ],
+                        "value": ""
+                      },
+                      {
+                        "name": "callback",
+                        "values": [
+                          "getWrapperHtml"
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "autocomplete_text_list",
+                              "label": "Suggestions List",
+                              "parameters": [
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "callback",
+                                  "values": [
+                                    "getSuggestionListHtml"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [
+                                      {
+                                        "visualElementModelUniqueKey": "autocomplete_text",
+                                        "label": null,
                                         "parameters": [
-                                            {
-                                                "name": "accessor",
-                                                "values": [
-                                                    ""
-                                                ]
-                                            }
+                                          {
+                                            "name": "accessor",
+                                            "values": [
+                                              ""
+                                            ],
+                                            "value": ""
+                                          },
+                                          {
+                                            "name": "callback",
+                                            "values": [
+                                              "getSuggestionItemHtml"
+                                            ]
+                                          }
                                         ],
                                         "visualElement": null,
                                         "subRenderings": [
-                                            {
-                                                "parameters": [
-                                                    null
-                                                ],
-                                                "rendering": {
-                                                    "contexts": [],
-                                                    "layoutModels": [],
-                                                    "visualElements": [
-                                                        {
-                                                            "visualElementModelUniqueKey": "autocomplete_text_list",
-                                                            "label": "Suggestions List",
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [
-                                                                            {
-                                                                                "visualElementModelUniqueKey": "autocomplete_text",
-                                                                                "label": null,
-                                                                                "parameters": [
-                                                                                    {
-                                                                                        "name": "accessor",
-                                                                                        "values": [
-                                                                                            ""
-                                                                                        ]
-                                                                                    }
-                                                                                ],
-                                                                                "visualElement": null,
-                                                                                "subRenderings": [
-                                                                                    {
-                                                                                        "parameters": [
-                                                                                            null
-                                                                                        ],
-                                                                                        "rendering": {
-                                                                                            "contexts": [],
-                                                                                            "layoutModels": [],
-                                                                                            "visualElements": [],
-                                                                                            "parameters": null
-                                                                                        }
-                                                                                    }
-                                                                                ]
-                                                                            }
-                                                                        ],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        },
-                                                        {
-                                                            "visualElementModelUniqueKey": "autocomplete_product_list",
-                                                            "label": "Product List",
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "title",
-                                                                    "values": [
-                                                                        "{\"de\":\"\",\"en\":\"\"}"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "see_all_label",
-                                                                    "values": [
-                                                                        "{\"de\":\"\",\"en\":\"\"}"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "see_all_link",
-                                                                    "values": [
-                                                                        "{\"de\":\"\",\"en\":\"\"}"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [
-                                                                            {
-                                                                                "visualElementModelUniqueKey": "autocomplete_product",
-                                                                                "label": null,
-                                                                                "parameters": [
-                                                                                    {
-                                                                                        "name": "accessor",
-                                                                                        "values": [
-                                                                                            ""
-                                                                                        ]
-                                                                                    }
-                                                                                ],
-                                                                                "visualElement": null,
-                                                                                "subRenderings": [
-                                                                                    {
-                                                                                        "parameters": [
-                                                                                            null
-                                                                                        ],
-                                                                                        "rendering": {
-                                                                                            "contexts": [],
-                                                                                            "layoutModels": [],
-                                                                                            "visualElements": [],
-                                                                                            "parameters": null
-                                                                                        }
-                                                                                    }
-                                                                                ]
-                                                                            }
-                                                                        ],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        },
-                                                        {
-                                                            "visualElementModelUniqueKey": "autocomplete_see_all",
-                                                            "label": "See all link",
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "title",
-                                                                    "values": [
-                                                                        "{\"de\":\"\",\"en\":\"\"}"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "term",
-                                                                    "values": [
-                                                                        "$.requests[0].searchQuery^"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        }
-                                                    ],
-                                                    "parameters": null
-                                                }
+                                          {
+                                            "parameters": [
+                                              null
+                                            ],
+                                            "rendering": {
+                                              "contexts": [],
+                                              "layoutModels": [],
+                                              "visualElements": [],
+                                              "parameters": null
                                             }
-                                        ]
-                                    }
-                                ],
-                                "parameters": null
+                                          }
+                                        ],
+                                        "startVal": {
+                                          "accessor": "",
+                                          "callback": "getSuggestionItemHtml"
+                                        }
+                                      }
+                                    ],
+                                    "parameters": null
+                                  }
+                                }
+                              ],
+                              "startVal": {
+                                "accessor": "",
+                                "callback": "getSuggestionListHtml"
+                              }
+                            },
+                            {
+                              "visualElementModelUniqueKey": "autocomplete_product_list",
+                              "label": "Product List",
+                              "parameters": [
+                                {
+                                  "name": "title",
+                                  "values": [
+                                    "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                  ],
+                                  "value": "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                },
+                                {
+                                  "name": "see_all_label",
+                                  "values": [
+                                    "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                  ],
+                                  "value": "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                },
+                                {
+                                  "name": "see_all_link",
+                                  "values": [
+                                    "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                  ],
+                                  "value": "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "callback",
+                                  "values": [
+                                    "getProductListHtml"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [
+                                      {
+                                        "visualElementModelUniqueKey": "autocomplete_product",
+                                        "label": null,
+                                        "parameters": [
+                                          {
+                                            "name": "accessor",
+                                            "values": [
+                                              ""
+                                            ],
+                                            "value": ""
+                                          },
+                                          {
+                                            "name": "callback",
+                                            "values": [
+                                              "getProducItemHtml"
+                                            ]
+                                          }
+                                        ],
+                                        "visualElement": null,
+                                        "subRenderings": [
+                                          {
+                                            "parameters": [
+                                              null
+                                            ],
+                                            "rendering": {
+                                              "contexts": [],
+                                              "layoutModels": [],
+                                              "visualElements": [],
+                                              "parameters": null
+                                            }
+                                          }
+                                        ],
+                                        "startVal": {
+                                          "accessor": "",
+                                          "callback": "getProducItemHtml"
+                                        }
+                                      }
+                                    ],
+                                    "parameters": null
+                                  }
+                                }
+                              ],
+                              "startVal": {
+                                "title": {
+                                  "de": "",
+                                  "en": ""
+                                },
+                                "see_all_label": {
+                                  "de": "",
+                                  "en": ""
+                                },
+                                "see_all_link": {
+                                  "de": "",
+                                  "en": ""
+                                },
+                                "accessor": "",
+                                "callback": "getProductListHtml"
+                              }
+                            },
+                            {
+                              "visualElementModelUniqueKey": "autocomplete_see_all",
+                              "label": "See all link",
+                              "parameters": [
+                                {
+                                  "name": "title",
+                                  "values": [
+                                    "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                  ],
+                                  "value": "{\"de\":\"\",\"en\":\"\",\"fr\":\"\",\"it\":\"\"}"
+                                },
+                                {
+                                  "name": "term",
+                                  "values": [
+                                    "$.requests[0].searchQuery^"
+                                  ],
+                                  "value": "$.requests[0].searchQuery^"
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ],
+                                  "value": ""
+                                },
+                                {
+                                  "name": "callback",
+                                  "values": [
+                                    "getSeeAllHtml"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ],
+                              "startVal": {
+                                "title": {
+                                  "de": "",
+                                  "en": ""
+                                },
+                                "term": "$.requests[0].searchQuery^",
+                                "accessor": "",
+                                "callback": "getSeeAllHtml"
+                              }
                             }
+                          ],
+                          "parameters": null
                         }
+                      }
                     ],
-                    "parameters": null
-                }
+                    "startVal": {
+                      "accessor": "",
+                      "callback": "getWrapperHtml"
+                    },
+                    "hiddenParams": {}
+                  }
+                ],
+                "parameters": null
+              }
             }
-        ],
-        "parameters": [],
-        "route": "narratives",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "parameters": [],
+    "route": "narratives",
+    "reqParams": null,
+    "$fromServer": false,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
 ]`
 
 ## Optimization strategy (add return fields)
