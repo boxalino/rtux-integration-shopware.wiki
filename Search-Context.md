@@ -19,11 +19,12 @@ In the integration guidelines all 3 scenarios are part of the narrative layout.
 
 ### Sidebar Layout
 By default, the Shopware6 search uses a single-column layout (facets on top, products bellow).
-It is possible to set a sidebar layout by:
+As of [tag 2.1.4](https://github.com/boxalino/rtux-integration-shopware/releases/tag/2.1.4) it is possible to set a sidebar layout by:
 1. Adding the [**position:sidebar**](https://github.com/boxalino/rtux-integration-shopware/blob/2.1.4/src/Storefront/Controller/SearchController.php#L73) context paramenter
 2. Updating the rendered view to a [**index with sidebar - like template**](https://github.com/boxalino/rtux-integration-shopware/blob/2.1.4/src/Storefront/Controller/SearchController.php#L89)
 3. Update [the right narrative layout](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context#narrative-layout-json-ajax-sidebar) 
 4. Add the Layout Block for [Sidebar Facets](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets#layout-block-for-sidebar-layout-facets)
+
 
 **The JSON for AJAX SIDEBAR structure supports the 1column layout as well. The mapping is done based on the position:sidebar request parameter.**
 
