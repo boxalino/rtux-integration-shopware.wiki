@@ -5,48 +5,7 @@ JSON samples of all elements are provided with these guidelines and must be impo
 ## Advanced >> Template Resources
 The below samples will add the logic for the 3-strategies search:
 
-`[
-    {
-        "id": 357,
-        "uniqueKey": "some_results",
-        "status": "active",
-        "accessor": "hits-",
-        "parameterValue": {
-            "value": "_count",
-            "operator": ">",
-            "condtionalValue": "0",
-            "parameters": null
-        },
-        "conditional": null,
-        "simple": null,
-        "ifResources": [],
-        "elseResources": [],
-        "afterResources": [],
-        "elseText": null,
-        "parameterValues": [],
-        "parameters": []
-    },
-    {
-        "id": 358,
-        "uniqueKey": "sub_phrases",
-        "status": "active",
-        "accessor": "sub-phrases-",
-        "parameterValue": {
-            "value": "_count",
-            "operator": ">",
-            "condtionalValue": "0",
-            "parameters": null
-        },
-        "conditional": null,
-        "simple": null,
-        "ifResources": [],
-        "elseResources": [],
-        "afterResources": [],
-        "elseText": null,
-        "parameterValues": [],
-        "parameters": []
-    }
-]`
+`[{"id":357,"uniqueKey":"some_results","status":"active","accessor":"hits-","parameterValue":{"value":"_count","operator":">","condtionalValue":"0","parameters":null},"conditional":null,"simple":null,"ifResources":[],"elseResources":[],"afterResources":[],"elseText":null,"parameterValues":[],"parameters":[],"route":"template-resources","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true},{"id":358,"uniqueKey":"sub_phrases","status":"active","accessor":"sub-phrases-","parameterValue":{"value":"_count","operator":">","condtionalValue":"0","parameters":null},"conditional":null,"simple":null,"ifResources":[],"elseResources":[],"afterResources":[],"elseText":null,"parameterValues":[],"parameters":[],"route":"template-resources","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true},{"id":411,"uniqueKey":"brand-name","status":"active","accessor":"context-parameter-","parameterValue":{"value":"brand","operator":null,"condtionalValue":null,"parameters":null},"conditional":null,"simple":null,"ifResources":[],"elseResources":[],"afterResources":[],"elseText":null,"parameterValues":[],"parameters":[],"route":"template-resources","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true},{"id":412,"uniqueKey":"brand-list","status":"active","accessor":"facet-options-","parameterValue":{"value":"iterate-facet-options-products_brand","operator":null,"condtionalValue":null,"parameters":null},"conditional":null,"simple":null,"ifResources":[],"elseResources":[],"afterResources":[],"elseText":null,"parameterValues":[],"parameters":[],"route":"template-resources","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"isSelected":true}]`
 
 ## Merchandising >> Facets
 `[{"id":3141,"status":null,"widgets":["navigation","search"],"fieldNames":["products_brand"],"contexts":[{"choiceIds":[],"journeySteps":[],"variantIds":[],"excludedUseCaseIds":[],"languages":[],"queryTexts":[],"emptyQuery":null,"fromIndex":null,"toIndex":null,"contextItems":[],"contextParameters":[],"orContextParameters":null,"checkOtherContextParametersNotSetExclusive":null,"checkOtherContextParametersNotSetList":[],"filters":[],"orFilters":null,"checkOtherFiltersNotSetExclusive":null,"checkOtherFiltersNotSetList":[],"segmentationUniqueKeys":[],"scriptConditions":[],"orScriptConditions":null}],"request":{"fieldName":null,"numerical":null,"range":null,"maxCount":null,"minPopulation":null,"selectedValues":[],"andSelectedValues":null,"sortAscending":null,"boundsOnly":null,"evaluate":"","displayType":"","extraInfo":[{"name":"label","value":"[{\"language\":\"de\",\"value\":\"Marke\",\"$$hashKey\":\"object:453\"},{\"language\":\"fr\",\"value\":\"Marque\",\"$$hashKey\":\"object:454\"}]"},{"name":"displaySelectedValues","value":""},{"name":"position","value":""},{"name":"showCounter","value":"true"},{"name":"icon","value":"null"},{"name":"visualisation","value":"multiselect"},{"name":"valueorderEnums","value":"counter"},{"name":"enumDisplaySize","value":"null"},{"name":"forceInclude","value":"true"},{"name":"order","value":"3"},{"name":"minDisplayCoverage","value":"null"},{"name":"enumDisplayMaxSize","value":"null"},{"name":"iconMap","value":"null"},{"name":"facet-value-correlation","value":"facetValueExtraInfo"},{"name":"fx-andSelectedValues","value":"false"},{"name":"fx-sortAscending","value":"true"}]},"dependencies":[],"route":"facets","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"flatWidgets":"navigation, search","flatFields":"brand","flatContexts":"","flatValues":["label: de=Marke,fr=Marque","order: 3"],"isSelected":true},{"id":3142,"status":null,"widgets":["navigation","search"],"fieldNames":["products_rating_average"],"contexts":[{"choiceIds":[],"journeySteps":[],"variantIds":[],"excludedUseCaseIds":[],"languages":[],"queryTexts":[],"emptyQuery":null,"fromIndex":null,"toIndex":null,"contextItems":[],"contextParameters":[],"orContextParameters":null,"checkOtherContextParametersNotSetExclusive":null,"checkOtherContextParametersNotSetList":[],"filters":[],"orFilters":null,"checkOtherFiltersNotSetExclusive":null,"checkOtherFiltersNotSetList":[],"segmentationUniqueKeys":[],"scriptConditions":[],"orScriptConditions":null}],"request":{"fieldName":null,"numerical":null,"range":null,"maxCount":null,"minPopulation":null,"selectedValues":[],"andSelectedValues":null,"sortAscending":null,"boundsOnly":null,"evaluate":"","displayType":"","extraInfo":[{"name":"label","value":"[{\"language\":\"de\",\"value\":\"Bewertung\",\"$$hashKey\":\"object:531\"},{\"language\":\"fr\",\"value\":\"Note\",\"$$hashKey\":\"object:532\"}]"},{"name":"displaySelectedValues","value":""},{"name":"position","value":""},{"name":"showCounter","value":"true"},{"name":"icon","value":"null"},{"name":"visualisation","value":"stars"},{"name":"valueorderEnums","value":"counter"},{"name":"enumDisplaySize","value":"0"},{"name":"forceInclude","value":"true"},{"name":"order","value":"100"},{"name":"minDisplayCoverage","value":"null"},{"name":"enumDisplayMaxSize","value":"5"},{"name":"iconMap","value":"null"},{"name":"fx-range","value":"true"},{"name":"fx-numerical","value":"true"},{"name":"fx-boundsOnly","value":"true"}]},"dependencies":[],"route":"facets","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"flatWidgets":"navigation, search","flatFields":"rating_average","flatContexts":"","flatValues":["label: de=Bewertung,fr=Note","order: 100","enumDisplayMaxSize: 5"],"isSelected":true},{"id":3143,"status":null,"widgets":["navigation","search"],"fieldNames":["discountedPrice"],"contexts":[{"choiceIds":[],"journeySteps":[],"variantIds":[],"excludedUseCaseIds":[],"languages":[],"queryTexts":[],"emptyQuery":null,"fromIndex":null,"toIndex":null,"contextItems":[],"contextParameters":[],"orContextParameters":null,"checkOtherContextParametersNotSetExclusive":null,"checkOtherContextParametersNotSetList":[],"filters":[],"orFilters":null,"checkOtherFiltersNotSetExclusive":null,"checkOtherFiltersNotSetList":[],"segmentationUniqueKeys":[],"scriptConditions":[],"orScriptConditions":null}],"request":{"fieldName":null,"numerical":null,"range":null,"maxCount":null,"minPopulation":null,"selectedValues":[],"andSelectedValues":null,"sortAscending":null,"boundsOnly":null,"evaluate":"","displayType":"","extraInfo":[{"name":"label","value":"[{\"language\":\"de\",\"value\":\"Preis\",\"$$hashKey\":\"object:531\"},{\"language\":\"fr\",\"value\":\"Prix\",\"$$hashKey\":\"object:532\"}]"},{"name":"displaySelectedValues","value":""},{"name":"position","value":""},{"name":"showCounter","value":""},{"name":"icon","value":"null"},{"name":"visualisation","value":"range"},{"name":"valueorderEnums","value":"counter"},{"name":"enumDisplaySize","value":"null"},{"name":"forceInclude","value":"true"},{"name":"order","value":"1"},{"name":"minDisplayCoverage","value":"null"},{"name":"enumDisplayMaxSize","value":"null"},{"name":"iconMap","value":"null"},{"name":"fx-range","value":"true"},{"name":"fx-numerical","value":"true"},{"name":"fx-boundsOnly","value":"true"},{"name":"rangeFromField","value":"min-price"},{"name":"rangeToField","value":"max-price"}]},"dependencies":[],"route":"facets","reqParams":null,"$fromServer":true,"parentResource":null,"restangularCollection":false,"flatWidgets":"navigation, search","flatFields":"discountedPrice","flatContexts":"","flatValues":["label: de=Preis,fr=Prix","order: 1"],"isSelected":true}]`
