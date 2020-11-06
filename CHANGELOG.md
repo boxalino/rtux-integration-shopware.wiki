@@ -13,7 +13,7 @@ This page will keep track of relevant integration layer updates for the Boxalino
 
 ## Navigation
 - **tag 2.1.2** - facets sidebar strategy [commit](https://github.com/boxalino/rtux-integration-shopware/commit/87027615300445c641dade7a1c459f3daf4c9605)
-- it is possible to access CategoryEntity data in the template (rtux-shopware tag 2.2.3 / 2.3.1 )
+- it is possible to access CategoryEntity data in the template (rtux-shopware tag 2.2.3 / 2.3.1 ) [commit](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiCmsLoader.php#L55)
 
 ## Search
 - **tag 2.1.2** - facets sidebar strategy [commit](https://github.com/boxalino/rtux-integration-shopware/commit/87027615300445c641dade7a1c459f3daf4c9605)
