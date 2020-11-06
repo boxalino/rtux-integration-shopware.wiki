@@ -23,6 +23,7 @@ It is possible to set a sidebar layout by:
 1. Adding the [**position:sidebar**](https://github.com/boxalino/rtux-integration-shopware/blob/2.1.4/src/Storefront/Controller/SearchController.php#L73) context paramenter
 2. Updating the rendered view to a [**index with sidebar - like template**](https://github.com/boxalino/rtux-integration-shopware/blob/2.1.4/src/Storefront/Controller/SearchController.php#L89)
 3. Update [the right narrative layout](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context#narrative-layout-json-ajax-sidebar) 
+4. Add the Layout Block for [Sidebar Facets](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets#layout-block-for-sidebar-layout-facets)
 
 **The JSON for AJAX SIDEBAR structure supports the 1column layout as well. The mapping is done based on the position:sidebar request parameter.**
 
@@ -53,7 +54,7 @@ these parameters can be declared when you configure the service in the search.xm
 Shopware6 works with the concept of PageContentLoader, so there is [one provided for the framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php) 
 
 * the content loader is _generic_ and it [has to be declared as a service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L16). 
-* the[ Search context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) from step#1 must be declared via a setter injection with ["setApiContext"](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L19)p 
+* the[ Search context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) from step#1 must be declared via a setter injection with ["setApiContext"](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L19) 
 
 ### 3. Decorate the SearchController with the use of the ApiPageLoader as dependency
 
