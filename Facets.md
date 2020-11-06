@@ -19,7 +19,8 @@ The Javascript [SearchWidget has been extended](https://github.com/boxalino/rtux
 The facet list is accessed via the [ApiFacetModel](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiFacetModel.php) which is configured as "model" for the **bx-facets** Layout Block element. 
 The facet properties can be accessed with the use of the [Facet accessor](https://github.com/boxalino/rtux-api-php/blob/master/src/Service/Api/Response/Accessor/Facet.php)
 
-> [
+### Layout Block for 1 column layout facets
+`[
   {
     "id": 848,
     "uniqueKey": "facets",
@@ -54,7 +55,69 @@ The facet properties can be accessed with the use of the [Facet accessor](https:
     "restangularCollection": false,
     "isSelected": true
   }
-]
+]`
+
+### Layout Block for sidebar layout facets
+`[
+  {
+    "id": 849,
+    "uniqueKey": "facets_sidebar",
+    "parametersJsonScheme": "{\n  \"title\": \"Wrapper\",\n  \"type\": \"object\",\n  \"properties\": {\n    \"accessor\": {\n      \"type\": \"string\",\n      \"title\" : \"Accessor\"\n    }\n  }\n}",
+    "format": null,
+    "widgets": [],
+    "parameters": [
+      {
+        "name": "position",
+        "values": [
+          "left"
+        ]
+      },
+      {
+        "name": "content-resource",
+        "values": [
+          "c-r=f"
+        ]
+      },
+      {
+        "name": "section",
+        "values": [
+          "sidebar"
+        ]
+      },
+      {
+        "name": "template",
+        "values": [
+          "@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/element/cms-element-sidebar-filter.html.twig"
+        ]
+      }
+    ],
+    "subRenderings": [
+      {
+        "parameters": [],
+        "rendering": {
+          "contexts": [],
+          "layoutModels": [],
+          "visualElements": [
+            {
+              "visualElementModelUniqueKey": "facets",
+              "label": null,
+              "parameters": [],
+              "visualElement": null,
+              "subRenderings": []
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "route": "visual-elements",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
+]`
 
 The [facet options templates](https://github.com/boxalino/rtux-integration-shopware/tree/master/src/Resources/views/storefront/narrative/component/listing/filter) are specific for the configured visualisation type.
 
