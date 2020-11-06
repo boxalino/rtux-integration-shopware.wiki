@@ -129,424 +129,448 @@ The API returns list of product IDs for every widget declared in the narrative l
 
 ### Narratives JSON
 `[
-    {
-        "id": 763,
-        "status": null,
-        "uniqueKey": "cross-selling",
-        "aliases": null,
-        "widgets": [
-            "accessories"
-        ],
-        "allWidgets": null,
-        "parametersJsonScheme": null,
-        "seoContent": {
-            "title": [
-                {
-                    "language": "de",
-                    "value": ""
-                },
-                {
-                    "language": "fr",
-                    "value": ""
-                }
-            ],
-            "metaTags": [],
-            "h1": [
-                {
-                    "language": "de",
-                    "value": "Cross-selling on PDP"
-                },
-                {
-                    "language": "fr",
-                    "value": "Cross-selling on PDP"
-                }
-            ],
-            "others": [
-                {
-                    "name": "breadcrumbs",
-                    "value": [
-                        {
-                            "language": "de",
-                            "value": ""
-                        },
-                        {
-                            "language": "fr",
-                            "value": ""
-                        }
-                    ]
-                }
-            ]
+  {
+    "id": 763,
+    "status": null,
+    "uniqueKey": "cross-selling",
+    "aliases": null,
+    "widgets": [
+      "accessories"
+    ],
+    "allWidgets": null,
+    "parametersJsonScheme": null,
+    "seoContent": {
+      "title": [
+        {
+          "language": "de",
+          "value": ""
         },
-        "contexts": [],
-        "layoutModels": null,
-        "acts": [
+        {
+          "language": "fr",
+          "value": ""
+        },
+         {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
+        }
+      ],
+      "metaTags": [],
+      "h1": [
+        {
+          "language": "de",
+          "value": "Cross-selling on PDP"
+        },
+        {
+          "language": "fr",
+          "value": "Cross-selling on PDP"
+        },
+         {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
+        }
+      ],
+      "others": [
+        {
+          "name": "breadcrumbs",
+          "value": [
             {
-                "parameters": [
-                    null
-                ],
-                "chapter": {
-                    "format": "CPOActChapter",
-                    "contexts": [],
-                    "subActs": [],
-                    "journeyStepUniqueKeys": null,
-                    "callToActions": null,
-                    "renderings": [
-                        {
-                            "parameters": [
-                                null
-                            ],
-                            "rendering": {
-                                "contexts": [],
-                                "layoutModels": [],
-                                "visualElements": [
-                                    {
-                                        "visualElementModelUniqueKey": "cross-selling",
-                                        "label": "Accessories",
-                                        "parameters": [
-                                            {
-                                                "name": "name",
-                                                "values": [
-                                                    "{\"de\":\"Passend dazu\",\"en\":\"Related Products\"}"
-                                                ]
-                                            },
-                                            {
-                                                "name": "type",
-                                                "values": [
-                                                    "accessories"
-                                                ]
-                                            },
-                                            {
-                                                "name": "accessor",
-                                                "values": [
-                                                    ""
-                                                ]
-                                            }
-                                        ],
-                                        "visualElement": null,
-                                        "subRenderings": [
-                                            {
-                                                "parameters": [
-                                                    null
-                                                ],
-                                                "rendering": {
-                                                    "contexts": [],
-                                                    "layoutModels": [],
-                                                    "visualElements": [
-                                                        {
-                                                            "visualElementModelUniqueKey": "product",
-                                                            "label": null,
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "layout",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "displayMode",
-                                                                    "values": [
-                                                                        "standard"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "boxLayout",
-                                                                    "values": [
-                                                                        "standard"
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        }
-                                                    ],
-                                                    "parameters": null
-                                                }
-                                            }
-                                        ]
-                                    },
-                                    {
-                                        "visualElementModelUniqueKey": "cross-selling",
-                                        "label": "Similar",
-                                        "parameters": [
-                                            {
-                                                "name": "name",
-                                                "values": [
-                                                    "{\"de\":\"Ähnliche Artikel\",\"en\":\"Similar Products\"}"
-                                                ]
-                                            },
-                                            {
-                                                "name": "type",
-                                                "values": [
-                                                    "similar"
-                                                ]
-                                            },
-                                            {
-                                                "name": "accessor",
-                                                "values": [
-                                                    "similar"
-                                                ]
-                                            }
-                                        ],
-                                        "visualElement": null,
-                                        "subRenderings": [
-                                            {
-                                                "parameters": [
-                                                    null
-                                                ],
-                                                "rendering": {
-                                                    "contexts": [],
-                                                    "layoutModels": [],
-                                                    "visualElements": [
-                                                        {
-                                                            "visualElementModelUniqueKey": "product",
-                                                            "label": null,
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "layout",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "displayMode",
-                                                                    "values": [
-                                                                        "cover"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "boxLayout",
-                                                                    "values": [
-                                                                        "image"
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        }
-                                                    ],
-                                                    "parameters": null
-                                                }
-                                            }
-                                        ]
-                                    },
-                                    {
-                                        "visualElementModelUniqueKey": "cross-selling",
-                                        "label": "Complementary (bought together)",
-                                        "parameters": [
-                                            {
-                                                "name": "name",
-                                                "values": [
-                                                    "{\"de\":\"Kunden kauften auch\",\"en\":\"Bought together \"}"
-                                                ]
-                                            },
-                                            {
-                                                "name": "type",
-                                                "values": [
-                                                    "complementary"
-                                                ]
-                                            },
-                                            {
-                                                "name": "accessor",
-                                                "values": [
-                                                    "complementary"
-                                                ]
-                                            }
-                                        ],
-                                        "visualElement": null,
-                                        "subRenderings": [
-                                            {
-                                                "parameters": [
-                                                    null
-                                                ],
-                                                "rendering": {
-                                                    "contexts": [],
-                                                    "layoutModels": [],
-                                                    "visualElements": [
-                                                        {
-                                                            "visualElementModelUniqueKey": "product",
-                                                            "label": null,
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "layout",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "displayMode",
-                                                                    "values": [
-                                                                        "contain"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "boxLayout",
-                                                                    "values": [
-                                                                        "minimal"
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        }
-                                                    ],
-                                                    "parameters": null
-                                                }
-                                            }
-                                        ]
-                                    },
-                                    {
-                                        "visualElementModelUniqueKey": "cross-selling",
-                                        "label": "Related",
-                                        "parameters": [
-                                            {
-                                                "name": "name",
-                                                "values": [
-                                                    "{\"de\":\"Produkte\",\"en\":\"Related Items\"}"
-                                                ]
-                                            },
-                                            {
-                                                "name": "type",
-                                                "values": [
-                                                    "related"
-                                                ]
-                                            },
-                                            {
-                                                "name": "accessor",
-                                                "values": [
-                                                    "related"
-                                                ]
-                                            }
-                                        ],
-                                        "visualElement": null,
-                                        "subRenderings": [
-                                            {
-                                                "parameters": [
-                                                    null
-                                                ],
-                                                "rendering": {
-                                                    "contexts": [],
-                                                    "layoutModels": [],
-                                                    "visualElements": [
-                                                        {
-                                                            "visualElementModelUniqueKey": "product",
-                                                            "label": null,
-                                                            "parameters": [
-                                                                {
-                                                                    "name": "layout",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "displayMode",
-                                                                    "values": [
-                                                                        "standard"
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "accessor",
-                                                                    "values": [
-                                                                        ""
-                                                                    ]
-                                                                },
-                                                                {
-                                                                    "name": "boxLayout",
-                                                                    "values": [
-                                                                        "minimal"
-                                                                    ]
-                                                                }
-                                                            ],
-                                                            "visualElement": null,
-                                                            "subRenderings": [
-                                                                {
-                                                                    "parameters": [
-                                                                        null
-                                                                    ],
-                                                                    "rendering": {
-                                                                        "contexts": [],
-                                                                        "layoutModels": [],
-                                                                        "visualElements": [],
-                                                                        "parameters": null
-                                                                    }
-                                                                }
-                                                            ]
-                                                        }
-                                                    ],
-                                                    "parameters": null
-                                                }
-                                            }
-                                        ]
-                                    }
-                                ],
-                                "parameters": null
-                            }
-                        }
-                    ],
-                    "parameters": null
-                }
-            }
+          "language": "de",
+          "value": ""
+        },
+        {
+          "language": "fr",
+          "value": ""
+        },
+         {
+          "language": "it",
+          "value": ""
+        },
+        {
+          "language": "en",
+          "value": ""
+        }
+          ]
+        }
+      ]
+    },
+    "contexts": [],
+    "layoutModels": null,
+    "acts": [
+      {
+        "parameters": [
+          null
         ],
-        "parameters": [],
-        "route": "narratives",
-        "reqParams": null,
-        "$fromServer": true,
-        "parentResource": null,
-        "restangularCollection": false,
-        "isSelected": true
-    }
+        "chapter": {
+          "format": "CPOActChapter",
+          "contexts": [],
+          "subActs": [],
+          "journeyStepUniqueKeys": null,
+          "callToActions": null,
+          "renderings": [
+            {
+              "parameters": [
+                null
+              ],
+              "rendering": {
+                "contexts": [],
+                "layoutModels": [],
+                "visualElements": [
+                  {
+                    "visualElementModelUniqueKey": "cross-selling",
+                    "label": "Accessories",
+                    "parameters": [
+                      {
+                        "name": "name",
+                        "values": [
+                          "{\"de\":\"Passend dazu\",\"en\":\"Related Products\",\"fr\":\"\",\"it\":\"\"}"
+                        ]
+                      },
+                      {
+                        "name": "type",
+                        "values": [
+                          "accessories"
+                        ]
+                      },
+                      {
+                        "name": "accessor",
+                        "values": [
+                          ""
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "product",
+                              "label": null,
+                              "parameters": [
+                                {
+                                  "name": "layout",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "displayMode",
+                                  "values": [
+                                    "standard"
+                                  ]
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "boxLayout",
+                                  "values": [
+                                    "standard"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "cross-selling",
+                    "label": "Similar",
+                    "parameters": [
+                      {
+                        "name": "name",
+                        "values": [
+                          "{\"de\":\"Ähnliche Artikel\",\"en\":\"Similar Products\",,\"fr\":\"\",\"it\":\"\"}"
+                        ]
+                      },
+                      {
+                        "name": "type",
+                        "values": [
+                          "similar"
+                        ]
+                      },
+                      {
+                        "name": "accessor",
+                        "values": [
+                          "similar"
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "product",
+                              "label": null,
+                              "parameters": [
+                                {
+                                  "name": "layout",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "displayMode",
+                                  "values": [
+                                    "cover"
+                                  ]
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "boxLayout",
+                                  "values": [
+                                    "image"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "cross-selling",
+                    "label": "Complementary (bought together)",
+                    "parameters": [
+                      {
+                        "name": "name",
+                        "values": [
+                          "{\"de\":\"Kunden kauften auch\",\"en\":\"Bought together \",,\"fr\":\"\",\"it\":\"\"}"
+                        ]
+                      },
+                      {
+                        "name": "type",
+                        "values": [
+                          "complementary"
+                        ]
+                      },
+                      {
+                        "name": "accessor",
+                        "values": [
+                          "complementary"
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "product",
+                              "label": null,
+                              "parameters": [
+                                {
+                                  "name": "layout",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "displayMode",
+                                  "values": [
+                                    "contain"
+                                  ]
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "boxLayout",
+                                  "values": [
+                                    "minimal"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "visualElementModelUniqueKey": "cross-selling",
+                    "label": "Related",
+                    "parameters": [
+                      {
+                        "name": "name",
+                        "values": [
+                          "{\"de\":\"Produkte\",\"en\":\"Related Items\",,\"fr\":\"\",\"it\":\"\"}"
+                        ]
+                      },
+                      {
+                        "name": "type",
+                        "values": [
+                          "related"
+                        ]
+                      },
+                      {
+                        "name": "accessor",
+                        "values": [
+                          "related"
+                        ]
+                      }
+                    ],
+                    "visualElement": null,
+                    "subRenderings": [
+                      {
+                        "parameters": [
+                          null
+                        ],
+                        "rendering": {
+                          "contexts": [],
+                          "layoutModels": [],
+                          "visualElements": [
+                            {
+                              "visualElementModelUniqueKey": "product",
+                              "label": null,
+                              "parameters": [
+                                {
+                                  "name": "layout",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "displayMode",
+                                  "values": [
+                                    "standard"
+                                  ]
+                                },
+                                {
+                                  "name": "accessor",
+                                  "values": [
+                                    ""
+                                  ]
+                                },
+                                {
+                                  "name": "boxLayout",
+                                  "values": [
+                                    "minimal"
+                                  ]
+                                }
+                              ],
+                              "visualElement": null,
+                              "subRenderings": [
+                                {
+                                  "parameters": [
+                                    null
+                                  ],
+                                  "rendering": {
+                                    "contexts": [],
+                                    "layoutModels": [],
+                                    "visualElements": [],
+                                    "parameters": null
+                                  }
+                                }
+                              ]
+                            }
+                          ],
+                          "parameters": null
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "parameters": null
+              }
+            }
+          ],
+          "parameters": null
+        }
+      }
+    ],
+    "parameters": [],
+    "route": "narratives",
+    "reqParams": null,
+    "$fromServer": true,
+    "parentResource": null,
+    "restangularCollection": false,
+    "isSelected": true
+  }
 ]`
 
