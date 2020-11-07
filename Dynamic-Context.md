@@ -43,10 +43,9 @@ Further, the ApiLoader will make the API call and **load** the content in an Api
 
 3. Declare the [new controller service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L42)
 
-4. [Define the parameters to be sent with the API request](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L9) and [create the custom route](https://github.com/boxalino/rtux-integration-magento2/blob/master/Controller/Dynamic.php)
+4. [Define the parameters to be sent with the API request](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L9) 
 
 In this sample, the router matches a request path like <store-url>/brand/<brand-parameter-value>
-
 
 **Integration aspects (custom)**
 * the request context parameters (used for content-mapping to make the narrative dynamic) (ex: brand name, camapaign name, facet values, etc)
