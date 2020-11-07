@@ -31,9 +31,11 @@ Before the (code) integration, please make sure:
 _Steps 1 is generic (but custom) for an API integration. Steps 3-6 are Shopware6 default._
 
 1. Create the [DynamicContext](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Dynamic.php) & declare it as a [service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L20)
+
 In this samples, the base filters (category, visibility, status) have been removed. This is only to be done if the filters are defined in the TPO or your context indeed requires no product filters.
 
 2. Declare the [Dynamic API Page loader](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L34)
+
 Similar to a CMS integration, the service will use the DynamicContext as ApiContext.
 Further, the ApiLoader will make the API call and **load** the content in an ApiResponsePage element.
 
@@ -42,6 +44,7 @@ Further, the ApiLoader will make the API call and **load** the content in an Api
 3. Declare the [new controller service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L42)
 
 4. [Define the parameters to be sent with the API request](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L9) and [create the custom route](https://github.com/boxalino/rtux-integration-magento2/blob/master/Controller/Dynamic.php)
+
 In this sample, the router matches a request path like <store-url>/brand/<brand-parameter-value>
 
 
