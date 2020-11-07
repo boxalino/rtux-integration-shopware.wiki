@@ -28,7 +28,7 @@ Before the (code) integration, please make sure:
 5. **define static content in the narrative layout (for campaigns, banners, titles, names, etc).** the migration to a dynamic-context is done once the layout narrative is final and the integration works with static content.
 
 ## Steps
-_Steps 1 is generic (but custom) for an API integration. Steps 3-6 are Shopware6 default._
+_Steps 1-2 are generic (but custom) for an API integration. Steps 3-6 are Shopware6 default._
 
 1. Create the [DynamicContext](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Dynamic.php) & declare it as a [service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L20)
 
@@ -50,7 +50,8 @@ In this sample, the router matches a request path like <store-url>/brand/<brand-
 **Integration aspects (custom)**
 * the request context parameters (used for content-mapping to make the narrative dynamic) (ex: brand name, camapaign name, facet values, etc)
 
-5. Create the [controller](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/DynamicController.php) 
+5. Create the [controller and actions](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Storefront/Controller/DynamicController.php) 
+
 The controller will also handle the SEO properties on the page (title, keywords, description, breadcrumbs)
 **The SEO content is set in the Narrative view >> SEO Content tab; the Page Title is set in the General tab**
 
