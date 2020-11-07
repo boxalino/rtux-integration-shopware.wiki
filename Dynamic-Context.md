@@ -28,7 +28,7 @@ Before the (code) integration, please make sure:
 5. **define static content in the narrative layout (for campaigns, banners, titles, names, etc).** the migration to a dynamic-context is done once the layout narrative is final and the integration works with static content.
 
 ## Steps
-_Steps 1-2 are generic (but custom) for an API integration. Steps 3-6 are Shopware6 default._
+_Steps 1-2 are generic (but custom) for an API integration. Steps 3-5 are Shopware6 default._
 
 1. Create the [DynamicContext](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Framework/Request/Context/Dynamic.php) & declare it as a [service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/dynamic.xml#L20)
 
