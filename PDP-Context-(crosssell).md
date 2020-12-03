@@ -313,7 +313,7 @@ The API returns list of product IDs for every widget declared in the narrative l
                       {
                         "name": "name",
                         "values": [
-                          "{\"de\":\"Ähnliche Artikel\",\"en\":\"Similar Products\",,\"fr\":\"\",\"it\":\"\"}"
+                          "{\"de\":\"Ähnliche Artikel\",\"en\":\"Similar Products\",\"fr\":\"\",\"it\":\"\"}"
                         ]
                       },
                       {
@@ -396,7 +396,7 @@ The API returns list of product IDs for every widget declared in the narrative l
                       {
                         "name": "name",
                         "values": [
-                          "{\"de\":\"Kunden kauften auch\",\"en\":\"Bought together \",,\"fr\":\"\",\"it\":\"\"}"
+                          "{\"de\":\"Kunden kauften auch\",\"en\":\"Bought together \",\"fr\":\"\",\"it\":\"\"}"
                         ]
                       },
                       {
@@ -479,7 +479,7 @@ The API returns list of product IDs for every widget declared in the narrative l
                       {
                         "name": "name",
                         "values": [
-                          "{\"de\":\"Produkte\",\"en\":\"Related Items\",,\"fr\":\"\",\"it\":\"\"}"
+                          "{\"de\":\"Produkte\",\"en\":\"Related Items\",\"fr\":\"\",\"it\":\"\"}"
                         ]
                       },
                       {
