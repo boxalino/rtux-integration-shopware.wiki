@@ -53,7 +53,7 @@ In your theme, please update the templates:
 
 1. **@Storefront/storefront/page/product-detail/cross-selling/tabs.html.twig** by adding the _bxAttributes_ property:
 
-`{% sw_include "@Storefront/storefront/element/cms-element-product-slider.html.twig" with {
+{% sw_include "@Storefront/storefront/element/cms-element-product-slider.html.twig" with {
   sliderConfig: config,
   element: {
      'data': {
@@ -66,11 +66,11 @@ In your theme, please update the templates:
      },
      type: 'product-slider'
    }
-} only %}`
+} only %}
 
 2. **@Storefront/storefront/element/cms-element-product-slider.html.twig** by replacing the block **element_product_slider_element** with the bellow structure:
 
-`{% block element_product_slider_element %}
+{% block element_product_slider_element %}
     <div class="product-slider-container bx-narrative"
     {% for bxAttribute in element.data.bxAttributes.elements.get %}
         {{ bxAttribute.getName() }}={{ bxAttribute.getValue() }}
@@ -87,7 +87,7 @@ In your theme, please update the templates:
             {% endblock %}
         {% endfor %}
     </div>
-{% endblock %}`
+{% endblock %}
 
 
 ### 5. Layout
