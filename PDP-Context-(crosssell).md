@@ -47,6 +47,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 **In order for the Narrative JS tracker to efficiently track user activities (scroll, impressions, clicks), certain [HTML markups](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/8716641/JS+Tracker+API#Narrative-HTML-markup-requirements) must be added to the Shopware6 templates.**
 
 For the rtux-api-php > 2.8.0 & rtux-shopware > 2.4.0 are available the **bxAttributes**.
+
 The **bxAttributes** are added as [**extensions on the CrosssellingElement**](https://github.com/boxalino/rtux-shopware/blob/276f1b35b587656e4b787a737bee552c2f587665/src/Framework/Content/Page/ApiCrossSellingLoader.php#L117) and can be accessed in the Shopware6 templates.
 
 In your theme, please update the templates:
@@ -92,6 +93,8 @@ In your theme, please update the templates:
     </div>
 {% endblock %}
 ````
+
+3. **@Storefront/storefront/component/product/card/action.html.twig** must be updated for the bx-basket-add elements as instructed https://github.com/boxalino/rtux-shopware/wiki/Tracker#add-to-basket
 
 ### 5. Layout
 For the cross-selling context on a product detail page - the default Shopware6 template is used.
