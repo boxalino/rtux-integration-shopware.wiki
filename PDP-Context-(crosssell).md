@@ -54,42 +54,44 @@ In your theme, please update the templates:
 1. **@Storefront/storefront/page/product-detail/cross-selling/tabs.html.twig** by adding the _bxAttributes_ property:
 
 ````
-        {% sw_include "@Storefront/storefront/element/cms-element-product-slider.html.twig" with {
-           sliderConfig: config,
-           element: {
-              'data': {
-                 'products': {
-                     elements: item.getProducts()
-                 },
-                 'bxAttributes': {
-                     elements: item.getExtension("bxAttributes")
-                 }
-              },
-             type: 'product-slider'
-            }
-         } only %}
+    {% sw_include "@Storefront/storefront/element/cms-element-product-slider.html.twig" with {
+       sliderConfig: config,
+       element: {
+          'data': {
+             'products': {
+                 elements: item.getProducts()
+             },
+             'bxAttributes': {
+                 elements: item.getExtension("bxAttributes")
+             }
+          },
+         type: 'product-slider'
+        }
+     } only %}
 ````
 
 2. **@Storefront/storefront/element/cms-element-product-slider.html.twig** by replacing the block **element_product_slider_element** with the bellow structure:
 
-> {% block element_product_slider_element %}
->     <div class="product-slider-container bx-narrative"
->     {% for bxAttribute in element.data.bxAttributes.elements.get %}
->         {{ bxAttribute.getName() }}={{ bxAttribute.getValue() }}
->     {% endfor %}
->          data-product-slider-container="true">
->         {% for product in element.data.products.elements %}
->             {% block element_product_slider_inner_item %}
->                 <div class="product-slider-item bx-narrative-item" data-bx-item-id="{{ product.id }}">
->                     {% sw_include '@Storefront/storefront/component/product/card/box.html.twig' with {
->                         'layout': sliderConfig.boxLayout.value,
->                         'displayMode': sliderConfig.displayMode.value
->                     } %}
->                 </div>
->             {% endblock %}
->         {% endfor %}
->     </div>
-> {% endblock %}
+````
+    {% block element_product_slider_element %}
+        <div class="product-slider-container bx-narrative"
+        {% for bxAttribute in element.data.bxAttributes.elements.get %}
+            {{ bxAttribute.getName() }}={{ bxAttribute.getValue() }}
+        {% endfor %}
+             data-product-slider-container="true">
+            {% for product in element.data.products.elements %}
+                {% block element_product_slider_inner_item %}
+                    <div class="product-slider-item bx-narrative-item" data-bx-item-id="{{ product.id }}">
+                        {% sw_include '@Storefront/storefront/component/product/card/box.html.twig' with {
+                            'layout': sliderConfig.boxLayout.value,
+                            'displayMode': sliderConfig.displayMode.value
+                        } %}
+                    </div>
+                {% endblock %}
+            {% endfor %}
+        </div>
+    {% endblock %}
+````
 
 
 ### 5. Layout
