@@ -22,5 +22,9 @@ Optionally, you can use the [tag version 1.0.0](https://github.com/boxalino/rtux
 ## Integration order
 For an organic migration to the Boxalino eco-system, we recommend the integration order as described on [the Features Integration wiki](https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration)
 
+Before any API request can be done:
+1. the [data index](https://github.com/boxalino/exporter-shopware6/wiki/SOLR-data-indexes) must exist 
+2. the narratives must exist in [Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)
+
 ## Initial Setup
 If you want to install the entire repository as available (for local/testing/demo environments), please check the [Initial Setup guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Initial-Setup-(Boxalino-assisted))
