@@ -23,4 +23,4 @@ Optionally, you can use the [tag version 1.0.0](https://github.com/boxalino/rtux
 For an organic migration to the Boxalino eco-system, we recommend the integration order as described on [the Features Integration wiki](https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration)
 
 ## Initial Setup
-If you want to install the entire repository as available, please check the [Initial Setup guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Initial-Setup-(Boxalino-assisted))
+If you want to install the entire repository as available (for local/testing/demo environments), please check the [Initial Setup guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Initial-Setup-(Boxalino-assisted))
