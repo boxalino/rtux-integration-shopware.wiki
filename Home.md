@@ -12,7 +12,7 @@ Per request, the official **Narrative API Technical References** can be provided
 ## Before you start
 Before any API call can be done, the following dependencies have to be declared:
 
-1. [Install the data exporter](https://github.com/boxalino/exporter-shopware), [configure](https://github.com/boxalino/exporter-shopware6/wiki) and do a full export
+1. [Install the data exporter](https://github.com/boxalino/exporter-shopware6#setup), [configure](https://github.com/boxalino/exporter-shopware6/wiki) and do a full export
 2. Enable the tracker (back-end configuration)
 3. Declare the [Sorting model](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L23)
 4. Get acquainted with the [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin) 
