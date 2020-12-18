@@ -1,5 +1,9 @@
 **Before you continue, make sure the [required integration steps](https://github.com/boxalino/rtux-integration-shopware/wiki#before-you-start) have been completed.**
 
+> Activate the tracker https://github.com/boxalino/rtux-shopware/wiki/Tracker
+
+> Configure the data exporter scheduler https://github.com/boxalino/rtux-integration-shopware/wiki/Exporter
+
 If this is your first experience with the Boxalino features & services, your integration can start with the easiest elements first.
 Please check the list bellow.
 
