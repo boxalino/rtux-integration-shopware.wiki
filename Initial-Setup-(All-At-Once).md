@@ -37,7 +37,7 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
     * set the exporter configuration per Sales Channel and disable the plugin where it is not in use. 
     * the Headless channel must have the plugin disabled
 
-7. Run the exporter to kick-off the data index 
+7. Run the exporter to create the data index 
     * `./bin/console boxalino:exporter:run full`
     * each repository has it`s own individual logger handler; the logs are saved in boxalino-*.log files
 
@@ -49,3 +49,8 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
 **Please be aware that the API request will not be possible until there is an active data index for the account (step #7).**
 
 **Please be aware that the Narrative layout, Facets and Layout Blocks are found in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
+
+**Please be aware that [the Layout Blocks, Facets & Narratives](https://github.com/boxalino/rtux-integration-shopware/wiki/JSON-Guidelines-(Complete)) must be configured in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin) in order for the API requests to return any content.**
+
+## Integration Review
+Once the code-base is complete with the Data Exporter Layer, Data Framework Layer and the Integration Layer, the integration team **must review & adapt every feature integration** as presented here https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration
