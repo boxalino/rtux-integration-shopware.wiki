@@ -1,5 +1,5 @@
 ## The content of this wiki page matches the integration scenario - All-At-Once
-**It is described on the [Building Up the Integration Layer All-At-Once chapter](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Building-up-the-Integration-Layer---All-At-Once)**
+**It is described in the [Building Up the Integration Layer All-At-Once chapter](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Building-up-the-Integration-Layer---All-At-Once)**
 
 ### Upon request, the Boxalino team can _assist_ a full-feature deploy for the integration process kick-off.
 
