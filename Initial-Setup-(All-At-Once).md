@@ -53,4 +53,4 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
 **Please be aware that [the Layout Blocks, Facets & Narratives](https://github.com/boxalino/rtux-integration-shopware/wiki/JSON-Guidelines-(Complete)) must be configured in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin) in order for the API requests to return any content.**
 
 ## Integration Review
-Once the code-base is complete with the Data Exporter Layer, Data Framework Layer and the Integration Layer, the integration team **must review & adapt every feature integration** as presented here https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration
+Once the code-base is complete with the Data Exporter Layer, Data Framework Layer and the Integration Layer, **the integration team must review & adapt every feature integration** as presented here https://github.com/boxalino/rtux-integration-shopware/wiki/Features-Integration
