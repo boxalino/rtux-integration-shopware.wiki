@@ -21,6 +21,8 @@ The narrative layout must include all the Layout Blocks required for the view. M
 * product listing & facets
 * sub-content (ex: links to other pages, from facets or other properties)
 
+For more understanding on the technical aspects of the provided listing structure (sorting, toolbar, facets, etc), check the **Listing wiki on https://github.com/boxalino/rtux-shopware/wiki/Listing**
+
 ## Prerequisites
 Before the (code) integration, please make sure:
 1. the layout requirements are provided
