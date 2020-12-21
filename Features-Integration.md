@@ -2,10 +2,10 @@
 
 > Activate the tracker https://github.com/boxalino/rtux-shopware/wiki/Tracker
 
-> Configure the data exporter scheduler https://github.com/boxalino/rtux-integration-shopware/wiki/Exporter
+> Configure (or review) the data exporter scheduler https://github.com/boxalino/rtux-integration-shopware/wiki/Exporter
 
 If this is your first experience with the Boxalino features & services, your integration can start with the easiest elements first.
-Please check the list bellow.
+Please check the list bellow:
 
 1. Home slider (ex: [CMS context](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context) )
 2. PDP recommendations / Cross-selling (as seen [PDP sample](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-(crosssell)) )
