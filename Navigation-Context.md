@@ -1,6 +1,6 @@
 **The Layout Blocks and the Narrative layout must be created in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
 
-**Make sure there is a narrative linked to the widget "navigation"**
+**Before making any API requests, check that there is a narrative linked to the widget "navigation"**
 
 JSON samples of both Narrative & Layout Blocks are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s. This is used for templates and other elements (where applicable).**
