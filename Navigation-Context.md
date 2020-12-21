@@ -27,6 +27,9 @@ Optionally, in the sidebar, you can add the "category navigation" element as tha
 
 If you have already followed up the guidelines for the integration of the [CMS Context](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), please skip steps 1-3.
 
+### Listing Elements
+For more understanding on the technical aspects of the provided listing structure (sorting, toolbar, facets, etc), check the **Listing wiki on https://github.com/boxalino/rtux-shopware/wiki/Listing**
+
 ## Steps
 ### 1. Create the CMS request context service and declare it as a service
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L8
