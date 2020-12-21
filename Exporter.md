@@ -16,7 +16,7 @@ Due to the custom nature of the exporter, the used interfaces are to be defined 
 For a generic out-of-the-box integration, the following aspects are to be configured:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml
 
-[More Information :  https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Setup-for-the-Data-Exporter-Layer-%5BinlineCard%5D ]
+More Information on **[Setup for the Data Exporter Layer](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Setup-for-the-Data-Exporter-Layer-%5BinlineCard%5D)**
 
 ##### Updating exporter segments
 ANY OF THE EXPORTER ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)
