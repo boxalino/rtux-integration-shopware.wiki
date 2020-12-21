@@ -34,3 +34,9 @@ There are 2 ways to do so:
 `` php bin/console boxalino-exporter:run full <account name>``
 
 `` php bin/console boxalino-exporter:run delta <account name>``
+
+
+### More Information
+Check the wiki pages from the **Data Exporter Layer** repository on:
+1. [Full Data Sync](https://github.com/boxalino/exporter-shopware6/wiki/Full-data-sync)
+2. [Delta Data Sync](https://github.com/boxalino/exporter-shopware6/wiki/Delta-data-sync)
