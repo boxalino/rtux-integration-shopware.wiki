@@ -14,6 +14,8 @@ The narrative CMS block is located in the *block category "Commerce"* , with the
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
 The required properties are marked with a * (star).
 
+Check the **CMS Element Confluence page https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences**
+
 ### Integration strategy
 In the case of navigation, the layout is presented with a list of facets.
 There are 2 ways to integrate the CMS block:
