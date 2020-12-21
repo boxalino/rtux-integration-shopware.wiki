@@ -1,6 +1,6 @@
 **Please be aware that there have to be designed Layout Blocks in [Boxalino Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin)**
 
-**Make sure there is a narrative linked to the widget "home" (this example)**
+**Make sure there is a narrative linked to the widget "home" (for this example)**
 
 JSON samples of both elements are provided with these guidelines and must be imported in your Boxalino Intelligence Admin panel.
 **Make sure to replace the _@BoxalinoRealTimeUserExperienceIntegration_ namespace with your project`s**
@@ -12,6 +12,7 @@ A CMS element is similar to a _listing_ request/context: it can be used with fac
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
 The required properties are marked with a * (star).
+
 
 ## Steps
  ### 1.  Create the CMS request context service and declare it as a service
