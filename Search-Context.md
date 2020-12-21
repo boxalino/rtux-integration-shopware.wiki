@@ -28,6 +28,9 @@ As of [tag 2.1.4](https://github.com/boxalino/rtux-integration-shopware/releases
 
 **The JSON for AJAX SIDEBAR structure supports the 1column layout as well. The mapping is done based on the position:sidebar request parameter.**
 
+### Listing Elements
+For more understanding on the technical aspects of the provided listing structure (sorting, toolbar, facets, etc), check the **Listing wiki on https://github.com/boxalino/rtux-shopware/wiki/Listing**
+
 ## Steps
 
 ### 1. Create the search request context and declare it as a service
