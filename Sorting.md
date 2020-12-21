@@ -15,13 +15,12 @@ In the framework repository is provided the structure which is used:
 ## Integration
 
 1. Declare the [ApiSortingModelInterface preference](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L23) 
-2. Identify the desired frontend sorting options ((the presented are the default Shopware6 sorting fields)
+2. Identify the desired frontend sorting options ((the presented are the default Shopware6 sorting fields) (https://github.com/shopware/platform/blob/v6.3.2.0/src/Core/Content/DependencyInjection/product.xml#L195) 
 3. Identify the Boxalino fields required for as data-source
 4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L30) to the model.
 
 > If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
 
-> https://github.com/shopware/platform/blob/v6.3.2.0/src/Core/Content/DependencyInjection/product.xml#L195
 
 In case your setup handles more/other sorting options:
 1. Follow the Shopware6 documentation on how to declare new sorting fields (ex: https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L40 )
