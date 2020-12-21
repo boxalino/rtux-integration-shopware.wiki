@@ -10,7 +10,7 @@ This strategy implies:
 1. adding a custom route
 2. creating a controller (which will also set the SEO properties for the page)
 3. creating a Landing Page (in Shopping Experiences) with a Boxalino Narrative Element
-* Check the **CMS Element Confluence page https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences**
+> Check the **CMS Element Confluence page https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences**
 
 ## Layout Elements
 Boxalino Narrative API returns dynamic layout content to be displayed in your e-shop. This means that you will receive directly the layout which should be implemented for the specific situation you are in.
@@ -21,7 +21,7 @@ The narrative layout must include all the Layout Blocks required for the view. M
 * product listing & facets
 * sub-content (ex: links to other pages, from facets or other properties)
 
-For more understanding on the technical aspects of the provided listing structure (sorting, toolbar, facets, etc), check the **Listing wiki on https://github.com/boxalino/rtux-shopware/wiki/Listing**
+> For more understanding on the technical aspects of the provided listing structure (sorting, toolbar, facets, etc), check the **Listing wiki on https://github.com/boxalino/rtux-shopware/wiki/Listing**
 
 ## Prerequisites
 Before the (code) integration, please make sure:
