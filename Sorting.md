@@ -10,7 +10,7 @@ In the framework repository is provided the structure which is used:
 1. [ApiSorting model](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php)
 
   * it is used as a **"model"** property on the **sorting** Boxalino Layout Block.
-  * it covers the accessor for bx-sort, which has access to active sort and the sorting options
+  * it coverts the accessor for _bx-sort_, which has access to active sort and the sorting options
 
 ## Integration
 
@@ -21,7 +21,11 @@ In the framework repository is provided the structure which is used:
 
 > If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
 
+> https://github.com/shopware/platform/blob/v6.3.2.0/src/Core/Content/DependencyInjection/product.xml#L195
 
 In case your setup handles more/other sorting options:
-1. Follow the Shopware6 documentation on how to declare new sorting fields
-2. Declare new fields to the collection by updating the XML
+1. Follow the Shopware6 documentation on how to declare new sorting fields (ex: https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L40 )
+2. Declare new fields to the collection by updating the XML (ex: https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L35)
+
+
+> The Sorting integration might change throught Shopware6 versions used in your project. This can be adapted in the Integration Layer.
