@@ -21,13 +21,24 @@ In the framework repository is provided the structure which is used:
 
 3. Identify the Boxalino fields required for as data-source
 4. [Add the sorting options as arguments](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L30) to the model.
+5. Add translation snippets in your theme/integration module.
 
 > If you check the _sorting_ layout block from the JSON samples, it will use the ApiSortingModel as a model for the element.
 
 
-In case your setup handles more/other sorting options:
-1. Follow the Shopware6 documentation on how to declare new sorting fields (ex: https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L40 )
-2. Declare new fields to the collection by updating the XML (ex: https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L35)
+## Adding new sorting fields
 
+### until Shopware 6.3.2
+
+1. Follow the Shopware6 documentation on how to declare new sorting fields (depends on your Shopware6 version) (ex: for v6.3.2 https://github.com/boxalino/rtux-integration-shopware/blob/2.3.0/src/Resources/config/services/api/page.xml#L40 )
+2. Declare new fields to the collection by updating the XML (ex: https://github.com/boxalino/rtux-integration-shopware/blob/2.3.0/src/Resources/config/services/api/page.xml#L35)
+3. Add translation snippets for the new sorting option label
+
+### starting with Shopware 6.3.3
+1. Add a new sorting option to the declared collection (https://github.com/boxalino/rtux-integration-shopware/blob/2.4.0/src/Resources/config/services/api/page.xml#L37)
+
+> In [the sorting.html.twig template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/sorting.html.twig), the **sorting** element is represented by the [_API SortingOption data object_](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingOption.php)
+
+2. Add translation for the new sorting option label
 
 > The Sorting integration might change throught Shopware6 versions used in your project. This can be adapted in the Integration Layer.
