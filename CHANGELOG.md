@@ -1,6 +1,10 @@
 ### Purpose
 This page will keep track of relevant integration layer updates for the Boxalino Features.
 
+## Shopware versions
+For versions >= 6.3.3, check tag **^2.4.0** (sorting dependencies differences)
+For versions <=6.3.2 check tags up to **2.3.0** 
+
 ## Autocomplete (JS)
 - **tag 2.1.1** - migration of properties to JS file; extra properties added to request [commit](https://github.com/boxalino/rtux-integration-shopware/commit/16aabb85e721d7b0e6e9951b438c49ec13bd06e6)
 - **tag 2.1.3** - added JS tracker html mark-up [commit](https://github.com/boxalino/rtux-integration-shopware/commit/04d480066040d73a7186c386e4dd4dc89e5069a0)
