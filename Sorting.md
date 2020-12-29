@@ -1,7 +1,12 @@
 In order for the API request to happen, the [ApiSortingModelInterface](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingModelInterface.php) dependency that has to be declared.
 
+> If no search/navigation/listing feature is to be used, declare an empty dependency, without sorting options.
+
+> The Sorting integration might change throught Shopware6 versions used in your project. This can be adapted in the Integration Layer.
+
+
 ## About 
-The ApiSortingModelInterface is used:
+The **ApiSortingModelInterface** is used:
 
 1.  in the [API RequestTransformer](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/RequestTransformerAbstract.php#L275) in order to set/validate the sorting rule for the request.
 2. for the [Sorting model](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php), that manages the sorting options available on the store frontend.
@@ -10,7 +15,7 @@ In the framework repository is provided the structure which is used:
 1. [ApiSorting model](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Listing/ApiSortingModel.php)
 
   * it is used as a **"model"** property on the **sorting** Boxalino Layout Block.
-  * it coverts the accessor for _bx-sort_, which has access to active sort and the sorting options
+  * it converts the accessor for _bx-sort_, which has access to active sort and the sorting options
 
 ## Integration
 
@@ -40,5 +45,3 @@ In the framework repository is provided the structure which is used:
 > In [the sorting.html.twig template](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/component/sorting.html.twig), the **sorting** element is represented by the [_API SortingOption data object_](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Content/Listing/ApiSortingOption.php)
 
 2. Add translation for the new sorting option label
-
-> The Sorting integration might change throught Shopware6 versions used in your project. This can be adapted in the Integration Layer.
