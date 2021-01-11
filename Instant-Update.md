@@ -22,3 +22,7 @@ Check the updated dependency for the boxalino/data-integration-shopware6 plugin 
    * **W**: Wraps the elements in the [Integration Handler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L63); it builds the structure for the Instant Update documents - products, attribute values & langauges
 
    * **F-M**: Declares the services which are used for mapping the Data Integration Schema properties to the Shopware 6 attribute names; These services are the ones that will contain the SQL used for creating the data objects.
+
+> The purpose of the Instant Update is to export essential properties which are updated very frequently. For other properties (ex: brand) which does not update within a day - the feature should not be used.
+
+2. Add the service configurations to the main [exporter.xml](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter.xml#L9)
