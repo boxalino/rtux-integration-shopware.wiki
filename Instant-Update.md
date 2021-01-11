@@ -26,3 +26,14 @@ Check the updated dependency for the boxalino/data-integration-shopware6 plugin 
 > The purpose of the Instant Update is to export essential properties which are updated very frequently. For other properties (ex: brand) which does not update within a day - the feature should not be used.
 
 2. Add the service configurations to the main [exporter.xml](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter.xml#L9)
+
+
+## Updating the Instant Update fields
+
+The fields targeted for the instant-update requests are specific to each project. Howether, in order to keep the process light, please refrain to only updating relevant content which would have an impact on the API response:
+1. title (attribute handler - generic for [translation properties](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Translation.php) )
+2. stock (attribute handler - specific for [stock](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Stock.php)
+3. [price](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Price.php) and [pricing](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Pricing.php)
+4. [categories](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Category.php)
+5. [visibility](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Visibility.php) (if it is relevant to your project needs)
+6. generic [entity properties](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Entity.php#L151)
