@@ -1,0 +1,24 @@
+The Instant Update feature is linked to the Shopware6 `Shopware\Core\Content\Product\Events\ProductIndexerEvent` , which will make an _instant update request_ to the provided public service.
+
+## Prerequisites
+Check the updated dependency for the boxalino/data-integration-shopware6 plugin as displayed in the composer.json https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/composer.json#L30
+
+## Steps
+
+1. Create the service configuration XML, for example [**src/Resources/config/services/exporter/instant-update.xml**](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml)
+
+   * **A**: Declares the service for the [InstantUpdateHandler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L8) _provided in the data-integration-shopware6 plugin_ 
+> The [InstantUpdateHandler](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdateHandler.php) will access the configurations and make the Instant Update request to the public Boxalino service
+   
+   * **B**: Adds the [event listener](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L15)
+> The [ProductSubscriber](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/ProductSubscriber.php) has a dependency on the InstantUpdateHandler which, per Shopware 6 ProductIndexerEvent listeners - **handle** the update request
+
+   * **X**: Declare the [Doc Product Handler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L21) and add the attribute handlers for the essential properties to be updated: category, stock, pricing, visibility, localized data (title), generic entity properties
+
+   * **Y**: Declare the [Doc Languages Handler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L49) - it will export the available Sales Channel languages
+  
+   * **Z**: Declare the [Doc Attribute Values Handler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L54); for the scope of instant-update feature, will export the categories content
+
+   * **W**: Wraps the elements in the [Integration Handler](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml#L63); it builds the structure for the Instant Update documents - products, attribute values & langauges
+
+   * **F-M**: Declares the services which are used for mapping the Data Integration Schema properties to the Shopware 6 attribute names; These services are the ones that will contain the SQL used for creating the data objects.
