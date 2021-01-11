@@ -37,3 +37,5 @@ The fields targeted for the instant-update requests are specific to each project
 4. [categories](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Category.php)
 5. [visibility](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Visibility.php) (if it is relevant to your project needs)
 6. generic [entity properties](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/InstantUpdate/Document/Product/Attribute/Entity.php#L151)
+
+Since the integration is part of the client`s _Integration Layer codebase_, the provided attribute handlers can be altered (the SQL) if your Shopware 6 setup has other logic in place.
