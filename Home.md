@@ -33,4 +33,4 @@ Keep in mind that before any API request can be done:
 4. if you have published your narratives in the admin, you can set the request parameter test = false, but if you only click on test, you must set it to true (5 minutes cache apply). 
 
 ## Initial Setup
-If you want to install the entire repository as available (for local/testing/demo environments), please check the [Initial Setup guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Initial-Setup-(Boxalino-assisted))
+If you want to install the entire repository as available (for local/testing/demo environments), please check the [Initial Setup guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/Initial-Setup-(All-At-Once))
