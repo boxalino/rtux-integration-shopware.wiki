@@ -1,6 +1,6 @@
 The Instant Update feature is linked to the Shopware6 `Shopware\Core\Content\Product\Events\ProductIndexerEvent` , which will make an _instant update request_ to the provided public service.
 
-## Prerequisites
+## Dependencies
 Check the updated dependency for the boxalino/data-integration-shopware6 plugin as displayed in the composer.json https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/composer.json#L30
 
 ## Steps
