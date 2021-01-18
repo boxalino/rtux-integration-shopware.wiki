@@ -3,6 +3,9 @@ The Instant Update feature is linked to the Shopware6 `Shopware\Core\Content\Pro
 ## Dependencies
 Check the updated dependency for the boxalino/data-integration-shopware6 plugin as displayed in the composer.json https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/composer.json#L30
 
+## Configurations
+Check the plugin`s instructions as provided in wiki https://github.com/boxalino/data-integration-shopware6/wiki/Configurations
+
 ## Steps
 
 1. Create the service configuration XML, for example [**src/Resources/config/services/exporter/instant-update.xml**](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml)
