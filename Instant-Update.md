@@ -8,6 +8,7 @@ Check the plugin`s instructions as provided in wiki https://github.com/boxalino/
 
 ## Requirements
 Currently, the Instant-Update feature will update the data indexes from _stage_.
+
 In order to test the feature, please update the [**RTUX Framework REST API Url**](https://github.com/boxalino/data-integration-shopware6/wiki/Configurations) to point to the **r-st domain**  (ex: https://r-st.bx-cloud.com/narrative/<account>/api/1)
 
 ## Steps
