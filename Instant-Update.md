@@ -6,6 +6,10 @@ Check the updated dependency for the boxalino/data-integration-shopware6 plugin 
 ## Configurations
 Check the plugin`s instructions as provided in wiki https://github.com/boxalino/data-integration-shopware6/wiki/Configurations
 
+## Requirements
+Currently, the Instant-Update feature will update the data indexes from _stage_.
+In order to test the feature, please update the [**RTUX Framework REST API Url**](https://github.com/boxalino/data-integration-shopware6/wiki/Configurations) to point to the **r-st domain**  (ex: https://r-st.bx-cloud.com/narrative/<account>/api/1)
+
 ## Steps
 
 1. Create the service configuration XML, for example [**src/Resources/config/services/exporter/instant-update.xml**](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter/instant-update.xml)
