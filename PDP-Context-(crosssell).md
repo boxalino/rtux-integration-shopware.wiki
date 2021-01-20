@@ -24,13 +24,13 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 
 Add the bellow function if you want to **add the configured cross-selling products as context parameters**: 
 
-`/**
-   * @return bool
-   */
-  public function useConfiguredProductsAsContextParameters() : bool
-  {
-     return true;
-  }`
+`/**`
+   `* @return bool`
+   `*/`
+  `public function useConfiguredProductsAsContextParameters() : bool`
+  `{`
+     `return true;`
+  `}`
 
 <i>the CrossSelling[Context] makes the request with the use of the [RequestTransformer](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Request/RequestTransformer.php). 
 Within the [Cross-selling Context](https://github.com/boxalino/rtux-api-php/blob/master/src/Framework/Request/ItemContextAbstract.php) are set the parameters and filters required for your setup
