@@ -2,8 +2,16 @@ The Boxalino Intelligence Admin is the control panel for optimization and integr
 In order to access it, please log in by accessing the [Boxalino Intelligence page](https://intelligence.bx-cloud.com/#)
 
 ## Intelligence Admin (IA)
-### TPO
+### WPO
 In order to create a narrative or define a context, a TPO must exist with the given name (ex: search, navigation, related, home, etc)
+
+You can create new WPO in the Boxalino Intelligence Admin "Strategies" menu.
+1. Open an WPO
+2. Click on the "Import" button on top-right. This will open a modal.
+3. Copy-paste the provided rule (from the integration guidelines` wiki page)
+4. Click on the blue "Import".
+5. Click on "Save & Test" and wait until it`s completed.
+6. (Optional) For environments configured with `**"test":false**` - please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"**
 
 
 ### Layout Blocks
