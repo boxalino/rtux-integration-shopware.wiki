@@ -2,17 +2,6 @@ The Boxalino Intelligence Admin is the control panel for optimization and integr
 In order to access it, please log in by accessing the [Boxalino Intelligence page](https://intelligence.bx-cloud.com/#)
 
 ## Intelligence Admin (IA)
-### WPO
-In order to create a narrative or define a context, a TPO must exist with the given name (ex: search, navigation, related, home, etc)
-
-You can create new WPO in the Boxalino Intelligence Admin "Strategies" menu.
-1. Open an WPO
-2. Click on the "Import" button on top-right. This will open a modal.
-3. Copy-paste the provided rule (from the integration guidelines` wiki page)
-4. Click on the blue "Import".
-5. Click on "Save & Test" and wait until it`s completed.
-6. (Optional) For environments configured with `**"test":false**` - please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"**
-
 
 ### Layout Blocks
 The Layout Blocks (aslo known as _visual elements_) are located in the [Marketing >> Layout Block menu](https://intelligence.bx-cloud.com/#/app/visual-elements)
@@ -56,6 +45,18 @@ Configuring the facets in IA will have a list of benefits:
 To check which facets are active for the TPO (search, navigation, etc) - go to [Merchandising >> Facets](https://intelligence.bx-cloud.com/#/app/facets)
 
 > Once new facets are added, check the "Deploy" steps.
+
+### WPO
+In order to create a narrative or define a context, a TPO must exist with the given name (ex: search, navigation, related, home, etc)
+
+You can create new WPO in the Boxalino Intelligence Admin "Strategies" menu.
+1. Open an WPO
+2. Click on the "Import" button on top-right. This will open a modal.
+3. Copy-paste the provided rule (from the integration guidelines` wiki page)
+4. Click on the blue "Import".
+5. Click on "Save & Test" and wait until it`s completed.
+6. (Optional) For environments configured with `**"test":false**` - please go to [Deployment >> Publishing](https://intelligence.bx-cloud.com/#/app/publishing) and click on **"Publish All"**
+
 
 ## Deploy
 In order for the content to be available on the API request with `**"test":true**` - please click on the button **"Test"** on the views.
