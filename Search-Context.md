@@ -57,13 +57,13 @@ these parameters can be declared when you configure the service in the search.xm
 
 Shopware6 works with the concept of PageContentLoader, so there is [one provided for the framework](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php) 
 
-* the content loader is _generic_ and it [has to be declared as a service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L16). 
-* the[ Search context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) from step#1 must be declared via a setter injection with ["setApiContext"](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L19) 
+* the content loader is _generic_ and it [has to be declared as a service](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/search.xml#L22). 
+* the[ Search context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/search.xml#L8) from step#1 must be declared via a setter injection with ["setApiContext"](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/search.xml#L26) 
 
 ### 3. Decorate the SearchController with the use of the ApiPageLoader as dependency
 
 Extend the Shopware6 SearchController by making use of the Search ApiPageLoader from step#2
-https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L40
+https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/decorator.xml#L12
 
 > The context ApiPageContentLoader is being used in the controller/cms pages/etc  
   The ApiPageLoader has access to Search[Context] request definition and to the ApiCallService
