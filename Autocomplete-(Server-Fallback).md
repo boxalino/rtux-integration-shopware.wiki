@@ -30,11 +30,11 @@ https://github.com/boxalino/rtux-shopware/tree/master/src/Framework/Request/Cont
 Shopware works with the concept of PageContentLoader, so there is one provided for the framework: 
 https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Page/ApiPageLoader.php
 
-This content loader is **generic** and it [has to be declared as a service.](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L8) On it`s declaration, it is configured the [ApiContextInterface](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L11) which is context-specific (autocomplete, navigation, etc). The [Autocomplete API Context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml#L8)  and has been created&declared at the prior step.
+This content loader is **generic** and it [has to be declared as a service.](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/autocomplete.xml#L21) On it`s declaration, it is configured the [ApiContextInterface](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/autocomplete.xml#L25) which is context-specific (autocomplete, navigation, etc). The [Autocomplete API Context](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/autocomplete.xml#L8)  and has been created&declared at the prior step.
 
 ### 3. Decorate the SearchController and use the ApiPageLoader as a dependency
 
-[Decorate the controller service](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L44) by making use of the Autocomplete ApiPageLoader from step#2
+[Decorate the controller service](https://github.com/boxalino/rtux-integration-shopware/blob/2.5.2/src/Resources/config/services/api/decorator.xml#L14) by making use of the Autocomplete ApiPageLoader from step#2
 
 > The context ApiPageContentLoader is being used in the controller/cms pages/etc  
   The ApiPageLoader has access to Autocomplete[Context] request definition and to the ApiCallService
