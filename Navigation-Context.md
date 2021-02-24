@@ -71,7 +71,7 @@ The subscriber adds CMS content to the Shopware Experience pages  and can be ext
 In order to enable it, it has to be declared in your integration repository:
 https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/cms.xml#L26
 
-> ApiCmsLoaderSubscriber](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php) is used to loop through the layout`s sections&blocks and identify the narrative element
+> [ApiCmsLoaderSubscriber](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php) is used to loop through the layout`s sections&blocks and identify the narrative element
 > if the Boxalino Narrative CMS Block is configured to add elements to the sidebar, it will [update the sidebar section](https://github.com/boxalino/rtux-shopware/blob/master/src/Framework/Content/Subscriber/ApiCmsLoaderSubscriber.php#L99)
 > A series of helper functions (createCmsSlotEntity, createCmsSlotCollection, createCmsBlockEntity) are provided.
 > These functions can be used to further extend the layout with new sections (top, bottom) or new blocks in existing sections
@@ -79,6 +79,8 @@ https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/
 ### 4. Templating
 
 The templates are configured in the Layout Blocks definitions. Same layout blocks used for search are used for navigation as well.
+
+Because "navigation context" is linked to a category source - the category properties can be used in the templates, similar to any other Shopware6 CMS element (ex: [the use of category name](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/views/storefront/narrative/page/category/title.html.twig#L13) )
 
 ### 5. Layout
 
