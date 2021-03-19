@@ -6,13 +6,13 @@ _The Newsletter Integration code samples are found in the tag 2.5.3_
 A sample of these guidelines is used on our QA server: http://auto-qa.bx-cloud.com/Newsletter/
 
 ## Steps
-### Prepare the template (preview) for the image 
+#### Prepare the template (preview) for the image 
 
 This template is based of the default Shopware6 theme template.
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Resources/views/storefront/narrative/element/cms-element-product-newsletter.html.twig
 
 
-### Create a controller
+#### Create a controller
 1. Define it as a service
 
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Resources/config/services/api/newsletter.xml
