@@ -1,6 +1,6 @@
 **With the help of the  Boxalino  dynamic/real-time recommendations, you can create recommendation templates (ex: for products, blogs, other content) in your own Shopware6 setup.**
 
-The templates, part of your Integration Layer, are linked to a route (ex: boxalino/newsletter/product/<language>/<id>):
+The templates, part of your Integration Layer, are linked to a route (ex: boxalino/newsletter/product/_language_/_id_):
 
 _The Newsletter Integration code samples are found in the tag 2.5.3_
 A sample of these guidelines is used on our QA server: http://auto-qa.bx-cloud.com/Newsletter/
@@ -17,7 +17,7 @@ https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Resources/v
 
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Resources/config/services/api/newsletter.xml
 
-2. The controller action itself (ex: boxalino/newsletter/product/<language>/<id>) will make use the template created.
+2. The controller action itself (ex: boxalino/newsletter/product/_language_/_id_) will make use the template created.
 It should receive the product ID and the language of the preview as parameters.
 
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Storefront/Controller/NewsletterController.php
