@@ -2,10 +2,10 @@
 
 The templates, part of your Integration Layer, are linked to a route (ex: boxalino/newsletter/product/<language>/<id>):
 
-_The Newsletter Integration code samples are available starting with tag 2.5.3 _
-http://auto-qa.bx-cloud.com/Newsletter/
+_The Newsletter Integration code samples are found in the tag 2.5.3_
+A sample of these guidelines is used on our QA server: http://auto-qa.bx-cloud.com/Newsletter/
 
-
+## Steps
 ### Prepare the template (preview) for the image 
 
 This template is based of the default Shopware6 theme template.
@@ -22,7 +22,6 @@ It should receive the product ID and the language of the preview as parameters.
 
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Storefront/Controller/NewsletterController.php
 
-
-
+## More documentation
 The newsletter integration in your emails is described in the confluence documentation:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/196640773/Newsletter+Image+Redirect+URLs
