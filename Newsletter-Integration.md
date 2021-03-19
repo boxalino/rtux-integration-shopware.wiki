@@ -22,6 +22,9 @@ It should receive the product ID and the language of the preview as parameters.
 
 https://github.com/boxalino/rtux-integration-shopware/blob/2.5.3/src/Storefront/Controller/NewsletterController.php
 
+#### Share the endpoint with Boxalino
+Let us know how to access the product (content) image source. We will configure your newsletter trigger.
+
 ## More documentation
 The newsletter integration in your emails is described in the confluence documentation:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/196640773/Newsletter+Image+Redirect+URLs
