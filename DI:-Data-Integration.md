@@ -32,7 +32,6 @@ This approach is to be followed when a different integration logic is desired in
 There are 2 ways to ensure that the full&delta running daily:
 1. By following the Shopware6 way (with Scheduled Tasks):
 > This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
-
     * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/Resources/config/services/di/scheduled-task.xml
     * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/ScheduledTask/Product
 
