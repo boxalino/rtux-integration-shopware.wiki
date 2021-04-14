@@ -31,14 +31,16 @@ This approach is to be followed when a different integration logic is desired in
 ### Scheduled Task vs Console Command
 There are 2 ways to do so:
 1. By following the Shopware6 way (with Scheduled Tasks):
+> This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
+
     * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/Resources/config/services/di/scheduled-task.xml
     * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/ScheduledTask/Product
 
-> This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
-
 2. By using the command line call for your project`s server cron jobs:
 
-`` php bin/console boxalino:di:**mode**:**type**``
+`` php bin/console boxalino:di:full:product``
+
+>The included commands follow the pattern **boxalino:di:_mode_:_type_**
 
 ### More Information
 Check the wiki pages from the **Data Integration Layer** repository on:
