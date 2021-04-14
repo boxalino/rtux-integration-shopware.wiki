@@ -29,7 +29,7 @@ ANY OF THE DATE INTEGRATION ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FO
 This approach is to be followed when a different integration logic is desired instead of the provided one.
 
 ### Scheduled Task vs Console Command
-There are 2 ways to do so:
+There are 2 ways to ensure that the full&delta running daily:
 1. By following the Shopware6 way (with Scheduled Tasks):
 > This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
 
