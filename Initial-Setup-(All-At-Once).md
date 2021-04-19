@@ -9,10 +9,10 @@ When your own integration repository has been created, please share the **namesp
 
 ## Prerequisites
 Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#setup) steps, from a project level, please run:
-   * `composer require boxalino/rtux-shopware`
-   * `composer require boxalino/exporter-shopware6`
+   * `composer require boxalino/rtux-shopware` (use latest available tag)
+   * `composer require boxalino/data-integration-shopware6` (use latest available tag)
    * `./bin/console plugin:refresh`
-   * `./bin/console plugin:install --activate --clearCache BoxalinoExporter BoxalinoRealTimeUserExperience`
+   * `./bin/console plugin:install --activate --clearCache BoxalinoDataIntegration BoxalinoRealTimeUserExperience`
 
 **If there is no requirement of a full-feature integration, please use the [tag 1.0.0](https://github.com/boxalino/rtux-integration-shopware/tree/1.0.0) as a source for the integration layer base.**
 
@@ -38,13 +38,15 @@ Per [integration setup](https://github.com/boxalino/rtux-integration-shopware#se
     * the Headless channel must have the plugin disabled
 
 7. Run the exporter to create the data index 
-    * `./bin/console boxalino:exporter:run full`
-    * each repository has it`s own individual logger handler; the logs are saved in boxalino-*.log files
+    * `./bin/console boxalino:di:full:product`
+    * each repository has it`s own individual logger handler; the logs are saved in boxalino-di-*.log files
 
 8. Per Shopware6 layout-strategy, the category uses the Shopping Experiences layouts. _In order to enable navigation and edit the home page - new layouts with the narrative CMS block needs to be created._ 
+    * Review our recommendations for CMS https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences
     * The block is found in the block category "Commerce" , with the name Boxalino Narrative. 
     * All properties are declared in the CMS block configuration from your Shopping Experience Layout. Once the plugins have been enabled and we have access to your setup, I can do a base configuration for the generic layouts.
     * For "_navigation_" - create 2 new different **Landing Pages** layouts - with sidebar and without.
+
 
 **Please be aware that the API request will not be possible until there is an active data index for the account (step #7).**
 
