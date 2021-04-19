@@ -47,3 +47,26 @@ Check the wiki pages from the **Data Integration Layer** repository on:
 1. [Full Data Integration](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Full)
 2. [Delta Data Integration](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Delta)
 3. [Instant Updates](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Instant-Update)
+
+## Requirements
+### Product Data Integration
+#### Full
+One full data integration per day
+#### Delta 
+One delta per hour
+#### Instant (optional)
+In case your project is sensitive to data updates (stock, price, categories), activate the instant data updates.
+
+### Order Data Integration
+#### Full
+One full data integration with the initial setup
+#### Delta 
+One delta per day (to update the order status)
+
+### User Data Integration
+#### Full
+One full data integration with the initial setup
+#### Delta 
+One delta per day (to add new users or update the existing ones)
+
+
