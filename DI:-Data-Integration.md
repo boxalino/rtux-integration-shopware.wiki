@@ -54,6 +54,7 @@ Check the wiki pages from the **Data Integration Layer** repository on:
 One full data integration per day
 #### Delta 
 One delta per hour
+>Make sure to review the delta conditions [for products](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/Document/Product/ModeIntegrator.php#L53)
 #### Instant (optional)
 In case your project is sensitive to data updates (stock, price, categories), activate the instant data updates.
 
@@ -62,11 +63,12 @@ In case your project is sensitive to data updates (stock, price, categories), ac
 One full data integration with the initial setup
 #### Delta 
 One delta per day (to update the order status)
+>Make sure to review the delta conditions [for orders](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/Document/Order/ModeIntegrator.php#L47)
 
 ### User Data Integration
 #### Full
 One full data integration with the initial setup
 #### Delta 
 One delta per day (to add new users or update the existing ones)
-
+>Make sure to review the delta conditions [for user](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/Document/User/ModeIntegrator.php#L47)
 
