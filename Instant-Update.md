@@ -17,7 +17,7 @@ In order to test the feature, please update the [**RTUX Framework REST API Url**
 
 1. Create the service configuration XML, for example [**src/Resources/config/services/exporter/instant-update.xml**](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-instant.xml)
 
-   * **A**: Declares the service for the [ProductInstantIntegrationHandlerInterface](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-instant.xml#L16) _provided in the data-integration-shopware6 plugin_ 
+  * **A**: Declares the service for the [ProductInstantIntegrationHandlerInterface](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-instant.xml#L16) _provided in the data-integration-shopware6 plugin_ 
 > The [Product Instant IntegrationHandler](https://github.com/boxalino/data-integration-shopware6/blob/3.0.0/src/Service/Integration/Product/InstantIntegrationHandler.php) is given the configurations and IDs required for the update. As a content handler will use the generic [DocProductHandlerInterface](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-instant.xml#L26), which has the ["allowInstantMode" flag activated](https://github.com/boxalino/data-integration-shopware6/blob/8b940ffaba03facecde967cb768e6c19785d0083/src/Resources/config/product.xml#L321)
    
    * **B**: Adds the [event listener](https://github.com/boxalino/rtux-integration-shopware/blob/3.0.0/src/Resources/config/services/di/product-instant.xml#L7)
