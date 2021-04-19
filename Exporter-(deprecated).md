@@ -26,9 +26,9 @@ This approach is to be followed when a different export logic is desired instead
 ### Setting up scheduled tasks or cron jobs for the export
 There are 2 ways to do so:
 1. By following the Shopware6 way (with Scheduled Tasks):
-    * https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml#L30
-    * https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/exporter.xml#L35
-    * https://github.com/boxalino/rtux-integration-shopware/blob/master/src/ScheduledTask
+    * https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter.xml#L30
+    * https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/Resources/config/services/exporter.xml#L35
+    * https://github.com/boxalino/rtux-integration-shopware/blob/2.5.0/src/ScheduledTask
 2. By using the command line call for your project`s server cron jobs:
 
 `` php bin/console boxalino-exporter:run full <account name>``
