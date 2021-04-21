@@ -12,8 +12,8 @@ For your information, here is the official [Narrative API Technical References](
 Before trying to make any API call, make sure you have followed these steps:
 
 1. Make sure you have received your access credentials (Account, API key (dev/prod), API secret (dev/prod), JS API Server Key, REST API Url, Password (exporter/admin))
-2. [Install the data exporter](https://github.com/boxalino/exporter-shopware6#setup)
-3. Execute a full product data export successfully (either in the development or the production data index) as explained here: [Configure the data exporter](https://github.com/boxalino/exporter-shopware6/wiki) 
+2. [Install the data integration repository](https://github.com/boxalino/data-integration-shopware6#Setup)
+3. Execute a full product data export successfully (either in the development or the production data index) as explained here: [Configure the data exporter](https://github.com/boxalino/data-integration-shopware6/wiki) 
 4. Complete the general configurations of the [framework layer](https://github.com/boxalino/rtux-shopware): [Configurations](https://github.com/boxalino/rtux-shopware/wiki/Configurations) 
 4. Enable the JavaScript tracker in the [framework layer](https://github.com/boxalino/rtux-shopware): [Tracker](https://github.com/boxalino/rtux-shopware/wiki/Tracker)
 5. Declare the [Sorting model](https://github.com/boxalino/rtux-integration-shopware/blob/master/src/Resources/config/services/api/page.xml#L23)
