@@ -34,9 +34,11 @@ Set the properties _cropWidth_, _cropHeight_ and _source_ values.
 Let us know how to access the product (content) image source. We will configure your newsletter trigger.
 
 ## More documentation
+
 The newsletter integration in your emails is described in the confluence documentation:
 https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/196640773/Newsletter+Image+Redirect+URLs
 
+The convert endpoint is documented [here](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/678625281/Boxalino+Convert+Endpoint#About-the-CONVERT-endpoint). Use this for deeper understanding of the service and other testing/debugging options.
 
 ### Rules for the **newsletter** widget in _Individualize_ WPO
 
