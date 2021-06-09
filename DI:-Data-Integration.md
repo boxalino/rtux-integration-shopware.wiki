@@ -4,9 +4,9 @@
 
 ## Integration Mode
 The integration mode refers to the integration strategy:
-1. Full    : the full content for the given type and the adjacent documents required for it.
-2. Delta   : partial content for the given type, based on the _sync check_ (when was the last sync)
-3. Instant : targeted content update (special fields with high impact on real-time response), based on the changed _ids_
+1. **Full**    : the full content for the given type and the adjacent documents required for it.
+2. **Delta**   : partial content for the given type, based on the _sync check_ (when was the last sync)
+3. **Instant** : targeted content update (special fields with high impact on real-time response), based on the changed _ids_. **_!!!Requires integration review & test by the client!!!_**
 
 ## Integration Type
 The integration type refers to the content to be synchronized:
@@ -14,6 +14,7 @@ The integration type refers to the content to be synchronized:
 2. Order
 3. User
 
+For other integration types (blogs, etc) from 3rd party sources, please review the [**Transformer service documentation**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/662536193/Transformer)
 
 ## INTEGRATION
 Due to the custom nature of the data integration, the used interfaces are to be defined in the **Boxalino Integration layer** repository from the project`s codebase.
@@ -24,12 +25,12 @@ https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/Resources/c
 More Information on **[Setup for the Data Integration Layer](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D)**
 
 #### Service Update
-ANY OF THE DATE INTEGRATION ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)
+**ANY OF THE DATE INTEGRATION ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)**
 
 This approach is to be followed when a different integration logic is desired instead of the provided one.
 
 ### Scheduled Task vs Console Command
-There are 2 ways to ensure that the full&delta running daily:
+There are 2 ways to ensure that the full & delta running daily:
 1. By following the Shopware6 way (with Scheduled Tasks):
 > This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
 
@@ -48,12 +49,14 @@ Check the wiki pages from the **Data Integration Layer** repository on:
 2. [Delta Data Integration](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Delta)
 3. [Instant Updates](https://github.com/boxalino/data-integration-shopware6/wiki/Integration:-Instant-Update)
 
+**For generic integration options reviews and purpose, use the [Integration Strategies confluence page](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/690585601/Integration+Strategies)**
+
 ## Requirements
 ### Product Data Integration
 #### Full
 One full data integration per day
 #### Delta 
-One delta per hour
+One delta per hour or as often as every 5-10-30min (project-based)
 >Make sure to review the delta conditions [for products](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/Document/Product/ModeIntegrator.php#L53)
 #### Instant (optional)
 In case your project is sensitive to data updates (stock, price, categories), activate the instant data updates.
