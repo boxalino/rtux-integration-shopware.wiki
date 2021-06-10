@@ -20,7 +20,7 @@ For other integration types (blogs, etc) from 3rd party sources, please review t
 Due to the custom nature of the data integration, the used interfaces are to be defined in the **Boxalino Integration layer** repository from the project`s codebase.
 
 For a generic out-of-the-box integration, the following aspects are to be configured:
-https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/Resources/config/services/di
+https://github.com/boxalino/rtux-integration-shopware/tree/3.1.0/src/Resources/config/services/di
 
 More Information on **[Setup for the Data Integration Layer](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D)**
 
@@ -34,8 +34,8 @@ There are 2 ways to ensure that the full & delta running daily:
 1. By following the Shopware6 way (with Scheduled Tasks):
 > This repository provides a sample for activating product scheduled task. As an integrator, please replicate if needed for other integration types (user, order, etc)
 
-  * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/Resources/config/services/di/scheduled-task.xml
-  * https://github.com/boxalino/rtux-integration-shopware/tree/3.0.0/src/ScheduledTask/Product
+  * https://github.com/boxalino/rtux-integration-shopware/tree/3.1.0/src/Resources/config/services/di/scheduled-task.xml
+  * https://github.com/boxalino/rtux-integration-shopware/tree/3.1.0/src/ScheduledTask/Product
 
 2. By using the command line call for your project`s server cron jobs:
 
