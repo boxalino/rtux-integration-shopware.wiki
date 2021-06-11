@@ -77,24 +77,29 @@ In your theme, please update the templates:
 
 ````
 {% block element_product_slider_element %}
-    <div class="product-slider-container bx-narrative"
-    {% for bxAttribute in element.data.bxAttributes.elements.get %}
-        {{ bxAttribute.getName() }}={{ bxAttribute.getValue() }}
-    {% endfor %}
-         data-product-slider-container="true">
+    <div class="product-slider-container" data-product-slider-container="true">
         {% for product in element.data.products.elements %}
             {% block element_product_slider_inner_item %}
-                <div class="product-slider-item bx-narrative-item" data-bx-item-id="{{ product.id }}">
-                    {% sw_include '@Storefront/storefront/component/product/card/box.html.twig' with {
-                        'layout': sliderConfig.boxLayout.value,
-                        'displayMode': sliderConfig.displayMode.value
-                    } %}
+                <div class="product-slider-item bx-narrative"
+                    {% for bxAttribute in element.data.bxAttributes.elements.get() %}
+                        {{ bxAttribute.name }}="{{ bxAttribute.value }}"
+                    {% endfor %}> data-bx-item-id="{{ product.id }}">
+                    <div class="bx-narrative-item" data-bx-item-id="{{ product.id }}">
+                        {% sw_include '@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box-pdp.html.twig' with {
+            'layout': sliderConfig.boxLayout.value,
+            'displayMode': sliderConfig.displayMode.value
+              } %}
+                    </div>
                 </div>
             {% endblock %}
         {% endfor %}
     </div>
 {% endblock %}
 ````
+
+The minimum changes above are just the use of bx-attributes at the level of **product-slider-item** and another <div> above the **product-box template**. 
+
+In Shopware6, by default, all products are appended to the same master div **"product-slider-container"** which makes it impossible to set the appropriate bx-attributes for each individual cross-selling topic (similar, related, etc). For this purpose, the bx-attributes are repeated for each individual product.
 
 3. **@Storefront/storefront/component/product/card/action.html.twig** must be updated for the bx-basket-add elements as instructed https://github.com/boxalino/rtux-shopware/wiki/Tracker#add-to-basket
 
