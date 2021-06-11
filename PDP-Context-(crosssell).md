@@ -85,7 +85,7 @@ In your theme, please update the templates:
                         {{ bxAttribute.name }}="{{ bxAttribute.value }}"
                     {% endfor %}>
                     <div class="bx-narrative-item" data-bx-item-id="{{ product.id }}">
-                        {% sw_include '@BoxalinoRealTimeUserExperienceIntegration/storefront/narrative/component/product/card/box-pdp.html.twig' with {
+                        {% sw_include '@Storefront/storefront/component/product/card/box.html.twig' with {
                             'layout': sliderConfig.boxLayout.value,
                             'displayMode': sliderConfig.displayMode.value
                         } %}
