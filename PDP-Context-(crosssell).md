@@ -97,9 +97,10 @@ In your theme, please update the templates:
 {% endblock %}
 ````
 
-The minimum changes above are just the use of bx-attributes at the level of **product-slider-item** and another <div> above the **product-box template**. 
+The minimum changes above are just the use of bx-attributes at the level of **product-slider-item** and another _div node_ above the **product-box template**. 
 
 In Shopware6, by default, all products are appended to the same master div **"product-slider-container"** which makes it impossible to set the appropriate bx-attributes for each individual cross-selling topic (similar, related, etc). For this purpose, the bx-attributes are repeated for each individual product.
+
 
 3. **@Storefront/storefront/component/product/card/action.html.twig** must be updated for the bx-basket-add elements as instructed https://github.com/boxalino/rtux-shopware/wiki/Tracker#add-to-basket
 
