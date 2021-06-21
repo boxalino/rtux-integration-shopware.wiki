@@ -16,6 +16,11 @@ The integration type refers to the content to be synchronized:
 
 For other integration types (blogs, etc) from 3rd party sources, please review the [**Transformer service documentation**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/662536193/Transformer)
 
+## Service Update
+**ANY OF THE DATE INTEGRATION ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)**
+
+This approach is to be followed when a different integration logic is desired instead of the provided one.
+
 ## INTEGRATION
 Due to the custom nature of the data integration, the used interfaces are to be defined in the **Boxalino Integration layer** repository from the project`s codebase.
 
@@ -23,11 +28,6 @@ For a generic out-of-the-box integration, the following aspects are to be config
 https://github.com/boxalino/rtux-integration-shopware/tree/3.1.0/src/Resources/config/services/di
 
 More Information on **[Setup for the Data Integration Layer](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/349601793/Shopware+6#Setup-for-the-Data-Integration-Layer-%5BinlineCard%5D)**
-
-#### Service Update
-**ANY OF THE DATE INTEGRATION ITEMS CAN BE UPDATED IN THE INTEGRATION PLUGIN BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)**
-
-This approach is to be followed when a different integration logic is desired instead of the provided one.
 
 ### Scheduled Task vs Console Command
 There are 2 ways to ensure that the full & delta running daily:
