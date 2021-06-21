@@ -20,8 +20,8 @@ For other integration types (blogs, etc) from 3rd party sources, please review t
 ***
 
 ## Service Update
-**ANY OF THE DATE INTEGRATION ELEMENTS CAN BE UPDATED IN THE INTEGRATION PLUGIN:
-1.  BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)**
+**ANY OF THE DATE INTEGRATION ELEMENTS CAN BE UPDATED IN THE INTEGRATION PLUGIN:**
+1.  BY FOLLOWING [THE SYMFONY DOCUMENTATION on how to decorate services](https://symfony.com/doc/current/service_container/service_decoration.html)
 2. BY CREATING A SERVICE OF IT`S OWN (preferably with the original service as a parent, to be compliant with possible updates) AND add it to the handler (https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/596803624/Data+Integration+Layer#Property-Handler-Options)
 
 This approach is to be followed when a different integration logic is desired instead of the provided one.
