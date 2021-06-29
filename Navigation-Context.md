@@ -10,6 +10,8 @@ Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-inte
 
 **Create a new _Landing Page_ for the navigation integration layout. The "category" content is available in the Page. It can be accessed via ` {% set category = element.data.category %}` . Create templates and access the content per Shopware6 standards.**
 
+> A sample template for displaying the category name is available in the [category/title.html.twig](https://github.com/boxalino/rtux-integration-shopware/blob/3.1.0/src/Resources/views/storefront/narrative/page/category/title.html.twig)
+
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
 The required properties are marked with a * (star).
