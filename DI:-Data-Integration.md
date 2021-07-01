@@ -74,7 +74,8 @@ In case your project is sensitive to data updates (stock, price, categories), ac
 #### Full
 One full data integration with the initial setup
 #### Delta 
-One delta per day (to update the order status)
+**MINIMUM** One delta per day (to update the order status)
+**DESIRED** A delta per hour (if subscribers are active)
 >Make sure to review the delta conditions [for orders](https://github.com/boxalino/data-integration-shopware6/blob/master/src/Service/Document/Order/ModeIntegrator.php#L47)
 
 ### User Data Integration
