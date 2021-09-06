@@ -84,7 +84,11 @@ Details available on the [Sorting wiki page](https://github.com/boxalino/rtux-in
 
 ### 6. Facets
 
-Details available on the [Facets wiki page.](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets)
+The facets can either be configured:
+1.  in [Intelligence Admin](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin#facets) 
+2.  [**by activating the _addStoreFilterablePropertiesToApiRequest_**](https://github.com/boxalino/rtux-integration-shopware/blob/3.2.0/src/Resources/config/services/api/search.xml#L20)
+
+Further technical details available on the [Facets wiki page.](https://github.com/boxalino/rtux-integration-shopware/wiki/Facets)
 
 To have the facet-options updated based on selected fac - import the [**Narratives Layout JSON (ajax)**](https://github.com/boxalino/rtux-integration-shopware/wiki/Search-Context#narrative-layout-json-ajax) content;
 
