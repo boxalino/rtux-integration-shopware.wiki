@@ -8,15 +8,27 @@ JSON samples of both Narrative & Layout Blocks are provided with these guideline
 ## About
 Similar to the [_CMS Context_ integration](https://github.com/boxalino/rtux-integration-shopware/wiki/CMS-Context), the CMS block slot content is being updated with the use of the observer.
 
+### How to access category information 
+
 **Create a new _Landing Page_ for the navigation integration layout. The "category" content is available in the Page. It can be accessed via ` {% set category = element.data.category %}` . Create templates and access the content per Shopware6 standards.**
 
 > A sample template for displaying the category name is available in the [category/title.html.twig](https://github.com/boxalino/rtux-integration-shopware/blob/3.1.0/src/Resources/views/storefront/narrative/page/category/title.html.twig)
+
+### Configurations
 
 The narrative CMS block is located in the *block category "Commerce"* , with the name *Boxalino Narrative*.
 All properties are declared in the CMS block configuration from your Shopping Experience Layout.
 The required properties are marked with a * (star).
 
 Check the **CMS Element Confluence page https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences**
+
+#### Facets
+The facets can either be configured:
+1. manually, in [Intelligence Admin, Facets menu](https://github.com/boxalino/rtux-integration-shopware/wiki/Boxalino-Intelligence-Admin#facets)
+2. dynamically, by [enabling the "Add Store Filterable Properties to API Request" flag](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences#Configurations) in the CMS block configurations
+
+#### Sidebar Layout
+For navigation purposes, review the [**Practice #2 Layout**](https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/354877485/CMS+Element+for+Shopping+Experiences#Practices). Activate the "Sidebar Layout" in the Boxalino Narrative CMS Element configuration.
 
 ### Integration strategy
 In the case of navigation, the layout is presented with a list of facets.
