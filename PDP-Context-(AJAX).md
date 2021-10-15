@@ -12,6 +12,7 @@ It will be used for making the API request, building the page content and render
 It is based off the original template
 
 ### 5. Theme template updates
+`Review the other template updates from [PDP cross-sell steps](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-(crosssell)#4-template-updates)`
 Update the vendor/shopware/platform/src/Storefront/Resources/views/storefront/page/product-detail/cross-selling/tabs.html.twig template with
 ````
 {% set rtuxApiCrossellingOptions = {
