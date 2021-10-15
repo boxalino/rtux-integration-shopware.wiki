@@ -3,13 +3,23 @@ Replacing the PDP cross-sell recommendations with an AJAX-loaded block.
 ### 1. Set the 'isAjax' mode on the PDP Subscriber
 In case you have integrated the PDP recommendations following the [_standard Shopware6 flow - server-side_][https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-%28crosssell%29], update the "isAjax" property.
 
+https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/config/services/api/crossselling.xml#L18
+
+
 ### 2. Create the ApiCrosssellingAjaxLoader Page
 
+As a base, the default one is used:
+https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/config/services/api/crossselling.xml#L38
+
 ### 3. Create the PdpController
-It will be used for making the API request, building the page content and rendering the storefront
+It will be used for making the API request, building the page content and rendering the storefront.
+
+- controller https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Storefront/Controller/PdpController.php
+- service declaration https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/config/services/api/crossselling.xml#L47
 
 ### 4. Create the narrative tabs.html.twig template
 It is based off the original template
+https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/views/storefront/narrative/page/product-detail/cross-selling/tabs.html.twig
 
 ### 5. Theme template updates
 `Review the other template updates from [PDP cross-sell steps](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-(crosssell)#4-template-updates)`
@@ -26,3 +36,6 @@ Update the vendor/shopware/platform/src/Storefront/Resources/views/storefront/pa
 ````
 
 ### 6. Create the JS plugin
+- add the plugin JS
+https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/app/storefront/src/rtux-crossselling/rtux-crossselling.plugin.js
+- declare the use of the plugin JS https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/app/storefront/src/main.js#L13
