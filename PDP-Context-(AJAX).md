@@ -2,6 +2,12 @@ Replacing the PDP cross-sell recommendations with an AJAX-loaded block.
 
 > Note the dependency update for [rtux-shopware:3.4.0](https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/composer.json#L27)
 
+## Integration Strategy
+This is an extension to the default [PDP crosssell integration guidelines](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-%28crosssell%29).
+
+- The previous subscriber is required in order to reset the SW6.4 PDP cross-selling elements to an empty collection
+- A controller action, a JS plugin and a theme template update are used for the AJAX load of the API-driven recommendations
+
 ### 1. Set the 'isAjax' mode on the PDP Subscriber
 In case you have integrated the PDP recommendations following the [_standard Shopware6 flow - server-side_][https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-%28crosssell%29], update the "isAjax" property.
 
