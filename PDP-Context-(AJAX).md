@@ -1,0 +1,1 @@
+Replacing the PDP cross-sell recommendations with an AJAX-loaded block.
