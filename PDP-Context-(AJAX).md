@@ -22,8 +22,9 @@ It is based off the original template
 https://github.com/boxalino/rtux-integration-shopware/blob/3.4.0/src/Resources/views/storefront/narrative/page/product-detail/cross-selling/tabs.html.twig
 
 ### 5. Theme template updates
-`Review the other template updates from [PDP cross-sell steps](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-(crosssell)#4-template-updates)`
-Update the vendor/shopware/platform/src/Storefront/Resources/views/storefront/page/product-detail/cross-selling/tabs.html.twig template with
+> Review the other template updates from [PDP cross-sell steps](https://github.com/boxalino/rtux-integration-shopware/wiki/PDP-Context-(crosssell)#4-template-updates)
+
+Update the **vendor/shopware/platform/src/Storefront/Resources/views/storefront/page/product-detail/cross-selling/tabs.html.twig** template with the following new properties.
 ````
 {% set rtuxApiCrossellingOptions = {
         main: page.product.id,
@@ -34,6 +35,9 @@ Update the vendor/shopware/platform/src/Storefront/Resources/views/storefront/pa
          data-rtux-crossselling="true"
          data-rtux-crossselling-options='{{ rtuxApiCrossellingOptions|json_encode }}'>
 ````
+ - set the *url* value to your created controller
+ - add the rtux-crossselling and rtux-crossselling-options to the HTML element dataset
+
 
 ### 6. Create the JS plugin
 - add the plugin JS
