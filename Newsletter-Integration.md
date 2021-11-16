@@ -4,6 +4,7 @@ The templates, part of your Integration Layer, are used on a controller route (e
 This route must include sections as "**language**" and "**id**" (for dynamic recommendation).
 
 _The Newsletter Integration code samples are found in the tag 2.5.3_
+
 **A sample of these guidelines is used on our QA server: [http://auto-qa.bx-cloud.com/Newsletter/](http://auto-qa.bx-cloud.com/Newsletter/)**
 
 ## Steps
