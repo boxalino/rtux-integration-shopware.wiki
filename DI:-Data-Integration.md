@@ -26,6 +26,11 @@ For other integration types (blogs, etc) from 3rd party sources, please review t
 
 This approach is to be followed when a different integration logic is desired instead of the provided one.
 
+**NEW DATA PROVIDERS CAN BE CREATED IN THE INTEGRATION LAYER:**
+Adding new property handlers is as simple as:
+1. creating a service that reads data from DB and transforms it to a Boxalino Data Structure (the most cases will be to add new dynamic properties in [the typed attributes](https://github.com/boxalino/data-integration-doc-php/blob/master/src/Doc/TypedAttributesTrait.php))
+2. updating the configuration XML with the new service https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/596803624/SW6+Data+Integration+DI+Layer#Property-Handler-Options
+
 ### Review the data mapping information https://boxalino.atlassian.net/wiki/spaces/BPKB/pages/596803624/Data+Integration+Layer#Data-Mapping
 
 ***
